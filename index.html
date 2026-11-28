@@ -1,13 +1,1144 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>
+      Tripatra | Construction Company, Project Management &amp; Asset Solutions
+    </title>
+    <meta
+      name="description"
+      content="Tripatra is an integrated sustainable engineering provider for the energy industry."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700&family=Quicksand:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body
+    class="overflow-x-hidden bg-white font-['Quicksand'] text-[#262262] [&_:focus-visible]:outline-[3px] [&_:focus-visible]:outline-offset-2 [&_:focus-visible]:outline-[#f59e0b]"
+  >
+    <a
+      href="#home"
+      class="sr-only focus:not-sr-only focus:fixed focus:left-2 focus:top-2 focus:z-[70] focus:rounded focus:bg-white focus:p-3"
+      >Skip to content</a
+    >
 
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Wyane Panjaitan Website</title>
-</head>
+    <!-- HEADER: logo, sidebar, menu overlay -->
+    <header>
+      <div class="fixed inset-x-0 top-0 z-20 h-20 bg-white lg:hidden"></div>
+      <a href="#home" class="fixed left-4 top-3 z-30 lg:left-20 lg:top-5"
+        ><img
+          src="images/logo/tripatra-logo 1.png"
+          alt="Tripatra – Member of Indika Energy Group"
+          class="h-14 w-auto lg:h-20"
+      /></a>
+      <div
+        class="fixed right-0 top-0 z-40 flex h-20 w-20 items-center justify-center bg-[#262262] lg:right-3 lg:top-1 lg:h-[calc(100vh-8px)] lg:w-[90px] lg:flex-col lg:justify-between lg:rounded-3xl lg:py-8"
+      >
+        <button
+          id="menuBtn"
+          type="button"
+          aria-expanded="false"
+          aria-controls="menu"
+          aria-label="Open menu"
+          class="p-3 text-white"
+        >
+          <svg
+            class="h-7 w-7"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2.5"
+            stroke-linecap="round"
+            aria-hidden="true"
+          >
+            <path d="M4 6h16M8 12h12M12 18h8" />
+          </svg>
+        </button>
+        <svg
+          class="hidden h-12 w-12 text-white lg:block"
+          viewBox="0 0 40 40"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="3"
+          stroke-linecap="round"
+          aria-hidden="true"
+        >
+          <path
+            d="M20 4v10M20 26v10M4 20h10M26 20h10M9 9l7 7M24 24l7 7M31 9l-7 7M16 24l-7 7"
+          />
+        </svg>
+      </div>
+      <nav
+        id="menu"
+        aria-label="Main menu"
+        class="invisible fixed right-0 top-0 z-50 flex h-full w-full translate-x-full flex-col bg-[#262262] p-8 text-white transition-[transform,visibility] duration-500 sm:w-[420px] lg:w-[500px]"
+      >
+        <div class="flex items-center gap-4">
+          <form role="search" class="flex-1" onsubmit="return false;">
+            <label for="q" class="sr-only">Search</label>
+            <input
+              id="q"
+              type="search"
+              placeholder="Search"
+              class="w-full rounded-full border border-white bg-transparent px-5 py-2 text-white placeholder:text-white/70"
+            />
+          </form>
+          <button
+            id="menuClose"
+            type="button"
+            aria-label="Close menu"
+            class="p-2"
+          >
+            <svg
+              class="h-7 w-7"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.5"
+              stroke-linecap="round"
+              aria-hidden="true"
+            >
+              <path d="M5 5l14 14M19 5L5 19" />
+            </svg>
+          </button>
+        </div>
+        <ul class="mt-10 space-y-6 font-['Archivo'] text-3xl font-bold">
+          <li class="border-b border-white/60 pb-3">
+            <a href="#home" class="block">Home</a>
+          </li>
+          <li>
+            <a href="#about" class="block text-white/50 hover:text-white"
+              >About Us</a
+            >
+          </li>
+          <li>
+            <a href="#career" class="block text-white/50 hover:text-white"
+              >Careers</a
+            >
+          </li>
+        </ul>
+        <ul class="mt-auto flex gap-6">
+          <li>
+            <a
+              href="https://www.facebook.com/"
+              aria-label="Facebook"
+              class="grid h-8 w-8 place-items-center rounded-full bg-white font-bold text-[#262262]"
+              >f</a
+            >
+          </li>
+          <li>
+            <a
+              href="https://www.instagram.com/"
+              aria-label="Instagram"
+              class="grid h-8 w-8 place-items-center rounded-full bg-white text-xs font-bold text-[#262262]"
+              >ig</a
+            >
+          </li>
+          <li>
+            <a
+              href="https://www.linkedin.com/"
+              aria-label="LinkedIn"
+              class="grid h-8 w-8 place-items-center rounded-full bg-white text-xs font-bold text-[#262262]"
+              >in</a
+            >
+          </li>
+        </ul>
+      </nav>
+    </header>
 
-<body>
-    <h1>Welcome to Wyane Panjaitan's Website</h1>
-</body>
+    <a
+      href="#home"
+      class="fixed bottom-6 right-4 z-30 flex flex-col items-center text-xs text-neutral-700 lg:right-[112px]"
+    >
+      <span
+        class="grid h-10 w-10 place-items-center rounded-full bg-neutral-500 text-white"
+        ><svg
+          class="h-5 w-5"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          aria-hidden="true"
+        >
+          <path d="M12 19V5M6 11l6-6 6 6" /></svg></span
+      >Back To Top</a
+    >
+
+    <main class="lg:mr-[100px]">
+      <h1 class="sr-only">
+        Tripatra – Integrated Sustainable Engineering Provider
+      </h1>
+
+      <!-- 1. HERO SLIDER -->
+      <section
+        id="home"
+        aria-label="Featured highlights"
+        class="relative mt-20 h-[calc(100svh-80px)] overflow-hidden bg-slate-700 lg:mt-0 lg:h-screen"
+      >
+        <div data-slide class="absolute inset-0">
+          <img
+            src="images/hero/hero1.jpg"
+            alt="Oil and gas processing plant with yellow pipelines under a blue sky"
+            class="h-full w-full object-cover"
+          />
+          <div class="absolute inset-0 bg-black/20"></div>
+          <div
+            class="absolute bottom-[22%] left-5 max-w-3xl text-white lg:bottom-auto lg:left-20 lg:top-[42%]"
+          >
+            <p
+              class="font-['Archivo'] text-3xl font-semibold drop-shadow lg:text-[2rem]"
+            >
+              To Engineer Sustainable Solutions that Transform Energy and
+              Accelerate Downstream
+            </p>
+            <a
+              href="#about"
+              class="mt-5 inline-block rounded-full bg-white px-10 py-2 font-semibold text-[#262262]"
+              >About Us</a
+            >
+          </div>
+        </div>
+        <div data-slide class="absolute inset-0">
+          <img
+            src="images/hero/hero2.jpg"
+            alt="Aerial view of white storage tanks at a port terminal"
+            class="h-full w-full object-cover"
+          />
+          <div class="absolute inset-0 bg-black/20"></div>
+          <div
+            class="absolute bottom-[22%] left-5 max-w-3xl text-white lg:bottom-auto lg:left-20 lg:top-[42%]"
+          >
+            <p
+              class="font-['Archivo'] text-3xl font-semibold drop-shadow lg:text-[2rem]"
+            >
+              We envision, we engineer, we empower. We are ready to transform
+              aspirations into achievements.
+            </p>
+            <a
+              href="#solutions"
+              class="mt-5 inline-block rounded-full bg-white px-10 py-2 font-semibold text-[#262262]"
+              >Our Solution</a
+            >
+          </div>
+        </div>
+        <div data-slide class="absolute inset-0">
+          <img
+            src="images/hero/hero3.jpg"
+            alt="Smiling Tripatra workers in orange coveralls reaching toward the sky"
+            class="h-full w-full object-cover"
+          />
+          <div class="absolute inset-0 bg-black/10"></div>
+          <div
+            class="absolute bottom-[22%] left-5 max-w-3xl text-white lg:bottom-auto lg:left-20 lg:top-[42%]"
+          >
+            <p
+              class="font-['Archivo'] text-3xl font-semibold drop-shadow lg:text-[2rem]"
+            >
+              Ready to make impact? Join us.
+            </p>
+            <a
+              href="#career"
+              class="mt-5 inline-block rounded-full bg-white px-10 py-2 font-semibold text-[#262262]"
+              >Career</a
+            >
+          </div>
+        </div>
+        <div data-slide class="absolute inset-0">
+          <img
+            src="images/hero/hero4.jpg"
+            alt="Aerial view of a coastal gas plant and jetty"
+            class="h-full w-full object-cover"
+          />
+          <div class="absolute inset-0 bg-black/20"></div>
+          <div
+            class="absolute bottom-[22%] left-5 max-w-3xl text-white lg:bottom-auto lg:left-20 lg:top-[42%]"
+          >
+            <p
+              class="font-['Archivo'] text-3xl font-semibold drop-shadow lg:text-[2rem]"
+            >
+              Discover Tripatra’s Project
+            </p>
+            <a
+              href="#projects"
+              class="mt-5 inline-block rounded-full bg-white px-10 py-2 font-semibold text-[#262262]"
+              >Our Project</a
+            >
+          </div>
+        </div>
+        <div data-slide class="absolute inset-0">
+          <img
+            src="images/hero/hero5.jpg"
+            alt="Two engineers in helmets reading a technical drawing beside steel tanks"
+            class="h-full w-full object-cover"
+          />
+          <div class="absolute inset-0 bg-black/20"></div>
+          <div
+            class="absolute bottom-[22%] left-5 max-w-3xl text-white lg:bottom-auto lg:left-20 lg:top-[42%]"
+          >
+            <p
+              class="font-['Archivo'] text-3xl font-semibold drop-shadow lg:text-[2rem]"
+            >
+              E-Procurement
+            </p>
+            <a
+              href="#contact"
+              class="mt-5 inline-block rounded-full bg-white px-10 py-2 font-semibold text-[#262262]"
+              >Open E-Procurement</a
+            >
+          </div>
+        </div>
+        <div
+          id="heroDots"
+          class="absolute bottom-4 left-4 z-10 flex gap-3 lg:left-[76px]"
+        ></div>
+      </section>
+
+      <!-- 2. WHO WE ARE -->
+      <section id="about" class="relative overflow-hidden px-5 py-16 lg:py-28">
+        <svg
+          class="absolute -left-40 top-10 h-[520px] w-[520px] text-neutral-100"
+          viewBox="0 0 40 40"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="3.5"
+          stroke-linecap="round"
+          aria-hidden="true"
+        >
+          <path
+            d="M20 4v10M20 26v10M4 20h10M26 20h10M9 9l7 7M24 24l7 7M31 9l-7 7M16 24l-7 7"
+          />
+        </svg>
+        <div
+          class="relative mx-auto grid max-w-6xl items-center gap-10 lg:grid-cols-[526px_1fr]"
+        >
+          <div class="grid grid-cols-2 gap-4">
+            <img
+              src="images/about/about1.jpg"
+              alt="Worker in orange coveralls turning a valve wheel"
+              class="aspect-square w-full rounded-3xl bg-slate-300 object-cover shadow-lg"
+            />
+            <img
+              src="images/about/about2.jpg"
+              alt="Industrial piping and scaffolding at a plant"
+              class="aspect-square w-full rounded-3xl bg-slate-300 object-cover shadow-lg"
+            />
+            <img
+              src="images/about/about3.jpg"
+              alt="Tripatra team standing on a jetty"
+              class="col-span-2 aspect-[526/320] w-full rounded-3xl bg-slate-300 object-cover shadow-lg"
+            />
+          </div>
+          <div>
+            <h2
+              class="font-['Archivo'] text-4xl font-bold uppercase lg:text-5xl"
+            >
+              Who We Are
+            </h2>
+            <p class="mt-4">
+              We are the Integrated Sustainable Engineering Provider
+            </p>
+            <p class="mt-4 max-w-xl text-neutral-600">
+              With our impressive engineering capabilities and comprehensive and
+              tailored engineering solutions backed by technological advances,
+              we strive to provide the highest satisfaction to our clients.
+            </p>
+            <dl class="mt-8 flex flex-wrap gap-x-12 gap-y-4">
+              <div>
+                <dt class="text-sm font-semibold text-neutral-600">
+                  Technical Experts
+                </dt>
+                <dd class="font-['Archivo'] text-5xl font-bold">1,000+</dd>
+              </div>
+              <div>
+                <dt class="text-sm font-semibold text-neutral-600">Projects</dt>
+                <dd class="font-['Archivo'] text-5xl font-bold">300+</dd>
+              </div>
+              <div>
+                <dt class="text-sm font-semibold text-neutral-600">
+                  Establishment
+                </dt>
+                <dd class="font-['Archivo'] text-5xl font-bold">1973</dd>
+              </div>
+            </dl>
+            <a
+              href="#solutions"
+              class="mt-8 inline-block rounded-full bg-[#262262] px-6 py-3 font-semibold text-white hover:bg-[#7ec22f]"
+              >What We Do</a
+            >
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. ASSET LIFECYCLE PARTNER -->
+      <section id="lifecycle" class="px-5 pb-16 lg:pb-24">
+        <h2
+          class="text-center font-['Archivo'] text-3xl font-bold uppercase lg:text-4xl"
+        >
+          Asset Lifecycle Partner
+        </h2>
+        <p class="mt-2 text-center text-neutral-600">
+          Any phase, anytime, and anywhere. We are ready to make great things
+          happen.
+        </p>
+        <div
+          class="mx-auto mt-10 flex max-w-5xl flex-col items-center gap-10 lg:flex-row"
+        >
+          <svg
+            id="ring"
+            viewBox="0 0 200 200"
+            class="w-full max-w-[340px]"
+            role="img"
+            aria-label="Asset lifecycle ring: planning, development, operational and decommissioning phases"
+          ></svg>
+          <div class="w-full max-w-lg">
+            <article
+              class="rounded-3xl bg-white p-8 shadow-lg"
+              aria-live="polite"
+            >
+              <h3
+                id="phTitle"
+                class="font-['Archivo'] text-2xl font-medium"
+              ></h3>
+              <ul
+                id="phList"
+                class="mt-4 list-disc space-y-1 pl-6 font-semibold"
+              ></ul>
+            </article>
+            <div class="mt-5 flex gap-4">
+              <button
+                id="phPrev"
+                type="button"
+                aria-label="Previous phase"
+                class="grid h-10 w-10 place-items-center rounded-full border border-[#262262] hover:bg-[#e3edd2]"
+              >
+                ←
+              </button>
+              <button
+                id="phNext"
+                type="button"
+                aria-label="Next phase"
+                class="grid h-10 w-10 place-items-center rounded-full border border-[#262262] hover:bg-[#e3edd2]"
+              >
+                →
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. OUR SOLUTIONS -->
+      <section id="solutions" class="bg-[#f5f5f5] px-5 py-14">
+        <h2
+          class="text-center font-['Archivo'] text-3xl font-bold uppercase lg:text-4xl"
+        >
+          Our Solutions
+        </h2>
+        <ul
+          class="mx-auto mt-8 grid max-w-6xl gap-5 sm:grid-cols-2 lg:grid-cols-4"
+        >
+          <li class="rounded-3xl bg-white pb-6 hover:bg-[#e3edd2]">
+            <img
+              src="images/solutions/engineering.jpg"
+              alt="Engineers walking between steel tanks"
+              class="h-40 w-full rounded-3xl bg-slate-300 object-cover"
+            />
+            <h3
+              class="mx-4 mt-5 font-['Archivo'] text-lg font-semibold uppercase"
+            >
+              Engineering and Construction
+            </h3>
+          </li>
+          <li class="rounded-3xl bg-white pb-6 hover:bg-[#e3edd2]">
+            <img
+              src="images/solutions/projectmanagement.jpg"
+              alt="Two colleagues reviewing work on a laptop"
+              class="h-40 w-full rounded-3xl bg-slate-300 object-cover"
+            />
+            <h3
+              class="mx-4 mt-5 font-['Archivo'] text-lg font-semibold uppercase"
+            >
+              Project Management Services
+            </h3>
+          </li>
+          <li class="rounded-3xl bg-white pb-6 hover:bg-[#e3edd2]">
+            <img
+              src="images/solutions/asset.jpg"
+              alt="Engineer with a radio at a process plant"
+              class="h-40 w-full rounded-3xl bg-slate-300 object-cover"
+            />
+            <h3
+              class="mx-4 mt-5 font-['Archivo'] text-lg font-semibold uppercase"
+            >
+              Asset Solutions
+            </h3>
+          </li>
+          <li class="rounded-3xl bg-white pb-6 hover:bg-[#e3edd2]">
+            <img
+              src="images/solutions/procurement.jpg"
+              alt="Three engineers discussing in front of a storage tank"
+              class="h-40 w-full rounded-3xl bg-slate-300 object-cover"
+            />
+            <h3
+              class="mx-4 mt-5 font-['Archivo'] text-lg font-semibold uppercase"
+            >
+              Procurement Solutions
+            </h3>
+          </li>
+        </ul>
+      </section>
+
+      <!-- 5. BUSINESS SECTORS -->
+      <section id="sectors" class="px-5 py-16">
+        <h2
+          class="text-center font-['Archivo'] text-3xl font-bold uppercase lg:text-4xl"
+        >
+          Business Sectors
+        </h2>
+        <div
+          id="sectorStage"
+          class="relative mx-auto mt-10 w-full max-w-5xl overflow-hidden"
+          aria-live="polite"
+        ></div>
+        <div class="mt-6 flex items-center justify-center gap-6">
+          <button
+            id="secPrev"
+            type="button"
+            aria-label="Previous sector"
+            class="grid h-10 w-10 place-items-center rounded-full border border-[#262262] hover:bg-[#e3edd2]"
+          >
+            ←
+          </button>
+          <div id="secDots" class="flex gap-2"></div>
+          <button
+            id="secNext"
+            type="button"
+            aria-label="Next sector"
+            class="grid h-10 w-10 place-items-center rounded-full border border-[#262262] hover:bg-[#e3edd2]"
+          >
+            →
+          </button>
+        </div>
+      </section>
+
+      <!-- 6. CLIENT PORTFOLIO -->
+      <section id="clients" class="px-5 pb-16">
+        <h2
+          class="text-center font-['Archivo'] text-3xl font-bold uppercase lg:text-4xl"
+        >
+          Client Portfolio
+        </h2>
+        <ul
+          id="clientList"
+          class="mx-auto mt-10 grid max-w-5xl grid-cols-2 items-center gap-8 sm:grid-cols-3 lg:grid-cols-6"
+        ></ul>
+      </section>
+
+      <!-- 7. DISCOVER OUR PROJECTS -->
+      <section
+        id="projects"
+        class="bg-gradient-to-b from-white via-sky-100 to-sky-200 py-16"
+      >
+        <h2
+          class="text-center font-['Archivo'] text-3xl font-bold uppercase lg:text-4xl"
+        >
+          Discover Our Projects
+        </h2>
+        <p class="mx-auto mt-4 max-w-4xl px-5 text-center">
+          With more than 50 years of experience, history, and leadership in
+          energy infrastructure, we have become a reputable name within the
+          industry.
+        </p>
+        <ul
+          id="projTrack"
+          class="mt-10 flex snap-x snap-mandatory gap-5 overflow-x-auto scroll-smooth px-5 pb-4 lg:px-20"
+        ></ul>
+        <div class="mt-4 flex gap-4 px-5 lg:px-20">
+          <button
+            id="projPrev"
+            type="button"
+            aria-label="Previous projects"
+            class="grid h-10 w-10 place-items-center rounded-full border border-[#262262] bg-white/60 hover:bg-white"
+          >
+            ←
+          </button>
+          <button
+            id="projNext"
+            type="button"
+            aria-label="Next projects"
+            class="grid h-10 w-10 place-items-center rounded-full border border-[#262262] bg-white/60 hover:bg-white"
+          >
+            →
+          </button>
+        </div>
+      </section>
+
+      <!-- 8. OUR COMMITMENT -->
+      <section
+        id="commitment"
+        class="bg-gradient-to-b from-sky-200 via-emerald-100 to-white px-5 py-16 lg:px-20"
+      >
+        <div class="grid items-start gap-10 lg:grid-cols-[1fr_2fr]">
+          <div>
+            <h2
+              class="font-['Archivo'] text-3xl font-bold uppercase lg:text-4xl"
+            >
+              Our Commitment
+            </h2>
+            <p class="mt-6 text-3xl font-medium leading-snug">
+              We prioritize a safe, sustainable workplace, valuing our employees
+              and protecting the environment.
+            </p>
+          </div>
+          <div class="grid gap-6 sm:grid-cols-2">
+            <article class="overflow-hidden rounded-3xl bg-white">
+              <img
+                src="images/commitment/safety.webp"
+                alt="Engineers in safety helmets discussing beside a tank"
+                class="h-56 w-full bg-slate-300 object-cover"
+              />
+              <div class="p-6">
+                <h3 class="font-['Archivo'] text-xl font-semibold uppercase">
+                  Safety
+                </h3>
+                <p class="mt-3 text-sm">
+                  Our safety management system emphasizes a proactive safety
+                  culture with a focus on worker well-being, safe work
+                  practices, and environmental protection.
+                </p>
+              </div>
+            </article>
+            <article class="overflow-hidden rounded-3xl bg-white">
+              <img
+                src="images/commitment/sustainability.webp"
+                alt="Volunteers planting mangroves in blue shirts"
+                class="h-56 w-full bg-slate-300 object-cover"
+              />
+              <div class="p-6">
+                <h3 class="font-['Archivo'] text-xl font-semibold uppercase">
+                  Sustainability
+                </h3>
+                <p class="mt-3 text-sm">
+                  Sustainable development is integral to our company’s
+                  operational growth, and we are committed to making valuable
+                  contributions to achieving the Sustainable Development Goals
+                  (SDGs).
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 9. WHY JOIN TRIPATRA -->
+      <section
+        id="career"
+        class="relative overflow-hidden px-5 py-20 lg:px-20 lg:py-32"
+      >
+        <img
+          src="images/career/why-join.webp"
+          alt="Smiling colleague giving a high five in an office meeting"
+          class="absolute inset-0 h-full w-full bg-slate-200 object-cover object-right"
+        />
+        <div
+          class="absolute inset-0 bg-gradient-to-r from-white via-white/80 to-transparent"
+        ></div>
+        <div class="relative max-w-xl">
+          <h2 class="font-['Archivo'] text-3xl font-bold uppercase lg:text-4xl">
+            Why Join Tripatra
+          </h2>
+          <p class="mt-6 font-['Archivo'] text-2xl font-semibold">
+            At Tripatra, we believe that everyone has the potential to achieve
+            greatness.
+          </p>
+          <p class="mt-4">
+            We foster an environment that celebrates your unique talents,
+            capabilities, and skills, empowering you to grow alongside a diverse
+            team of passionate professionals. We tackle challenging and
+            inspiring projects across a wide range of industries, offering
+            opportunities to learn, contribute, and make a real impact.
+          </p>
+        </div>
+      </section>
+
+      <!-- 10. LATEST NEWS -->
+      <section id="news" class="px-5 py-16">
+        <h2
+          class="text-center font-['Archivo'] text-3xl font-bold uppercase lg:text-4xl"
+        >
+          Latest News
+        </h2>
+        <ul
+          id="newsList"
+          class="mx-auto mt-10 grid max-w-6xl gap-6 lg:grid-cols-[1.45fr_1fr_1fr]"
+        ></ul>
+      </section>
+
+      <!-- 11. CONTACT CHANNELS -->
+      <section id="contact" class="px-5 pb-16">
+        <h2
+          class="text-center font-['Archivo'] text-3xl font-bold uppercase lg:text-4xl"
+        >
+          Contact Channels
+        </h2>
+        <div
+          class="mx-auto mt-10 grid max-w-5xl gap-x-6 gap-y-8 rounded-3xl bg-[#eef1f7] p-6 md:grid-cols-2"
+        >
+          <div
+            class="relative rounded-2xl border-2 border-[#262262] bg-white px-5 pb-6 pt-8 text-center"
+          >
+            <h3
+              class="absolute -top-4 left-6 rounded-full bg-[#7ec22f] px-4 py-1 text-sm font-semibold text-white"
+            >
+              General Inquiry
+            </h3>
+            <a
+              href="mailto:corporate.communication@tripatra.com"
+              class="break-all underline"
+              >corporate.communication@tripatra.com</a
+            >
+          </div>
+          <div
+            class="relative rounded-2xl border-2 border-[#262262] bg-white px-5 pb-6 pt-8 text-center"
+          >
+            <h3
+              class="absolute -top-4 left-6 rounded-full bg-[#7ec22f] px-4 py-1 text-sm font-semibold text-white"
+            >
+              Supply Chain Partner
+            </h3>
+            <a
+              href="mailto:supplychainpartner@tripatra.com"
+              class="break-all underline"
+              >supplychainpartner@tripatra.com</a
+            >
+          </div>
+          <div
+            class="relative rounded-2xl border-2 border-[#262262] bg-white px-5 pb-6 pt-8 text-sm"
+          >
+            <h3
+              class="absolute -top-4 left-6 rounded-full bg-[#7ec22f] px-4 py-1 text-sm font-semibold text-white"
+            >
+              Job Inquiry
+            </h3>
+            <ul class="list-disc space-y-1 pl-5">
+              <li>
+                <strong>Job Vacancy:</strong>
+                <a
+                  href="https://tripatra.darwinbox.com/ms/candidate/careers"
+                  class="break-all underline"
+                  >tripatra.darwinbox.com/ms/candidate/careers</a
+                >
+              </li>
+              <li>
+                <strong>Job Inquiry:</strong>
+                <a
+                  href="mailto:talent.acquisition@tripatra.com"
+                  class="break-all underline"
+                  >talent.acquisition@tripatra.com</a
+                >
+              </li>
+            </ul>
+          </div>
+          <div
+            class="relative rounded-2xl border-2 border-[#262262] bg-white px-5 pb-6 pt-8 text-center"
+          >
+            <h3
+              class="absolute -top-4 left-6 rounded-full bg-[#7ec22f] px-4 py-1 text-sm font-semibold text-white"
+            >
+              Business Inquiry
+            </h3>
+            <a href="mailto:ppd@tripatra.com" class="underline"
+              >ppd@tripatra.com</a
+            >
+          </div>
+          <div
+            class="relative rounded-2xl border-2 border-[#262262] bg-white px-5 pb-6 pt-8 text-sm md:col-span-2"
+          >
+            <h3
+              class="absolute -top-4 left-6 rounded-full bg-[#7ec22f] px-4 py-1 text-sm font-semibold text-white"
+            >
+              Tripatra Whistleblowing System
+            </h3>
+            <div class="grid gap-6 md:grid-cols-3">
+              <address class="not-italic">
+                <strong>Kotak Pengaduan Komite Etika:</strong><br /><strong
+                  >TRIPATRA</strong
+                ><br />Indy Bintaro Office Park -<br />Jl. Boulevard Bintaro
+                Jaya<br />Blok B7/A6, Pd. Jaya, Kec. Pd. Aren,<br />Kota
+                Tangerang Selatan,<br />Banten 15224
+              </address>
+              <p>
+                <strong>WhatsApp:</strong><br /><a
+                  href="https://wa.me/628111689473"
+                  class="underline"
+                  >0811 1689 473</a
+                >
+              </p>
+              <p>
+                <strong>Email:</strong><br /><a
+                  href="mailto:Komite.Etika@tripatra.com"
+                  class="break-all underline"
+                  >Komite.Etika@tripatra.com</a
+                >
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- 12. FOOTER -->
+    <footer class="lg:mr-[100px]">
+      <div
+        class="grid gap-10 bg-[#e3edd2] px-5 py-12 lg:grid-cols-[1.1fr_1fr_1fr] lg:px-20"
+      >
+        <div>
+          <img
+            src="images/logo/tripatra-logo.png"
+            alt="Tripatra logo"
+            class="h-28 w-auto"
+          />
+          <p class="mt-3 font-['Archivo'] text-lg font-semibold">
+            PT Tripatra Engineers and Constructors
+          </p>
+          <address class="mt-4 not-italic leading-relaxed">
+            Indy Bintaro Office Park, Building A.<br />Jl. Boulevard Bintaro
+            Jaya Blok B7/A6<br />Sektor VII, CBD Bintaro Jaya<br />South
+            Tangerang 15224 – Indonesia
+          </address>
+        </div>
+        <nav aria-label="About company">
+          <h2 class="font-['Archivo'] text-lg font-semibold">About Company</h2>
+          <ul class="mt-4 space-y-3">
+            <li><a href="#about" class="hover:underline">About Us</a></li>
+            <li><a href="#contact" class="hover:underline">Contact Us</a></li>
+            <li><a href="#career" class="hover:underline">Careers</a></li>
+            <li>
+              <a href="#contact" class="hover:underline">Partner With Us</a>
+            </li>
+          </ul>
+        </nav>
+        <div class="flex items-end gap-4 lg:justify-end">
+          <img
+            src="images/certifications/bsi-certified.png"
+            alt="BSI certified ISO 9001, ISO 14001, ISO 45001, ISO 37001 and PAS 99"
+            class="h-24 w-auto"
+          /><img
+            src="images/certifications/hr-asia-2025.png"
+            alt="HR Asia Best Companies to Work for in Asia 2025"
+            class="h-24 w-auto"
+          />
+        </div>
+      </div>
+      <p class="bg-[#7ec22f] px-5 py-4 text-sm lg:px-20">
+        © Hak Cipta TRIPATRA.com
+      </p>
+    </footer>
+
+    <script>
+      const $ = (s) => document.querySelector(s);
+      const wrap = (i, n) => (i + n) % n;
+
+      /* Menu overlay */
+      const menu = $("#menu"),
+        menuBtn = $("#menuBtn");
+      function setMenu(open) {
+        menu.classList.toggle("translate-x-full", !open);
+        menu.classList.toggle("invisible", !open);
+        menuBtn.setAttribute("aria-expanded", open);
+        (open ? $("#q") : menuBtn).focus();
+      }
+      menuBtn.onclick = () => setMenu(true);
+      $("#menuClose").onclick = () => setMenu(false);
+      menu
+        .querySelectorAll('a[href^="#"]')
+        .forEach((a) => a.addEventListener("click", () => setMenu(false)));
+      document.addEventListener("keydown", (e) => {
+        if (
+          e.key === "Escape" &&
+          menuBtn.getAttribute("aria-expanded") === "true"
+        )
+          setMenu(false);
+      });
+
+      /* Hero slider */
+      const slides = [...document.querySelectorAll("[data-slide]")],
+        dots = $("#heroDots");
+      let cur = 0,
+        timer;
+      dots.innerHTML = slides
+        .map(
+          (_, i) =>
+            `<button type="button" aria-label="Go to slide ${i + 1}" class="group py-3"><span class="block h-0.5 w-16 bg-white/50 group-aria-[current=true]:bg-white"></span></button>`,
+        )
+        .join("");
+      const dotBtns = [...dots.children];
+      function show(n) {
+        if (n === cur) return;
+        const next = slides[n],
+          old = slides[cur];
+        next.style.transition = "none";
+        next.style.transform = "translateX(100%)";
+        next.offsetWidth;
+        [next, old].forEach(
+          (s) => (s.style.transition = "transform 700ms ease"),
+        );
+        next.style.transform = "translateX(0)";
+        old.style.transform = "translateX(-100%)";
+        cur = n;
+        mark();
+      }
+      function mark() {
+        slides.forEach((s, i) => {
+          s.inert = i !== cur;
+          if (i !== cur && s.style.transform === "")
+            s.style.transform = "translateX(100%)";
+        });
+        dotBtns.forEach((b, i) => b.setAttribute("aria-current", i === cur));
+      }
+      slides.forEach(
+        (s, i) =>
+          (s.style.transform = i === 0 ? "translateX(0)" : "translateX(100%)"),
+      );
+      dotBtns.forEach(
+        (b, i) =>
+          (b.onclick = () => {
+            show(i);
+            play();
+          }),
+      );
+      function play() {
+        clearInterval(timer);
+        if (!matchMedia("(prefers-reduced-motion: reduce)").matches)
+          timer = setInterval(() => show(wrap(cur + 1, slides.length)), 5000);
+      }
+      $("#home").addEventListener("mouseenter", () => clearInterval(timer));
+      $("#home").addEventListener("mouseleave", play);
+      $("#home").addEventListener("focusin", () => clearInterval(timer));
+      mark();
+      play();
+
+      /* Asset lifecycle ring */
+      const phases = [
+        {
+          n: "Planning Phase",
+          c: "#21b3b1",
+          v: 35,
+          l: [
+            "Conceptual Study",
+            "Feasibility Study",
+            "Basic Engineering Design",
+            "Front End Engineering Design",
+          ],
+        },
+        {
+          n: "Development Phase",
+          c: "#1b2e65",
+          v: 30,
+          l: [
+            "Detailed Engineering Design",
+            "Procurement",
+            "Construction",
+            "Commissioning and Start-up",
+          ],
+        },
+        {
+          n: "Operational Phase",
+          c: "#55b87a",
+          v: 17,
+          l: [
+            "Operation and Maintenance",
+            "Asset Integrity Management",
+            "Plant Optimization",
+            "Turnaround Support",
+          ],
+        },
+        {
+          n: "Decommissioning Phase",
+          c: "#f0c419",
+          v: 18,
+          l: [
+            "Decommissioning Study",
+            "Asset Dismantling",
+            "Waste Management",
+            "Site Restoration",
+          ],
+        },
+      ];
+      let ph = 0;
+      function drawRing() {
+        const C = 2 * Math.PI * 70;
+        let acc = 0;
+        $("#ring").innerHTML = phases
+          .map((p, i) => {
+            const len = (p.v / 100) * C,
+              mid = ((acc + p.v / 2) / 100) * 2 * Math.PI - Math.PI / 2;
+            const out =
+              `<circle cx="100" cy="100" r="70" fill="none" stroke="${p.c}" stroke-width="${i === ph ? 46 : 36}" stroke-dasharray="${len} ${C}" stroke-dashoffset="${-(acc / 100) * C}" transform="rotate(-90 100 100)"/>` +
+              `<text x="${100 + 70 * Math.cos(mid)}" y="${100 + 70 * Math.sin(mid)}" text-anchor="middle" dominant-baseline="middle" font-size="7" font-weight="700" fill="${i === 0 || i === 2 ? "#1b2e65" : i === 1 ? "#fff" : "#1b2e65"}">${p.n.replace(" Phase", "")}</text>`;
+            acc += p.v;
+            return out;
+          })
+          .join("");
+        $("#phTitle").textContent = phases[ph].n;
+        $("#phList").innerHTML = phases[ph].l
+          .map((t) => `<li>${t}</li>`)
+          .join("");
+      }
+      $("#phPrev").onclick = () => {
+        ph = wrap(ph - 1, 4);
+        drawRing();
+      };
+      $("#phNext").onclick = () => {
+        ph = wrap(ph + 1, 4);
+        drawRing();
+      };
+      drawRing();
+
+      /* Business sectors coverflow */
+      const sec = [
+        ["oilandgas", "Oil & Gas"],
+        ["petrochemical", "Petrochemical"],
+        ["renewable", "Renewable Energy"],
+        ["powerandindustrial", "Power & Industrial"],
+        ["metal", "Metal & Mineral"],
+      ];
+      let sc = 2;
+      const stage = $("#sectorStage");
+      stage.innerHTML = sec
+        .map(
+          (s) =>
+            `<figure class="absolute left-1/2 top-0 m-0 overflow-hidden rounded-3xl bg-slate-400 transition-all duration-500"><img src="images/sectors/${s[0]}.jpg" alt="${s[1]} sector" class="h-full w-full object-cover"><figcaption class="absolute inset-x-0 bottom-4 text-center font-semibold text-white drop-shadow">${s[1]}</figcaption></figure>`,
+        )
+        .join("");
+      $("#secDots").innerHTML = sec
+        .map(
+          (s, i) =>
+            `<button type="button" aria-label="Show ${s[1]}" class="group py-3"><span class="block h-0.5 w-8 bg-[#262262]/30 group-aria-[current=true]:bg-[#262262]"></span></button>`,
+        )
+        .join("");
+      function layout() {
+        const cw = Math.min(300, stage.clientWidth * 0.55);
+        stage.style.height = cw + "px";
+        [...stage.children].forEach((c, i) => {
+          const d = wrap(i - sc + 2, 5) - 2;
+          c.style.width = c.style.height = cw + "px";
+          c.style.transform = `translateX(calc(-50% + ${d * cw * 0.62}px)) scale(${1 - 0.17 * Math.abs(d)})`;
+          c.style.zIndex = 10 - Math.abs(d);
+          c.style.filter = d ? "brightness(.6)" : "";
+          c.setAttribute("aria-hidden", d !== 0);
+        });
+        [...$("#secDots").children].forEach((b, i) =>
+          b.setAttribute("aria-current", i === sc),
+        );
+      }
+      $("#secPrev").onclick = () => {
+        sc = wrap(sc - 1, 5);
+        layout();
+      };
+      $("#secNext").onclick = () => {
+        sc = wrap(sc + 1, 5);
+        layout();
+      };
+      [...$("#secDots").children].forEach(
+        (b, i) =>
+          (b.onclick = () => {
+            sc = i;
+            layout();
+          }),
+      );
+      addEventListener("resize", layout);
+      layout();
+
+      /* Client logos */
+      const clients = [
+        "Indika Logistics",
+        "Arun NGL",
+        "Pertamina",
+        "ExxonMobil",
+        "ConocoPhillips",
+        "bp",
+        "Kariangau Gapura Terminal Energi",
+        "Star Energy",
+        "Hess",
+        "eni",
+      ];
+
+      $("#clientList").innerHTML = clients
+        .map(
+          (name, i) =>
+            `<li class="flex justify-center"><img src="images/clients/client${i + 1}.png" alt="${name}" class="h-12 w-auto max-w-full object-contain"></li>`,
+        )
+        .join("");
+
+      /* Projects carousel */
+      const tags = "Engineering, Procurement and Construction";
+      $("#projTrack").innerHTML = [
+        ["clmb-plant", "The CLMB Plant Project", "Power and Industrial"],
+        [
+          "salak-brine",
+          "Salak Brine Heat Recovery Binary Power Plant Project",
+          "New and Renewable Energy",
+        ],
+        ["jangkrik-fpu", "Jangkrik Floating Production Unit", "Oil and Gas"],
+        ["epc1-banyu-urip", "EPC-1 Banyu Urip", "Oil and Gas"],
+        [
+          "mobile-power-plant-nias",
+          "Mobile Power Plant Nias",
+          "Power and Industrial",
+        ],
+        ["jakarta-tank-terminal", "Jakarta Tank Terminal", "Oil and Gas"],
+        ["emily-1", "EMILY-1 Project", "Infrastructure"],
+        ["tangguh-expansion", "Tangguh Expansion Project", "Oil and Gas"],
+        ["senoro-gas", "Senoro Gas Project", "Oil and Gas"],
+      ]
+        .map(
+          (p) =>
+            `<li class="w-[280px] shrink-0 snap-start overflow-hidden rounded-3xl bg-white hover:bg-[#e3edd2] sm:w-[383px]"><img src="images/projects/${p[0]}.webp" alt="${p[1]}" class="h-48 w-full bg-slate-300 object-cover sm:h-60"><div class="flex h-[190px] flex-col p-4"><h3 class="font-['Archivo'] text-lg font-semibold">${p[1]}</h3><p class="mt-auto flex flex-wrap gap-2 text-xs"><span class="rounded-full border border-neutral-200 px-3 py-1">Indonesia</span><span class="rounded-full border border-neutral-200 px-3 py-1">${p[2]}</span><span class="rounded-full border border-neutral-200 px-3 py-1">${tags}</span></p></div></li>`,
+        )
+        .join("");
+      $("#projPrev").onclick = () => $("#projTrack").scrollBy({ left: -400 });
+      $("#projNext").onclick = () => $("#projTrack").scrollBy({ left: 400 });
+
+      /* Latest news */
+      $("#newsList").innerHTML = [
+        [
+          "news-1-hr-asia-award",
+          "News",
+          "Tripatra Receives HR Asia Best Companies to Work for in Asia 2026 and Sustainable Workplace Awards",
+          "19/06/2026 • 5 Min Read",
+        ],
+        [
+          "news-2-engineering-teenagers",
+          "News",
+          "TRIPATRA Encourages Young Generations to Explore Engineering Through the “Engineering for Teenagers” Program",
+        ],
+        [
+          "news-3-ammonia-plant",
+          "Press Release",
+          "PT Tripatra Engineers and Constructors Supports Revitalization of Indonesia’s Oldest Ammonia Plant, Strengthening Energy Efficiency and Food Security",
+        ],
+        [
+          "news-4-saf-pome",
+          "Press Release",
+          "Tripatra Dukung Pemerintah Perkuat Pengembangan POME Untuk SAF Indonesia",
+        ],
+        [
+          "news-5-industrial-awards",
+          "News",
+          "Indonesia Industrial Services Awards 2025: Tripatra Raih Penghargaan atas Keunggulan dan Konsistensi Layanan Industri",
+        ],
+      ]
+        .map(
+          (n, i) =>
+            `<li class="${i === 0 ? "lg:row-span-2 " : ""}flex flex-col overflow-hidden rounded-3xl bg-[#f5f5f5] hover:bg-[#e3edd2]"><img src="images/news/${n[0]}.webp" alt="${n[2]}" class="${i === 0 ? "h-72 lg:h-[334px]" : "h-40"} w-full rounded-3xl bg-slate-300 object-cover"><div class="flex flex-1 flex-col p-5"><p class="text-sm font-semibold uppercase text-[#7ec22f]">${n[1]}</p><h3 class="${i === 0 ? "text-xl" : "text-base"} mt-3 font-['Archivo'] font-semibold text-black">${n[2]}</h3>${n[3] ? `<p class="mt-3 text-xs">${n[3]}</p>` : ""}<a href="#news" class="mt-auto pt-5 font-semibold ${i === 0 ? "text-lg text-[#b8903a]" : "text-sm"}">Read More →</a></div></li>`,
+        )
+        .join("");
+    </script>
+  </body>
 </html>
