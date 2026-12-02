@@ -76,7 +76,7 @@
       <nav
         id="menu"
         aria-label="Main menu"
-        class="invisible fixed right-0 top-0 z-50 flex h-full w-full translate-x-full flex-col bg-[#262262] p-8 text-white transition-[transform,visibility] duration-500 sm:w-[420px] lg:w-[500px]"
+        class="invisible fixed right-0 top-0 z-50 flex h-full w-full translate-x-full flex-col overflow-y-auto bg-[#262262] p-8 text-white transition-[transform,visibility] duration-500 sm:w-[420px] lg:w-[500px]"
       >
         <div class="flex items-center gap-4">
           <form role="search" class="flex-1" onsubmit="return false;">
@@ -109,16 +109,34 @@
         </div>
         <ul class="mt-10 space-y-6 font-['Archivo'] text-3xl font-bold">
           <li class="border-b border-white/60 pb-3">
-            <a href="#home" class="block">Home</a>
+            <a href="#home" aria-current="page" class="block">Home</a>
           </li>
           <li>
-            <a href="#about" class="block text-white/50 hover:text-white"
-              >About Us</a
+            <a
+              href="biodata.html"
+              class="block text-white/50 transition-colors duration-300 hover:text-white"
+              >Biodata</a
             >
           </li>
           <li>
-            <a href="#career" class="block text-white/50 hover:text-white"
-              >Careers</a
+            <a
+              href="contact_us.html"
+              class="block text-white/50 transition-colors duration-300 hover:text-white"
+              >Contact Us</a
+            >
+          </li>
+          <li>
+            <a
+              href="posts.html"
+              class="block text-white/50 transition-colors duration-300 hover:text-white"
+              >Posts</a
+            >
+          </li>
+          <li>
+            <a
+              href="freepage.html"
+              class="block text-white/50 transition-colors duration-300 hover:text-white"
+              >Free Page</a
             >
           </li>
         </ul>
@@ -764,7 +782,7 @@
             >
               Tripatra Whistleblowing System
             </h3>
-                        <div class="grid gap-6 md:grid-cols-3">
+            <div class="grid gap-6 md:grid-cols-3">
               <div class="flex gap-3">
                 <svg
                   class="h-8 w-8 shrink-0 text-[#7ec22f]"
@@ -859,14 +877,35 @@
             Tangerang 15224 – Indonesia
           </address>
         </div>
-        <nav aria-label="About company">
-          <h2 class="font-['Archivo'] text-lg font-semibold">About Company</h2>
+        <nav aria-label="Footer navigation">
+          <h2 class="font-['Archivo'] text-lg font-semibold">Pages</h2>
           <ul class="mt-4 space-y-3">
-            <li><a href="#about" class="hover:underline">About Us</a></li>
-            <li><a href="#contact" class="hover:underline">Contact Us</a></li>
-            <li><a href="#career" class="hover:underline">Careers</a></li>
+            <li><a href="index.html" class="hover:underline">Home</a></li>
+            <li><a href="biodata.html" class="hover:underline">Biodata</a></li>
             <li>
-              <a href="#contact" class="hover:underline">Partner With Us</a>
+              <a href="contact_us.html" class="hover:underline">Contact Us</a>
+            </li>
+            <li><a href="posts.html" class="hover:underline">Posts</a></li>
+            <li>
+              <a href="freepage.html" class="hover:underline">Free Page</a>
+            </li>
+            <li>
+              <a
+                href="https://fti.unai.edu"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="hover:underline"
+                >FTI UNAI</a
+              >
+            </li>
+            <li>
+              <a
+                href="https://www.unai.edu"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="hover:underline"
+                >UNAI Website</a
+              >
             </li>
           </ul>
         </nav>
@@ -1115,7 +1154,6 @@
         "Hess",
         "eni",
       ];
-
       $("#clientList").innerHTML = clients
         .map(
           (name, i) =>
