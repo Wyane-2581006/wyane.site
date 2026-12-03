@@ -1,12 +1,12 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en" class="scroll-smooth">
     <head>
         <meta charset="UTF-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
-        <title>Posts | API Data Fetch – Tripatra Project</title>
+        <title>Contact Us | Student Registration Form – Tripatra Project</title>
         <meta
             name="description"
-            content="Fetching and displaying structured post data from JSONPlaceholder API using JavaScript Fetch API and Tailwind CSS."
+            content="Student registration demonstration form with JavaScript validation and responsive Tailwind CSS layout."
         />
         <link rel="icon" type="image/png" href="images/logo/tripatra-logo.png" />
         <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -125,16 +125,18 @@
                             Biodata
                         </a>
                     </li>
-                    <li>
-                        <a
-                            href="contact_us.html"
-                            class="block text-white/50 transition-colors duration-300 hover:text-white"
-                        >
+                    <li class="border-b border-white/60 pb-3">
+                        <a href="contact_us.html" aria-current="page" class="block">
                             Contact Us
                         </a>
                     </li>
-                    <li class="border-b border-white/60 pb-3">
-                        <a href="posts.html" aria-current="page" class="block">Posts</a>
+                    <li>
+                        <a
+                            href="posts.html"
+                            class="block text-white/50 transition-colors duration-300 hover:text-white"
+                        >
+                            Posts
+                        </a>
                     </li>
                     <li>
                         <a
@@ -227,152 +229,305 @@
                     <p
                         class="inline-block rounded-full bg-[#7ec22f]/15 px-4 py-1 text-sm font-bold uppercase tracking-wide text-[#262262]"
                     >
-                        Fetch API Demo
+                        Contact Us
                     </p>
                     <h1
                         class="mt-4 font-['Archivo'] text-3xl font-bold uppercase leading-tight sm:text-5xl"
                     >
-                        External Post Data
+                        Student Registration Form
                     </h1>
                     <p class="mx-auto mt-4 max-w-2xl text-base text-neutral-700 sm:text-lg">
-                        Retrieving post data dynamically using the JavaScript Fetch API
-                        based on Student ID (NIM) <strong class="font-bold">2581006</strong>
-                        (last two digits
-                        <code class="rounded bg-white/80 px-1.5 py-0.5 font-semibold">06</code>
-                        → Post ID <strong class="font-bold">6</strong>).
+                        Complete the form below to test client-side validation. Please use
+                        fictional sample data—this is a front-end demonstration form and does
+                        not transmit or store personal information.
                     </p>
                 </div>
             </section>
 
-            <!-- FETCHED POST CONTENT -->
+            <!-- REGISTRATION FORM SECTION -->
             <section class="px-5 py-12 lg:px-20 lg:py-20">
-                <div class="mx-auto max-w-4xl space-y-6">
-                    <!-- Endpoint & Action Bar -->
+                <div class="mx-auto max-w-4xl">
                     <div
-                        class="flex flex-col gap-4 rounded-3xl bg-[#f5f5f5] p-5 sm:flex-row sm:items-center sm:justify-between sm:px-8"
+                        class="rounded-3xl border border-neutral-200 bg-white p-6 shadow-xl sm:p-10"
                     >
-                        <div class="min-w-0">
-                            <p class="text-xs font-bold uppercase tracking-wider text-neutral-500">
-                                API Endpoint
-                            </p>
-                            <p
-                                id="endpointUrl"
-                                class="mt-1 break-all font-mono text-sm font-semibold text-[#262262]"
-                            >
-                                https://jsonplaceholder.typicode.com/posts/6
-                            </p>
-                        </div>
-                        <button
-                            id="reloadBtn"
-                            type="button"
-                            class="shrink-0 rounded-full bg-[#262262] px-6 py-2.5 font-['Archivo'] text-sm font-semibold text-white transition duration-300 ease-out hover:bg-[#7ec22f] focus:outline-none focus:ring-4 focus:ring-[#7ec22f]/30 active:scale-95"
-                        >
-                            Refresh Data
-                        </button>
-                    </div>
-
-                    <!-- Dynamic Output Region -->
-                    <div id="postContainer" aria-live="polite">
-                        <!-- Loading State -->
+                        <!-- Success Banner -->
                         <div
-                            id="loadingState"
-                            class="flex flex-col items-center justify-center rounded-3xl border border-neutral-200 bg-white p-10 text-center shadow-lg"
+                            id="formSuccess"
+                            role="status"
+                            aria-live="polite"
+                            class="mb-6 hidden rounded-2xl border-2 border-[#7ec22f] bg-[#e3edd2]/60 p-4 text-[#262262]"
                         >
-                            <div
-                                class="h-10 w-10 animate-spin rounded-full border-4 border-[#e3edd2] border-t-[#262262]"
-                                aria-hidden="true"
-                            ></div>
-                            <p class="mt-4 font-['Archivo'] text-lg font-semibold">
-                                Loading post data...
-                            </p>
-                            <p class="mt-1 text-sm text-neutral-600">
-                                Fetching Post ID 6 from JSONPlaceholder API.
-                            </p>
-                        </div>
-
-                        <!-- Error State -->
-                        <div
-                            id="errorState"
-                            role="alert"
-                            class="hidden rounded-3xl border-2 border-red-500 bg-red-50 p-8 text-center text-red-900 shadow-lg"
-                        >
-                            <svg
-                                class="mx-auto h-12 w-12 text-red-600"
-                                viewBox="0 0 24 24"
-                                fill="none"
-                                stroke="currentColor"
-                                stroke-width="2"
-                                stroke-linecap="round"
-                                stroke-linejoin="round"
-                                aria-hidden="true"
-                            >
-                                <circle cx="12" cy="12" r="10" />
-                                <path d="M12 8v4M12 16h.01" />
-                            </svg>
-                            <h2 class="mt-4 font-['Archivo'] text-xl font-bold">
-                                Unable to Load Post Data
-                            </h2>
-                            <p id="errorMessage" class="mt-2 text-sm sm:text-base"></p>
-                            <button
-                                id="retryBtn"
-                                type="button"
-                                class="mt-6 rounded-full bg-red-600 px-7 py-2.5 font-['Archivo'] text-sm font-semibold text-white transition duration-300 ease-out hover:bg-red-700 active:scale-95"
-                            >
-                                Try Again
-                            </button>
-                        </div>
-
-                        <!-- Success Card -->
-                        <article
-                            id="postCard"
-                            class="hidden overflow-hidden rounded-3xl border border-neutral-200 bg-white shadow-xl transition duration-300 ease-out hover:shadow-2xl"
-                        >
-                            <div
-                                class="flex flex-wrap items-center justify-between gap-3 bg-[#262262] px-6 py-5 text-white sm:px-8"
-                            >
-                                <div class="flex items-center gap-3">
-                                    <span
-                                        class="rounded-full bg-[#7ec22f] px-4 py-1 font-['Archivo'] text-sm font-bold text-white"
-                                    >
-                                        Post ID: <span id="postIdValue">-</span>
-                                    </span>
-                                    <span
-                                        class="rounded-full bg-white/15 px-3 py-1 text-xs font-semibold"
-                                    >
-                                        User ID: <span id="postUserIdValue">-</span>
-                                    </span>
-                                </div>
-                                <span class="text-xs font-semibold text-white/80">
-                                    Source: JSONPlaceholder REST API
-                                </span>
-                            </div>
-
-                            <div class="space-y-6 p-6 sm:p-10">
+                            <div class="flex items-start gap-3">
+                                <svg
+                                    class="mt-0.5 h-6 w-6 shrink-0 text-[#5a921b]"
+                                    viewBox="0 0 24 24"
+                                    fill="none"
+                                    stroke="currentColor"
+                                    stroke-width="2.5"
+                                    stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                    aria-hidden="true"
+                                >
+                                    <circle cx="12" cy="12" r="10" />
+                                    <path d="M8 12l3 3 5-5" />
+                                </svg>
                                 <div>
-                                    <p
-                                        class="text-xs font-bold uppercase tracking-wider text-[#7ec22f]"
-                                    >
-                                        Post Title
+                                    <p class="font-['Archivo'] font-bold">
+                                        Validation successful—this is a demonstration form.
                                     </p>
-                                    <h2
-                                        id="postTitleValue"
-                                        class="mt-2 font-['Archivo'] text-2xl font-bold capitalize leading-snug text-[#262262] sm:text-3xl"
-                                    ></h2>
+                                    <p class="mt-1 text-sm text-neutral-700">
+                                        All fields passed validation. No personal data was collected,
+                                        transmitted, or stored, and the form has been cleared.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Error Summary Banner -->
+                        <div
+                            id="formErrorSummary"
+                            role="alert"
+                            aria-live="assertive"
+                            class="mb-6 hidden rounded-2xl border-2 border-red-500 bg-red-50 p-4 text-red-900"
+                        >
+                            <p class="font-['Archivo'] font-bold">
+                                Please correct the following before submitting:
+                            </p>
+                            <ul
+                                id="errorSummaryList"
+                                class="mt-2 list-disc space-y-1 pl-5 text-sm font-medium"
+                            ></ul>
+                        </div>
+
+                        <form id="registrationForm" novalidate class="space-y-6">
+                            <div class="grid gap-6 md:grid-cols-2">
+                                <!-- Full Name -->
+                                <div>
+                                    <label
+                                        for="fullName"
+                                        class="block text-sm font-bold text-[#262262]"
+                                    >
+                                        Full Name <span class="text-red-600">*</span>
+                                    </label>
+                                    <input
+                                        id="fullName"
+                                        name="fullName"
+                                        type="text"
+                                        autocomplete="off"
+                                        placeholder="e.g. Budi Santoso"
+                                        class="mt-2 w-full rounded-2xl border-2 border-neutral-300 bg-[#f9fafb] px-4 py-3 text-base text-[#262262] transition duration-200 ease-out placeholder:text-neutral-400 hover:border-[#262262]/60 focus:border-[#7ec22f] focus:bg-white focus:outline-none focus:ring-4 focus:ring-[#7ec22f]/25"
+                                    />
+                                    <p
+                                        id="err-fullName"
+                                        class="mt-1.5 hidden text-sm font-semibold text-red-600"
+                                    ></p>
                                 </div>
 
-                                <div class="border-t border-neutral-200 pt-6">
-                                    <p
-                                        class="text-xs font-bold uppercase tracking-wider text-neutral-500"
+                                <!-- Student ID (NIM) -->
+                                <div>
+                                    <label
+                                        for="nim"
+                                        class="block text-sm font-bold text-[#262262]"
                                     >
-                                        Post Body
+                                        Student ID (NIM) <span class="text-red-600">*</span>
+                                    </label>
+                                    <input
+                                        id="nim"
+                                        name="nim"
+                                        type="text"
+                                        autocomplete="off"
+                                        placeholder="e.g. 2581099"
+                                        class="mt-2 w-full rounded-2xl border-2 border-neutral-300 bg-[#f9fafb] px-4 py-3 text-base text-[#262262] transition duration-200 ease-out placeholder:text-neutral-400 hover:border-[#262262]/60 focus:border-[#7ec22f] focus:bg-white focus:outline-none focus:ring-4 focus:ring-[#7ec22f]/25"
+                                    />
+                                    <p
+                                        id="err-nim"
+                                        class="mt-1.5 hidden text-sm font-semibold text-red-600"
+                                    ></p>
+                                </div>
+
+                                <!-- Email Address -->
+                                <div>
+                                    <label
+                                        for="email"
+                                        class="block text-sm font-bold text-[#262262]"
+                                    >
+                                        Email Address <span class="text-red-600">*</span>
+                                    </label>
+                                    <input
+                                        id="email"
+                                        name="email"
+                                        type="email"
+                                        autocomplete="off"
+                                        placeholder="e.g. budi.santoso@example.com"
+                                        class="mt-2 w-full rounded-2xl border-2 border-neutral-300 bg-[#f9fafb] px-4 py-3 text-base text-[#262262] transition duration-200 ease-out placeholder:text-neutral-400 hover:border-[#262262]/60 focus:border-[#7ec22f] focus:bg-white focus:outline-none focus:ring-4 focus:ring-[#7ec22f]/25"
+                                    />
+                                    <p
+                                        id="err-email"
+                                        class="mt-1.5 hidden text-sm font-semibold text-red-600"
+                                    ></p>
+                                </div>
+
+                                <!-- Phone Number -->
+                                <div>
+                                    <label
+                                        for="phone"
+                                        class="block text-sm font-bold text-[#262262]"
+                                    >
+                                        Phone Number <span class="text-red-600">*</span>
+                                    </label>
+                                    <input
+                                        id="phone"
+                                        name="phone"
+                                        type="text"
+                                        inputmode="numeric"
+                                        autocomplete="off"
+                                        placeholder="e.g. 081234567890"
+                                        class="mt-2 w-full rounded-2xl border-2 border-neutral-300 bg-[#f9fafb] px-4 py-3 text-base text-[#262262] transition duration-200 ease-out placeholder:text-neutral-400 hover:border-[#262262]/60 focus:border-[#7ec22f] focus:bg-white focus:outline-none focus:ring-4 focus:ring-[#7ec22f]/25"
+                                    />
+                                    <p class="mt-1 text-xs text-neutral-500">
+                                        Digits only, minimum 10 digits.
                                     </p>
                                     <p
-                                        id="postBodyValue"
-                                        class="mt-3 text-base leading-relaxed text-neutral-700 sm:text-lg"
+                                        id="err-phone"
+                                        class="mt-1 hidden text-sm font-semibold text-red-600"
+                                    ></p>
+                                </div>
+
+                                <!-- Faculty / Major -->
+                                <div>
+                                    <label
+                                        for="faculty"
+                                        class="block text-sm font-bold text-[#262262]"
+                                    >
+                                        Faculty / Major <span class="text-red-600">*</span>
+                                    </label>
+                                    <select
+                                        id="faculty"
+                                        name="faculty"
+                                        class="mt-2 w-full rounded-2xl border-2 border-neutral-300 bg-[#f9fafb] px-4 py-3 text-base text-[#262262] transition duration-200 ease-out hover:border-[#262262]/60 focus:border-[#7ec22f] focus:bg-white focus:outline-none focus:ring-4 focus:ring-[#7ec22f]/25"
+                                    >
+                                        <option value="">-- Select Faculty / Major --</option>
+                                        <option value="FTI - Informatics Engineering">
+                                            Faculty of Information Technology – Informatics Engineering
+                                        </option>
+                                        <option value="FTI - Information Systems">
+                                            Faculty of Information Technology – Information Systems
+                                        </option>
+                                        <option value="FE - Management / Accounting">
+                                            Faculty of Economics – Management / Accounting
+                                        </option>
+                                        <option value="FIK - Nursing">
+                                            Faculty of Nursing – Nursing Science
+                                        </option>
+                                        <option value="FKIP - Education">
+                                            Faculty of Teacher Training &amp; Education
+                                        </option>
+                                        <option value="FMIPA - Mathematics & Science">
+                                            Faculty of Mathematics &amp; Natural Sciences
+                                        </option>
+                                    </select>
+                                    <p
+                                        id="err-faculty"
+                                        class="mt-1.5 hidden text-sm font-semibold text-red-600"
+                                    ></p>
+                                </div>
+
+                                <!-- Date of Birth -->
+                                <div>
+                                    <label
+                                        for="dob"
+                                        class="block text-sm font-bold text-[#262262]"
+                                    >
+                                        Date of Birth <span class="text-red-600">*</span>
+                                    </label>
+                                    <input
+                                        id="dob"
+                                        name="dob"
+                                        type="date"
+                                        class="mt-2 w-full rounded-2xl border-2 border-neutral-300 bg-[#f9fafb] px-4 py-3 text-base text-[#262262] transition duration-200 ease-out hover:border-[#262262]/60 focus:border-[#7ec22f] focus:bg-white focus:outline-none focus:ring-4 focus:ring-[#7ec22f]/25"
+                                    />
+                                    <p
+                                        id="err-dob"
+                                        class="mt-1.5 hidden text-sm font-semibold text-red-600"
                                     ></p>
                                 </div>
                             </div>
-                        </article>
+
+                            <!-- Gender -->
+                            <fieldset id="genderGroup">
+                                <legend class="block text-sm font-bold text-[#262262]">
+                                    Gender <span class="text-red-600">*</span>
+                                </legend>
+                                <div class="mt-2 grid gap-4 sm:grid-cols-2">
+                                    <label
+                                        class="flex cursor-pointer items-center gap-3 rounded-2xl border-2 border-neutral-300 bg-[#f9fafb] px-4 py-3 transition duration-200 ease-out hover:border-[#262262]/60 focus-within:border-[#7ec22f] focus-within:bg-white focus-within:ring-4 focus-within:ring-[#7ec22f]/25 has-[:checked]:border-[#262262] has-[:checked]:bg-[#e3edd2]/50"
+                                    >
+                                        <input
+                                            id="genderMale"
+                                            type="radio"
+                                            name="gender"
+                                            value="Male"
+                                            class="h-5 w-5 accent-[#262262]"
+                                        />
+                                        <span class="font-semibold">Male</span>
+                                    </label>
+                                    <label
+                                        class="flex cursor-pointer items-center gap-3 rounded-2xl border-2 border-neutral-300 bg-[#f9fafb] px-4 py-3 transition duration-200 ease-out hover:border-[#262262]/60 focus-within:border-[#7ec22f] focus-within:bg-white focus-within:ring-4 focus-within:ring-[#7ec22f]/25 has-[:checked]:border-[#262262] has-[:checked]:bg-[#e3edd2]/50"
+                                    >
+                                        <input
+                                            id="genderFemale"
+                                            type="radio"
+                                            name="gender"
+                                            value="Female"
+                                            class="h-5 w-5 accent-[#262262]"
+                                        />
+                                        <span class="font-semibold">Female</span>
+                                    </label>
+                                </div>
+                                <p
+                                    id="err-gender"
+                                    class="mt-1.5 hidden text-sm font-semibold text-red-600"
+                                ></p>
+                            </fieldset>
+
+                            <!-- Address -->
+                            <div>
+                                <label
+                                    for="address"
+                                    class="block text-sm font-bold text-[#262262]"
+                                >
+                                    Address <span class="text-red-600">*</span>
+                                </label>
+                                <textarea
+                                    id="address"
+                                    name="address"
+                                    rows="4"
+                                    placeholder="e.g. Jl. Kolonel Masturi No. 288, Parongpong, Bandung Barat"
+                                    class="mt-2 w-full rounded-2xl border-2 border-neutral-300 bg-[#f9fafb] px-4 py-3 text-base text-[#262262] transition duration-200 ease-out placeholder:text-neutral-400 hover:border-[#262262]/60 focus:border-[#7ec22f] focus:bg-white focus:outline-none focus:ring-4 focus:ring-[#7ec22f]/25"
+                                ></textarea>
+                                <p
+                                    id="err-address"
+                                    class="mt-1.5 hidden text-sm font-semibold text-red-600"
+                                ></p>
+                            </div>
+
+                            <!-- Actions -->
+                            <div class="flex flex-col gap-3 pt-2 sm:flex-row sm:items-center">
+                                <button
+                                    type="submit"
+                                    class="w-full rounded-full bg-[#262262] px-8 py-3.5 font-['Archivo'] text-base font-semibold text-white transition duration-300 ease-out hover:bg-[#7ec22f] focus:outline-none focus:ring-4 focus:ring-[#7ec22f]/30 active:scale-95 sm:w-auto"
+                                >
+                                    Submit Registration
+                                </button>
+                                <button
+                                    id="resetBtn"
+                                    type="button"
+                                    class="w-full rounded-full border-2 border-[#262262] px-8 py-3.5 font-['Archivo'] text-base font-semibold text-[#262262] transition duration-300 ease-out hover:bg-[#eef1f7] focus:outline-none focus:ring-4 focus:ring-[#262262]/20 active:scale-95 sm:w-auto"
+                                >
+                                    Clear Form
+                                </button>
+                            </div>
+                        </form>
                     </div>
                 </div>
             </section>
@@ -475,62 +630,184 @@
                 }
             });
 
-            /* Fetch Post by NIM rule */
-            const STUDENT_NIM = "2581006";
+            /* Student Registration Form validation */
+            const form = $("#registrationForm");
+            const successBanner = $("#formSuccess");
+            const errorSummary = $("#formErrorSummary");
+            const errorSummaryList = $("#errorSummaryList");
 
-            function getPostIdFromNim(nim) {
-                const lastTwo = parseInt(nim.slice(-2), 10);
-                return lastTwo === 0 ? 100 : lastTwo;
-            }
+            const fieldIds = [
+                "fullName",
+                "nim",
+                "email",
+                "phone",
+                "faculty",
+                "dob",
+                "address",
+            ];
 
-            const postId = getPostIdFromNim(STUDENT_NIM);
-            const apiUrl = `https://jsonplaceholder.typicode.com/posts/${postId}`;
-            $("#endpointUrl").textContent = apiUrl;
-
-            const loadingState = $("#loadingState");
-            const errorState = $("#errorState");
-            const errorMessage = $("#errorMessage");
-            const postCard = $("#postCard");
-
-            function showState(state) {
-                loadingState.classList.toggle("hidden", state !== "loading");
-                errorState.classList.toggle("hidden", state !== "error");
-                postCard.classList.toggle("hidden", state !== "success");
-            }
-
-            async function loadPost() {
-                showState("loading");
-                try {
-                    const response = await fetch(apiUrl);
-                    if (!response.ok) {
-                        throw new Error(
-                            `Request failed with status ${response.status} (${response.statusText || "Error"}).`
-                        );
+            function setFieldError(key, message) {
+                const errEl = $(`#err-${key}`);
+                const inputEl = $(`#${key}`);
+                if (message) {
+                    errEl.textContent = message;
+                    errEl.classList.remove("hidden");
+                    if (inputEl) {
+                        inputEl.classList.add("border-red-600", "bg-red-50/40");
+                        inputEl.classList.remove("border-neutral-300", "bg-[#f9fafb]");
+                        inputEl.setAttribute("aria-invalid", "true");
                     }
-
-                    const data = await response.json();
-                    if (!data || data.id == null || !data.title || !data.body) {
-                        throw new Error(
-                            "No valid post content was returned by the server."
-                        );
+                } else {
+                    errEl.textContent = "";
+                    errEl.classList.add("hidden");
+                    if (inputEl) {
+                        inputEl.classList.remove("border-red-600", "bg-red-50/40");
+                        inputEl.classList.add("border-neutral-300", "bg-[#f9fafb]");
+                        inputEl.removeAttribute("aria-invalid");
                     }
-
-                    $("#postIdValue").textContent = data.id;
-                    $("#postUserIdValue").textContent = data.userId ?? "-";
-                    $("#postTitleValue").textContent = data.title;
-                    $("#postBodyValue").textContent = data.body;
-                    showState("success");
-                } catch (err) {
-                    errorMessage.textContent =
-                        err.message ||
-                        "Could not connect to JSONPlaceholder API. Please check your internet connection and try again.";
-                    showState("error");
                 }
             }
 
-            $("#reloadBtn").addEventListener("click", loadPost);
-            $("#retryBtn").addEventListener("click", loadPost);
-            loadPost();
+            function clearAllFeedback() {
+                fieldIds.forEach((id) => setFieldError(id, ""));
+                $("#err-gender").textContent = "";
+                $("#err-gender").classList.add("hidden");
+                errorSummary.classList.add("hidden");
+                errorSummaryList.innerHTML = "";
+            }
+
+            fieldIds.forEach((id) => {
+                const el = $(`#${id}`);
+                el.addEventListener("input", () => setFieldError(id, ""));
+                el.addEventListener("change", () => setFieldError(id, ""));
+            });
+
+            document.querySelectorAll('input[name="gender"]').forEach((radio) => {
+                radio.addEventListener("change", () => {
+                    $("#err-gender").textContent = "";
+                    $("#err-gender").classList.add("hidden");
+                });
+            });
+
+            $("#resetBtn").addEventListener("click", () => {
+                form.reset();
+                clearAllFeedback();
+                successBanner.classList.add("hidden");
+            });
+
+            form.addEventListener("submit", (e) => {
+                e.preventDefault();
+                clearAllFeedback();
+                successBanner.classList.add("hidden");
+
+                const errors = [];
+                const fullName = $("#fullName").value.trim();
+                const nim = $("#nim").value.trim();
+                const email = $("#email").value.trim();
+                const phone = $("#phone").value.trim();
+                const faculty = $("#faculty").value;
+                const dob = $("#dob").value;
+                const gender = document.querySelector('input[name="gender"]:checked');
+                const address = $("#address").value.trim();
+
+                if (!fullName) {
+                    errors.push({
+                        key: "fullName",
+                        focusEl: $("#fullName"),
+                        msg: "Full Name is required.",
+                    });
+                }
+                if (!nim) {
+                    errors.push({
+                        key: "nim",
+                        focusEl: $("#nim"),
+                        msg: "Student ID (NIM) is required.",
+                    });
+                }
+                if (!email) {
+                    errors.push({
+                        key: "email",
+                        focusEl: $("#email"),
+                        msg: "Email Address is required.",
+                    });
+                } else if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) {
+                    errors.push({
+                        key: "email",
+                        focusEl: $("#email"),
+                        msg: "Please enter a valid email address (e.g. name@example.com).",
+                    });
+                }
+                if (!phone) {
+                    errors.push({
+                        key: "phone",
+                        focusEl: $("#phone"),
+                        msg: "Phone Number is required.",
+                    });
+                } else if (!/^\d+$/.test(phone)) {
+                    errors.push({
+                        key: "phone",
+                        focusEl: $("#phone"),
+                        msg: "Phone Number must contain numeric digits only (0–9).",
+                    });
+                } else if (phone.length < 10) {
+                    errors.push({
+                        key: "phone",
+                        focusEl: $("#phone"),
+                        msg: "Phone Number must be at least 10 digits long.",
+                    });
+                }
+                if (!faculty) {
+                    errors.push({
+                        key: "faculty",
+                        focusEl: $("#faculty"),
+                        msg: "Please select a Faculty / Major.",
+                    });
+                }
+                if (!dob) {
+                    errors.push({
+                        key: "dob",
+                        focusEl: $("#dob"),
+                        msg: "Date of Birth is required.",
+                    });
+                }
+                if (!gender) {
+                    errors.push({
+                        key: "gender",
+                        focusEl: $("#genderMale"),
+                        msg: "Please select a Gender (Male or Female).",
+                    });
+                }
+                if (!address) {
+                    errors.push({
+                        key: "address",
+                        focusEl: $("#address"),
+                        msg: "Address is required.",
+                    });
+                }
+
+                if (errors.length > 0) {
+                    errors.forEach((err) => {
+                        if (err.key === "gender") {
+                            $("#err-gender").textContent = err.msg;
+                            $("#err-gender").classList.remove("hidden");
+                        } else {
+                            setFieldError(err.key, err.msg);
+                        }
+                    });
+                    errorSummaryList.innerHTML = errors
+                        .map((err) => `<li>${err.msg}</li>`)
+                        .join("");
+                    errorSummary.classList.remove("hidden");
+                    errorSummary.scrollIntoView({ behavior: "smooth", block: "nearest" });
+                    errors[0].focusEl.focus();
+                    return;
+                }
+
+                form.reset();
+                clearAllFeedback();
+                successBanner.classList.remove("hidden");
+                successBanner.scrollIntoView({ behavior: "smooth", block: "nearest" });
+            });
         </script>
     </body>
 </html>
