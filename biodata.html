@@ -1,530 +1,674 @@
 <!DOCTYPE html>
 <html lang="en" class="scroll-smooth">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Biodata | Wyane Christian Edgard Panjaitan</title>
-    <meta
-      name="description"
-      content="Biodata of Wyane Christian Edgard Panjaitan, student of the Faculty of Information Technology."
-    />
-    <link rel="icon" type="image/png" href="images/logo/tripatra-logo.png" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700&family=Quicksand:wght@400;500;600;700&display=swap"
-      rel="stylesheet"
-    />
-    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-  </head>
-  <body
-    class="overflow-x-hidden bg-white font-['Quicksand'] text-[#262262] [&_:focus-visible]:outline-[3px] [&_:focus-visible]:outline-offset-2 [&_:focus-visible]:outline-[#f59e0b]"
-  >
-    <a
-      href="#main"
-      class="sr-only focus:not-sr-only focus:fixed focus:left-2 focus:top-2 focus:z-[70] focus:rounded focus:bg-white focus:p-3"
-      >Skip to content</a
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <title>Biodata | Wyane Christian Edgard Panjaitan</title>
+        <meta
+            name="description"
+            content="Biodata of Wyane Christian Edgard Panjaitan, student of the Faculty of Information Technology."
+        />
+        <link rel="icon" type="image/png" href="images/logo/tripatra-logo.png" />
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700&family=Quicksand:wght@400;500;600;700&display=swap"
+            rel="stylesheet"
+        />
+        <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    </head>
+    <body
+        class="overflow-x-hidden bg-white font-['Quicksand'] text-[#262262] [&_:focus-visible]:outline-[3px] [&_:focus-visible]:outline-offset-2 [&_:focus-visible]:outline-[#f59e0b]"
     >
+        <a
+            href="#main"
+            class="sr-only focus:not-sr-only focus:fixed focus:left-2 focus:top-2 focus:z-[70] focus:rounded focus:bg-white focus:p-3"
+        >
+            Skip to content
+        </a>
 
-    <!-- HEADER (same as homepage) -->
-    <header>
-      <div class="fixed inset-x-0 top-0 z-20 h-20 bg-white lg:hidden"></div>
-      <a href="index.html" class="fixed left-4 top-3 z-30 lg:left-20 lg:top-5"
-        ><img
-          src="images/logo/tripatra-logo 1.png"
-          alt="Tripatra – Member of Indika Energy Group"
-          class="h-14 w-auto lg:h-20"
-      /></a>
-      <div
-        class="fixed right-0 top-0 z-40 flex h-20 w-20 items-center justify-center bg-[#262262] lg:right-3 lg:top-1 lg:h-[calc(100vh-8px)] lg:w-[90px] lg:flex-col lg:justify-between lg:rounded-3xl lg:py-8"
-      >
-        <button
-          id="menuBtn"
-          type="button"
-          aria-expanded="false"
-          aria-controls="menu"
-          aria-label="Open menu"
-          class="p-3 text-white transition-transform duration-300 ease-out hover:scale-110 active:scale-95"
-        >
-          <svg
-            class="h-7 w-7"
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="2.5"
-            stroke-linecap="round"
-            aria-hidden="true"
-          >
-            <path d="M4 6h16M8 12h12M12 18h8" />
-          </svg>
-        </button>
-        <svg
-          class="hidden h-12 w-12 text-white lg:block"
-          viewBox="0 0 40 40"
-          fill="none"
-          stroke="currentColor"
-          stroke-width="3"
-          stroke-linecap="round"
-          aria-hidden="true"
-        >
-          <path
-            d="M20 4v10M20 26v10M4 20h10M26 20h10M9 9l7 7M24 24l7 7M31 9l-7 7M16 24l-7 7"
-          />
-        </svg>
-      </div>
-      <nav
-        id="menu"
-        aria-label="Main menu"
-        class="invisible fixed right-0 top-0 z-50 flex h-full w-full translate-x-full flex-col overflow-y-auto bg-[#262262] p-8 text-white transition-[transform,visibility] duration-500 ease-out sm:w-[420px] lg:w-[500px]"
-      >
-        <div class="flex items-center gap-4">
-          <form role="search" class="flex-1" onsubmit="return false;">
-            <label for="q" class="sr-only">Search</label>
-            <input
-              id="q"
-              type="search"
-              placeholder="Search"
-              class="w-full rounded-full border border-white bg-transparent px-5 py-2 text-white transition-colors duration-300 placeholder:text-white/70 focus:bg-white/10 focus:outline-none"
-            />
-          </form>
-          <button
-            id="menuClose"
-            type="button"
-            aria-label="Close menu"
-            class="p-2 transition-transform duration-300 ease-out hover:rotate-90 active:scale-95"
-          >
-            <svg
-              class="h-7 w-7"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="2.5"
-              stroke-linecap="round"
-              aria-hidden="true"
-            >
-              <path d="M5 5l14 14M19 5L5 19" />
-            </svg>
-          </button>
-        </div>
-        <ul class="mt-10 space-y-6 font-['Archivo'] text-3xl font-bold">
-          <li>
-            <a
-              href="index.html"
-              class="block text-white/50 transition-colors duration-300 hover:text-white"
-              >Home</a
-            >
-          </li>
-          <li class="border-b border-white/60 pb-3">
-            <a href="biodata.html" aria-current="page" class="block">Biodata</a>
-          </li>
-          <li>
-            <a
-              href="contact_us.html"
-              class="block text-white/50 transition-colors duration-300 hover:text-white"
-              >Contact Us</a
-            >
-          </li>
-          <li>
-            <a
-              href="posts.html"
-              class="block text-white/50 transition-colors duration-300 hover:text-white"
-              >Posts</a
-            >
-          </li>
-          <li>
-            <a
-              href="freepage.html"
-              class="block text-white/50 transition-colors duration-300 hover:text-white"
-              >Free Page</a
-            >
-          </li>
-        </ul>
-        <ul class="mt-auto flex gap-6 pt-10">
-          <li>
-            <a
-              href="https://www.facebook.com/"
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label="Facebook"
-              class="grid h-8 w-8 place-items-center rounded-full bg-white font-bold text-[#262262] transition-transform duration-300 hover:scale-110"
-              >f</a
-            >
-          </li>
-          <li>
-            <a
-              href="https://www.instagram.com/"
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label="Instagram"
-              class="grid h-8 w-8 place-items-center rounded-full bg-white text-xs font-bold text-[#262262] transition-transform duration-300 hover:scale-110"
-              >ig</a
-            >
-          </li>
-          <li>
-            <a
-              href="https://www.linkedin.com/"
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label="LinkedIn"
-              class="grid h-8 w-8 place-items-center rounded-full bg-white text-xs font-bold text-[#262262] transition-transform duration-300 hover:scale-110"
-              >in</a
-            >
-          </li>
-        </ul>
-      </nav>
-    </header>
-
-    <a
-      href="#main"
-      class="fixed bottom-6 right-4 z-30 flex flex-col items-center text-xs text-neutral-700 lg:right-[112px]"
-    >
-      <span
-        class="grid h-10 w-10 place-items-center rounded-full bg-neutral-500 text-white transition-colors duration-300 hover:bg-[#262262] active:scale-95"
-        ><svg
-          class="h-5 w-5"
-          viewBox="0 0 24 24"
-          fill="none"
-          stroke="currentColor"
-          stroke-width="2"
-          stroke-linecap="round"
-          aria-hidden="true"
-        >
-          <path d="M12 19V5M6 11l6-6 6 6" /></svg></span
-      >Back To Top</a
-    >
-
-    <main id="main" class="mt-20 lg:mr-[100px] lg:mt-0">
-      <!-- INTRO -->
-      <section
-        class="relative overflow-hidden bg-gradient-to-br from-white via-sky-100 to-emerald-100 px-5 pb-16 pt-12 lg:px-20 lg:pb-24 lg:pt-40"
-      >
-        <svg
-          class="absolute -right-24 -top-10 h-[420px] w-[420px] text-white/70"
-          viewBox="0 0 40 40"
-          fill="none"
-          stroke="currentColor"
-          stroke-width="3.5"
-          stroke-linecap="round"
-          aria-hidden="true"
-        >
-          <path
-            d="M20 4v10M20 26v10M4 20h10M26 20h10M9 9l7 7M24 24l7 7M31 9l-7 7M16 24l-7 7"
-          />
-        </svg>
-        <div
-          class="relative mx-auto grid max-w-5xl items-center gap-12 lg:grid-cols-[340px_1fr]"
-        >
-          <div class="relative mx-auto w-64 sm:w-72 lg:w-full">
+        <!-- HEADER (same as homepage) -->
+        <header>
+            <div class="fixed inset-x-0 top-0 z-20 h-20 bg-white lg:hidden"></div>
+            <a href="index.html" class="fixed left-4 top-3 z-30 lg:left-20 lg:top-5">
+                <img
+                    src="images/logo/tripatra-logo 1.png"
+                    alt="Tripatra – Member of Indika Energy Group"
+                    class="h-14 w-auto lg:h-20"
+                />
+            </a>
             <div
-              class="absolute -bottom-4 -right-4 h-full w-full rounded-[2rem] bg-[#7ec22f]/50"
-            ></div>
+                class="fixed right-0 top-0 z-40 flex h-20 w-20 items-center justify-center bg-[#262262] lg:right-3 lg:top-1 lg:h-[calc(100vh-8px)] lg:w-[90px] lg:flex-col lg:justify-between lg:rounded-3xl lg:py-8"
+            >
+                <button
+                    id="menuBtn"
+                    type="button"
+                    aria-expanded="false"
+                    aria-controls="menu"
+                    aria-label="Open menu"
+                    class="p-3 text-white transition-transform duration-300 ease-out hover:scale-110 active:scale-95"
+                >
+                    <svg
+                        class="h-7 w-7"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2.5"
+                        stroke-linecap="round"
+                        aria-hidden="true"
+                    >
+                        <path d="M4 6h16M8 12h12M12 18h8" />
+                    </svg>
+                </button>
+                <svg
+                    class="hidden h-12 w-12 text-white lg:block"
+                    viewBox="0 0 40 40"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="3"
+                    stroke-linecap="round"
+                    aria-hidden="true"
+                >
+                    <path
+                        d="M20 4v10M20 26v10M4 20h10M26 20h10M9 9l7 7M24 24l7 7M31 9l-7 7M16 24l-7 7"
+                    />
+                </svg>
+            </div>
+            <nav
+                id="menu"
+                aria-label="Main menu"
+                class="invisible fixed right-0 top-0 z-50 flex h-full w-full translate-x-full flex-col overflow-y-auto bg-[#262262] p-8 text-white transition-[transform,visibility] duration-500 ease-out sm:w-[420px] lg:w-[500px]"
+            >
+                <div class="flex items-center gap-4">
+                    <form role="search" class="flex-1" onsubmit="return false;">
+                        <label for="q" class="sr-only">Search</label>
+                        <input
+                            id="q"
+                            type="search"
+                            placeholder="Search"
+                            class="w-full rounded-full border border-white bg-transparent px-5 py-2 text-white transition-colors duration-300 placeholder:text-white/70 focus:bg-white/10 focus:outline-none"
+                        />
+                    </form>
+                    <button
+                        id="menuClose"
+                        type="button"
+                        aria-label="Close menu"
+                        class="p-2 transition-transform duration-300 ease-out hover:rotate-90 active:scale-95"
+                    >
+                        <svg
+                            class="h-7 w-7"
+                            viewBox="0 0 24 24"
+                            fill="none"
+                            stroke="currentColor"
+                            stroke-width="2.5"
+                            stroke-linecap="round"
+                            aria-hidden="true"
+                        >
+                            <path d="M5 5l14 14M19 5L5 19" />
+                        </svg>
+                    </button>
+                </div>
+                <ul class="mt-10 space-y-6 font-['Archivo'] text-3xl font-bold">
+                    <li>
+                        <a
+                            href="index.html"
+                            class="block text-white/50 transition-colors duration-300 hover:text-white"
+                        >
+                            Home
+                        </a>
+                    </li>
+                    <li class="border-b border-white/60 pb-3">
+                        <a href="biodata.html" aria-current="page" class="block">Biodata</a>
+                    </li>
+                    <li>
+                        <a
+                            href="contact_us.html"
+                            class="block text-white/50 transition-colors duration-300 hover:text-white"
+                        >
+                            Contact Us
+                        </a>
+                    </li>
+                    <li>
+                        <a
+                            href="posts.html"
+                            class="block text-white/50 transition-colors duration-300 hover:text-white"
+                        >
+                            Posts
+                        </a>
+                    </li>
+                    <li>
+                        <a
+                            href="freepage.html"
+                            class="block text-white/50 transition-colors duration-300 hover:text-white"
+                        >
+                            Free Page
+                        </a>
+                    </li>
+                </ul>
+                <ul class="mt-auto flex gap-6 pt-10">
+                    <li>
+                        <a
+                            href="https://www.facebook.com/"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            aria-label="Facebook"
+                            class="grid h-8 w-8 place-items-center rounded-full bg-white font-bold text-[#262262] transition-transform duration-300 hover:scale-110"
+                        >
+                            f
+                        </a>
+                    </li>
+                    <li>
+                        <a
+                            href="https://www.instagram.com/"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            aria-label="Instagram"
+                            class="grid h-8 w-8 place-items-center rounded-full bg-white text-xs font-bold text-[#262262] transition-transform duration-300 hover:scale-110"
+                        >
+                            ig
+                        </a>
+                    </li>
+                    <li>
+                        <a
+                            href="https://www.linkedin.com/"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            aria-label="LinkedIn"
+                            class="grid h-8 w-8 place-items-center rounded-full bg-white text-xs font-bold text-[#262262] transition-transform duration-300 hover:scale-110"
+                        >
+                            in
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+        </header>
+
+        <a
+            href="#main"
+            class="fixed bottom-6 right-4 z-30 flex flex-col items-center text-xs text-neutral-700 lg:right-[112px]"
+        >
+            <span
+                class="grid h-10 w-10 place-items-center rounded-full bg-neutral-500 text-white transition-colors duration-300 hover:bg-[#262262] active:scale-95"
+            >
+                <svg
+                    class="h-5 w-5"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    aria-hidden="true"
+                >
+                    <path d="M12 19V5M6 11l6-6 6 6" />
+                </svg>
+            </span>
+            Back To Top
+        </a>
+
+        <main id="main" class="mt-20 lg:mr-[100px] lg:mt-0">
+            <!-- INTRO -->
+            <section
+                class="relative overflow-hidden bg-gradient-to-br from-white via-sky-100 to-emerald-100 px-5 pb-16 pt-12 lg:px-20 lg:pb-24 lg:pt-40"
+            >
+                <svg
+                    class="absolute -right-24 -top-10 h-[420px] w-[420px] text-white/70"
+                    viewBox="0 0 40 40"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="3.5"
+                    stroke-linecap="round"
+                    aria-hidden="true"
+                >
+                    <path
+                        d="M20 4v10M20 26v10M4 20h10M26 20h10M9 9l7 7M24 24l7 7M31 9l-7 7M16 24l-7 7"
+                    />
+                </svg>
+                <div
+                    class="relative mx-auto grid max-w-5xl items-center gap-12 lg:grid-cols-[340px_1fr]"
+                >
+                    <div class="relative mx-auto w-64 sm:w-72 lg:w-full">
+                        <div
+                            class="absolute -bottom-4 -right-4 h-full w-full rounded-[2rem] bg-[#7ec22f]/50"
+                        ></div>
+                        <div
+                            class="relative aspect-[4/5] overflow-hidden rounded-[2rem] bg-gradient-to-br from-[#262262] to-[#5a52b5] shadow-xl"
+                        >
+                            <svg
+                                class="absolute inset-0 m-auto h-24 w-24 text-white/40"
+                                viewBox="0 0 24 24"
+                                fill="none"
+                                stroke="currentColor"
+                                stroke-width="1.5"
+                                stroke-linecap="round"
+                                aria-hidden="true"
+                            >
+                                <circle cx="12" cy="8" r="4" />
+                                <path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7" />
+                            </svg>
+                            <img
+                                src="images/Biodata/Wyane Panjaitan.jpg"
+                                alt="Portrait of Wyane Christian Edgard Panjaitan"
+                                class="absolute inset-0 h-full w-full object-cover object-top"
+                                onerror="this.remove()"
+                            />
+                        </div>
+                    </div>
+                    <div>
+                        <h1
+                            class="font-['Archivo'] text-3xl font-bold leading-tight sm:text-5xl lg:text-6xl"
+                        >
+                            Wyane Christian Edgard Panjaitan
+                        </h1>
+                        <p class="mt-5 max-w-xl text-lg text-neutral-700">
+                            Student of the Faculty of Information Technology, learning to
+                            build websites that are well structured, responsive, and pleasant
+                            to use.
+                        </p>
+                        <div class="mt-8 flex flex-wrap gap-3">
+                            <a
+                                href="#info"
+                                class="rounded-full bg-[#262262] px-6 py-3 font-semibold text-white transition duration-300 ease-out hover:bg-[#7ec22f] active:scale-95"
+                            >
+                                Personal Information
+                            </a>
+                            <a
+                                href="#testimonial"
+                                class="rounded-full border-2 border-[#262262] px-6 py-3 font-semibold transition duration-300 ease-out hover:bg-white active:scale-95"
+                            >
+                                Read My Testimonial
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- PERSONAL INFORMATION -->
+            <section id="info" class="px-5 py-16 lg:px-20 lg:py-24">
+                <h2
+                    class="text-center font-['Archivo'] text-3xl font-bold uppercase lg:text-4xl"
+                >
+                    Personal Information
+                </h2>
+                <dl class="mx-auto mt-10 grid max-w-5xl gap-5 md:grid-cols-3">
+                    <div
+                        class="rounded-3xl bg-[#f5f5f5] p-6 transition duration-300 ease-out hover:-translate-y-1 hover:bg-[#e3edd2] hover:shadow-md"
+                    >
+                        <dt class="text-sm font-semibold text-neutral-600">Full Name</dt>
+                        <dd class="mt-2 font-['Archivo'] text-xl font-semibold">
+                            Wyane Christian Edgard Panjaitan
+                        </dd>
+                    </div>
+                    <div
+                        class="rounded-3xl bg-[#f5f5f5] p-6 transition duration-300 ease-out hover:-translate-y-1 hover:bg-[#e3edd2] hover:shadow-md"
+                    >
+                        <dt class="text-sm font-semibold text-neutral-600">
+                            Student ID (NIM)
+                        </dt>
+                        <dd class="mt-2 font-['Archivo'] text-xl font-semibold">2581006</dd>
+                    </div>
+                    <div
+                        class="rounded-3xl bg-[#f5f5f5] p-6 transition duration-300 ease-out hover:-translate-y-1 hover:bg-[#e3edd2] hover:shadow-md"
+                    >
+                        <dt class="text-sm font-semibold text-neutral-600">Faculty</dt>
+                        <dd class="mt-2 font-['Archivo'] text-xl font-semibold">
+                            Faculty of Information Technology
+                        </dd>
+                    </div>
+                </dl>
+            </section>
+
+            <!-- HOBBIES -->
+            <section id="hobbies" class="bg-[#f5f5f5] px-5 py-16 lg:px-20 lg:py-24">
+                <h2
+                    class="text-center font-['Archivo'] text-3xl font-bold uppercase lg:text-4xl"
+                >
+                    Hobbies
+                </h2>
+                <ul class="mx-auto mt-10 grid max-w-5xl gap-6 sm:grid-cols-3">
+                    <li
+                        tabindex="0"
+                        class="group relative cursor-pointer overflow-hidden rounded-3xl border-2 border-transparent bg-white p-4 shadow-sm transition-all duration-300 ease-out hover:-translate-y-2 hover:scale-[1.02] hover:border-[#7ec22f] hover:bg-[#e3edd2] hover:shadow-2xl hover:ring-4 hover:ring-[#7ec22f]/30 focus:border-[#7ec22f] focus:bg-[#e3edd2] focus:outline-none focus:ring-4 focus:ring-[#7ec22f]/30"
+                    >
+                        <div
+                            class="relative aspect-[4/3] w-full overflow-hidden rounded-2xl bg-gradient-to-br from-[#262262] to-[#21b3b1]"
+                        >
+                            <svg
+                                class="absolute inset-0 m-auto h-14 w-14 text-white/40 transition-transform duration-300 group-hover:scale-110"
+                                viewBox="0 0 24 24"
+                                fill="none"
+                                stroke="currentColor"
+                                stroke-width="1.5"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                                aria-hidden="true"
+                            >
+                                <rect x="3" y="4" width="18" height="16" rx="3" />
+                                <circle cx="8.5" cy="9.5" r="1.5" />
+                                <path d="M21 15l-5-5L5 20" />
+                            </svg>
+                            <img
+                                src="images/Biodata/swimming.jpg"
+                                alt="Swimming hobby"
+                                class="relative h-full w-full object-cover transition-transform duration-500 ease-out group-hover:scale-110"
+                                onerror="this.remove()"
+                            />
+                            <div
+                                class="pointer-events-none absolute inset-0 bg-[#262262]/15 opacity-0 transition-opacity duration-300 group-hover:opacity-100"
+                            ></div>
+                            <span
+                                class="absolute left-3 top-3 rounded-full bg-[#7ec22f] px-3 py-1 text-xs font-bold text-white opacity-0 shadow transition-all duration-300 group-hover:opacity-100"
+                            >
+                                Active Sport
+                            </span>
+                        </div>
+                        <div class="px-2 pb-2 pt-5 text-center">
+                            <div
+                                class="mx-auto mb-3 h-1 w-10 rounded-full bg-[#7ec22f]/60 transition-all duration-300 group-hover:w-24 group-hover:bg-[#7ec22f]"
+                            ></div>
+                            <h3 class="font-['Archivo'] text-xl font-bold text-[#262262]">
+                                Swimming
+                            </h3>
+                            <p class="mt-1 text-sm text-neutral-600 transition-colors duration-300 group-hover:text-[#262262]">
+                                Building stamina and refreshing the mind in the pool.
+                            </p>
+                        </div>
+                    </li>
+
+                    <li
+                        tabindex="0"
+                        class="group relative cursor-pointer overflow-hidden rounded-3xl border-2 border-transparent bg-white p-4 shadow-sm transition-all duration-300 ease-out hover:-translate-y-2 hover:scale-[1.02] hover:border-[#7ec22f] hover:bg-[#e3edd2] hover:shadow-2xl hover:ring-4 hover:ring-[#7ec22f]/30 focus:border-[#7ec22f] focus:bg-[#e3edd2] focus:outline-none focus:ring-4 focus:ring-[#7ec22f]/30"
+                    >
+                        <div
+                            class="relative aspect-[4/3] w-full overflow-hidden rounded-2xl bg-gradient-to-br from-[#262262] to-[#55b87a]"
+                        >
+                            <svg
+                                class="absolute inset-0 m-auto h-14 w-14 text-white/40 transition-transform duration-300 group-hover:scale-110"
+                                viewBox="0 0 24 24"
+                                fill="none"
+                                stroke="currentColor"
+                                stroke-width="1.5"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                                aria-hidden="true"
+                            >
+                                <rect x="3" y="4" width="18" height="16" rx="3" />
+                                <circle cx="8.5" cy="9.5" r="1.5" />
+                                <path d="M21 15l-5-5L5 20" />
+                            </svg>
+                            <img
+                                src="images/Biodata/badminton.jpg"
+                                alt="Badminton hobby"
+                                class="relative h-full w-full object-cover transition-transform duration-500 ease-out group-hover:scale-110"
+                                onerror="this.remove()"
+                            />
+                            <div
+                                class="pointer-events-none absolute inset-0 bg-[#262262]/15 opacity-0 transition-opacity duration-300 group-hover:opacity-100"
+                            ></div>
+                            <span
+                                class="absolute left-3 top-3 rounded-full bg-[#7ec22f] px-3 py-1 text-xs font-bold text-white opacity-0 shadow transition-all duration-300 group-hover:opacity-100"
+                            >
+                                Court Sport
+                            </span>
+                        </div>
+                        <div class="px-2 pb-2 pt-5 text-center">
+                            <div
+                                class="mx-auto mb-3 h-1 w-10 rounded-full bg-[#7ec22f]/60 transition-all duration-300 group-hover:w-24 group-hover:bg-[#7ec22f]"
+                            ></div>
+                            <h3 class="font-['Archivo'] text-xl font-bold text-[#262262]">
+                                Badminton
+                            </h3>
+                            <p class="mt-1 text-sm text-neutral-600 transition-colors duration-300 group-hover:text-[#262262]">
+                                Fast rallies, agility, and friendly weekend matches.
+                            </p>
+                        </div>
+                    </li>
+
+                    <li
+                        tabindex="0"
+                        class="group relative cursor-pointer overflow-hidden rounded-3xl border-2 border-transparent bg-white p-4 shadow-sm transition-all duration-300 ease-out hover:-translate-y-2 hover:scale-[1.02] hover:border-[#7ec22f] hover:bg-[#e3edd2] hover:shadow-2xl hover:ring-4 hover:ring-[#7ec22f]/30 focus:border-[#7ec22f] focus:bg-[#e3edd2] focus:outline-none focus:ring-4 focus:ring-[#7ec22f]/30"
+                    >
+                        <div
+                            class="relative aspect-[4/3] w-full overflow-hidden rounded-2xl bg-gradient-to-br from-[#262262] to-[#5a52b5]"
+                        >
+                            <svg
+                                class="absolute inset-0 m-auto h-14 w-14 text-white/40 transition-transform duration-300 group-hover:scale-110"
+                                viewBox="0 0 24 24"
+                                fill="none"
+                                stroke="currentColor"
+                                stroke-width="1.5"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                                aria-hidden="true"
+                            >
+                                <rect x="3" y="4" width="18" height="16" rx="3" />
+                                <circle cx="8.5" cy="9.5" r="1.5" />
+                                <path d="M21 15l-5-5L5 20" />
+                            </svg>
+                            <img
+                                src="images/Biodata/gaming.jpg"
+                                alt="Gaming hobby"
+                                class="relative h-full w-full object-cover transition-transform duration-500 ease-out group-hover:scale-110"
+                                onerror="this.remove()"
+                            />
+                            <div
+                                class="pointer-events-none absolute inset-0 bg-[#262262]/15 opacity-0 transition-opacity duration-300 group-hover:opacity-100"
+                            ></div>
+                            <span
+                                class="absolute left-3 top-3 rounded-full bg-[#7ec22f] px-3 py-1 text-xs font-bold text-white opacity-0 shadow transition-all duration-300 group-hover:opacity-100"
+                            >
+                                Strategy &amp; Fun
+                            </span>
+                        </div>
+                        <div class="px-2 pb-2 pt-5 text-center">
+                            <div
+                                class="mx-auto mb-3 h-1 w-10 rounded-full bg-[#7ec22f]/60 transition-all duration-300 group-hover:w-24 group-hover:bg-[#7ec22f]"
+                            ></div>
+                            <h3 class="font-['Archivo'] text-xl font-bold text-[#262262]">
+                                Gaming
+                            </h3>
+                            <p class="mt-1 text-sm text-neutral-600 transition-colors duration-300 group-hover:text-[#262262]">
+                                Unwinding with strategic gameplay and teamwork.
+                            </p>
+                        </div>
+                    </li>
+                </ul>
+            </section>
+
+            <!-- SKILLS -->
+            <section id="skills" class="px-5 py-16 lg:px-20 lg:py-24">
+                <h2
+                    class="text-center font-['Archivo'] text-3xl font-bold uppercase lg:text-4xl"
+                >
+                    Skills
+                </h2>
+                <div class="mx-auto mt-10 grid max-w-5xl gap-6 md:grid-cols-2">
+                    <article class="rounded-3xl bg-[#262262] p-8 text-white">
+                        <h3 class="font-['Archivo'] text-2xl font-semibold">Technical</h3>
+                        <ul class="mt-5 flex flex-wrap gap-3">
+                            <li
+                                class="rounded-full bg-white/15 px-5 py-2 font-semibold transition-colors duration-300 hover:bg-[#7ec22f]"
+                            >
+                                Design
+                            </li>
+                            <li
+                                class="rounded-full bg-white/15 px-5 py-2 font-semibold transition-colors duration-300 hover:bg-[#7ec22f]"
+                            >
+                                Programming
+                            </li>
+                        </ul>
+                    </article>
+                    <article class="rounded-3xl bg-[#e3edd2] p-8">
+                        <h3 class="font-['Archivo'] text-2xl font-semibold">
+                            Non-Technical
+                        </h3>
+                        <ul class="mt-5 flex flex-wrap gap-3">
+                            <li
+                                class="rounded-full bg-white px-5 py-2 font-semibold transition-colors duration-300 hover:bg-[#7ec22f] hover:text-white"
+                            >
+                                Communication
+                            </li>
+                            <li
+                                class="rounded-full bg-white px-5 py-2 font-semibold transition-colors duration-300 hover:bg-[#7ec22f] hover:text-white"
+                            >
+                                Teamwork
+                            </li>
+                            <li
+                                class="rounded-full bg-white px-5 py-2 font-semibold transition-colors duration-300 hover:bg-[#7ec22f] hover:text-white"
+                            >
+                                Problem Solving
+                            </li>
+                        </ul>
+                    </article>
+                </div>
+            </section>
+
+            <!-- TESTIMONIAL -->
+            <section
+                id="testimonial"
+                class="bg-gradient-to-b from-sky-100 via-emerald-100 to-white px-5 py-16 lg:px-20 lg:py-24"
+            >
+                <h2
+                    class="text-center font-['Archivo'] text-3xl font-bold uppercase lg:text-4xl"
+                >
+                    Testimonial
+                </h2>
+                <figure
+                    class="mx-auto mt-10 max-w-3xl rounded-3xl bg-white p-8 shadow-lg sm:p-12"
+                >
+                    <svg
+                        class="h-10 w-10 text-[#7ec22f]"
+                        viewBox="0 0 24 24"
+                        fill="currentColor"
+                        aria-hidden="true"
+                    >
+                        <path
+                            d="M4 18v-5c0-4 2.5-6.500 6-7l.5 2C8.500 8.500 8 10 8 12h3v6zm9 0v-5c0-4 2.500-6.500 6-7l.5 2c-2 .5-2.500 2-2.500 4h3v6z"
+                        />
+                    </svg>
+                    <blockquote class="mt-4 space-y-4 text-lg leading-relaxed">
+                        <p>
+                            What I enjoyed most about this class is that it showed me how to
+                            build a website from scratch and publish it so that anyone can see
+                            it. Sir Andrew explained every lesson clearly, which made even new
+                            topics easy to follow.
+                        </p>
+                        <p>
+                            The hardest part for me was JavaScript, especially its many syntax
+                            details. Working through it taught me patience and how to debug
+                            step by step.
+                        </p>
+                        <p>
+                            Along the way, I realized that web development is not only about
+                            making a website look good. It is about making sure the site is
+                            well structured, responsive, interactive, and comfortable to use.
+                        </p>
+                    </blockquote>
+                    <figcaption
+                        class="mt-8 border-t border-neutral-200 pt-5 font-['Archivo'] font-semibold"
+                    >
+                        Wyane Christian Edgard Panjaitan
+                        <span class="block text-sm font-normal text-neutral-600">
+                            Web Programming class, Faculty of Information Technology
+                        </span>
+                    </figcaption>
+                </figure>
+            </section>
+        </main>
+
+        <!-- FOOTER (same layout as homepage) -->
+        <footer class="lg:mr-[100px]">
             <div
-              class="relative aspect-[4/5] overflow-hidden rounded-[2rem] bg-gradient-to-br from-[#262262] to-[#5a52b5] shadow-xl"
+                class="grid gap-10 bg-[#e3edd2] px-5 py-12 lg:grid-cols-[1.1fr_1fr_1fr] lg:px-20"
             >
-              <svg
-                class="absolute inset-0 m-auto h-24 w-24 text-white/40"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.5"
-                stroke-linecap="round"
-                aria-hidden="true"
-              >
-                <circle cx="12" cy="8" r="4" />
-                <path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7" />
-              </svg>
-              <img
-                src="images/Biodata/Wyane Panjaitan.jpg"
-                alt="Portrait of Wyane Christian Edgard Panjaitan"
-                class="absolute inset-0 h-full w-full object-cover object-top"
-                onerror="this.remove()"
-              />
+                <div>
+                    <img
+                        src="images/logo/tripatra-logo 1.png"
+                        alt="Tripatra logo"
+                        class="h-28 w-auto"
+                    />
+                    <p class="mt-3 font-['Archivo'] text-lg font-semibold">
+                        PT Tripatra Engineers and Constructors
+                    </p>
+                    <address class="mt-4 not-italic leading-relaxed">
+                        Indy Bintaro Office Park, Building A.<br />Jl. Boulevard Bintaro
+                        Jaya Blok B7/A6<br />Sektor VII, CBD Bintaro Jaya<br />South
+                        Tangerang 15224 – Indonesia
+                    </address>
+                </div>
+                <nav aria-label="Footer navigation">
+                    <h2 class="font-['Archivo'] text-lg font-semibold">Pages</h2>
+                    <ul class="mt-4 space-y-3">
+                        <li><a href="index.html" class="hover:underline">Home</a></li>
+                        <li><a href="biodata.html" class="hover:underline">Biodata</a></li>
+                        <li>
+                            <a href="contact_us.html" class="hover:underline">Contact Us</a>
+                        </li>
+                        <li><a href="posts.html" class="hover:underline">Posts</a></li>
+                        <li>
+                            <a href="freepage.html" class="hover:underline">Free Page</a>
+                        </li>
+                        <li>
+                            <a
+                                href="https://fti.unai.edu"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                class="hover:underline"
+                            >
+                                FTI UNAI
+                            </a>
+                        </li>
+                        <li>
+                            <a
+                                href="https://www.unai.edu"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                class="hover:underline"
+                            >
+                                UNAI Website
+                            </a>
+                        </li>
+                    </ul>
+                </nav>
+                <div class="flex flex-wrap items-end gap-4 lg:justify-end">
+                    <img
+                        src="images/certifications/bsi.png"
+                        alt="BSI certified ISO 9001, ISO 14001, ISO 45001, ISO 37001 and PAS 99"
+                        class="h-24 w-auto"
+                    />
+                    <img
+                        src="images/certifications/hrasia.png"
+                        alt="HR Asia Best Companies to Work for in Asia 2025"
+                        class="h-24 w-auto"
+                    />
+                </div>
             </div>
-          </div>
-          <div>
-            <h1
-              class="font-['Archivo'] text-3xl font-bold leading-tight sm:text-5xl lg:text-6xl"
-            >
-              Wyane Christian Edgard Panjaitan
-            </h1>
-            <p class="mt-5 max-w-xl text-lg text-neutral-700">
-              Student of the Faculty of Information Technology, learning to
-              build websites that are well structured, responsive, and pleasant
-              to use.
+            <p class="bg-[#7ec22f] px-5 py-4 text-sm lg:px-20">
+                © Hak Cipta TRIPATRA.com
             </p>
-            <div class="mt-8 flex flex-wrap gap-3">
-              <a
-                href="#info"
-                class="rounded-full bg-[#262262] px-6 py-3 font-semibold text-white transition duration-300 ease-out hover:bg-[#7ec22f] active:scale-95"
-                >Personal Information</a
-              >
-              <a
-                href="#testimonial"
-                class="rounded-full border-2 border-[#262262] px-6 py-3 font-semibold transition duration-300 ease-out hover:bg-white active:scale-95"
-                >Read My Testimonial</a
-              >
-            </div>
-          </div>
-        </div>
-      </section>
+        </footer>
 
-      <!-- PERSONAL INFORMATION -->
-      <section id="info" class="px-5 py-16 lg:px-20 lg:py-24">
-        <h2
-          class="text-center font-['Archivo'] text-3xl font-bold uppercase lg:text-4xl"
-        >
-          Personal Information
-        </h2>
-        <dl class="mx-auto mt-10 grid max-w-5xl gap-5 md:grid-cols-3">
-          <div
-            class="rounded-3xl bg-[#f5f5f5] p-6 transition duration-300 ease-out hover:-translate-y-1 hover:bg-[#e3edd2] hover:shadow-md"
-          >
-            <dt class="text-sm font-semibold text-neutral-600">Full Name</dt>
-            <dd class="mt-2 font-['Archivo'] text-xl font-semibold">
-              Wyane Christian Edgard Panjaitan
-            </dd>
-          </div>
-          <div
-            class="rounded-3xl bg-[#f5f5f5] p-6 transition duration-300 ease-out hover:-translate-y-1 hover:bg-[#e3edd2] hover:shadow-md"
-          >
-            <dt class="text-sm font-semibold text-neutral-600">
-              Student ID (NIM)
-            </dt>
-            <dd class="mt-2 font-['Archivo'] text-xl font-semibold">2581006</dd>
-          </div>
-          <div
-            class="rounded-3xl bg-[#f5f5f5] p-6 transition duration-300 ease-out hover:-translate-y-1 hover:bg-[#e3edd2] hover:shadow-md"
-          >
-            <dt class="text-sm font-semibold text-neutral-600">Faculty</dt>
-            <dd class="mt-2 font-['Archivo'] text-xl font-semibold">
-              Faculty of Information Technology
-            </dd>
-          </div>
-        </dl>
-      </section>
+        <script>
+            const $ = (s) => document.querySelector(s);
+            const menu = $("#menu");
+            const menuBtn = $("#menuBtn");
 
-      <!-- HOBBIES -->
-      <section id="hobbies" class="bg-[#f5f5f5] px-5 py-16 lg:px-20 lg:py-24">
-        <h2
-          class="text-center font-['Archivo'] text-3xl font-bold uppercase lg:text-4xl"
-        >
-          Hobbies
-        </h2>
-        <ul class="mx-auto mt-10 grid max-w-5xl gap-5 sm:grid-cols-3">
-          <li
-            class="rounded-3xl bg-white p-8 text-center transition duration-300 ease-out hover:-translate-y-1 hover:shadow-lg"
-          >
-            <span class="text-5xl" aria-hidden="true">🏊</span>
-            <h3 class="mt-4 font-['Archivo'] text-xl font-semibold">
-              Swimming
-            </h3>
-          </li>
-          <li
-            class="rounded-3xl bg-white p-8 text-center transition duration-300 ease-out hover:-translate-y-1 hover:shadow-lg"
-          >
-            <span class="text-5xl" aria-hidden="true">🏸</span>
-            <h3 class="mt-4 font-['Archivo'] text-xl font-semibold">
-              Badminton
-            </h3>
-          </li>
-          <li
-            class="rounded-3xl bg-white p-8 text-center transition duration-300 ease-out hover:-translate-y-1 hover:shadow-lg"
-          >
-            <span class="text-5xl" aria-hidden="true">🎮</span>
-            <h3 class="mt-4 font-['Archivo'] text-xl font-semibold">Gaming</h3>
-          </li>
-        </ul>
-      </section>
+            function setMenu(open) {
+                menu.classList.toggle("translate-x-full", !open);
+                menu.classList.toggle("invisible", !open);
+                menuBtn.setAttribute("aria-expanded", open);
+                (open ? $("#q") : menuBtn).focus();
+            }
 
-      <!-- SKILLS -->
-      <section id="skills" class="px-5 py-16 lg:px-20 lg:py-24">
-        <h2
-          class="text-center font-['Archivo'] text-3xl font-bold uppercase lg:text-4xl"
-        >
-          Skills
-        </h2>
-        <div class="mx-auto mt-10 grid max-w-5xl gap-6 md:grid-cols-2">
-          <article class="rounded-3xl bg-[#262262] p-8 text-white">
-            <h3 class="font-['Archivo'] text-2xl font-semibold">Technical</h3>
-            <ul class="mt-5 flex flex-wrap gap-3">
-              <li
-                class="rounded-full bg-white/15 px-5 py-2 font-semibold transition-colors duration-300 hover:bg-[#7ec22f]"
-              >
-                Design
-              </li>
-              <li
-                class="rounded-full bg-white/15 px-5 py-2 font-semibold transition-colors duration-300 hover:bg-[#7ec22f]"
-              >
-                Programming
-              </li>
-            </ul>
-          </article>
-          <article class="rounded-3xl bg-[#e3edd2] p-8">
-            <h3 class="font-['Archivo'] text-2xl font-semibold">
-              Non-Technical
-            </h3>
-            <ul class="mt-5 flex flex-wrap gap-3">
-              <li
-                class="rounded-full bg-white px-5 py-2 font-semibold transition-colors duration-300 hover:bg-[#7ec22f] hover:text-white"
-              >
-                Communication
-              </li>
-              <li
-                class="rounded-full bg-white px-5 py-2 font-semibold transition-colors duration-300 hover:bg-[#7ec22f] hover:text-white"
-              >
-                Teamwork
-              </li>
-              <li
-                class="rounded-full bg-white px-5 py-2 font-semibold transition-colors duration-300 hover:bg-[#7ec22f] hover:text-white"
-              >
-                Problem Solving
-              </li>
-            </ul>
-          </article>
-        </div>
-      </section>
-
-      <!-- TESTIMONIAL -->
-      <section
-        id="testimonial"
-        class="bg-gradient-to-b from-sky-100 via-emerald-100 to-white px-5 py-16 lg:px-20 lg:py-24"
-      >
-        <h2
-          class="text-center font-['Archivo'] text-3xl font-bold uppercase lg:text-4xl"
-        >
-          Testimonial
-        </h2>
-        <figure
-          class="mx-auto mt-10 max-w-3xl rounded-3xl bg-white p-8 shadow-lg sm:p-12"
-        >
-          <svg
-            class="h-10 w-10 text-[#7ec22f]"
-            viewBox="0 0 24 24"
-            fill="currentColor"
-            aria-hidden="true"
-          >
-            <path
-              d="M4 18v-5c0-4 2.5-6.500 6-7l.5 2C8.500 8.500 8 10 8 12h3v6zm9 0v-5c0-4 2.500-6.500 6-7l.5 2c-2 .5-2.500 2-2.500 4h3v6z"
-            />
-          </svg>
-          <blockquote class="mt-4 space-y-4 text-lg leading-relaxed">
-            <p>
-              What I enjoyed most about this class is that it showed me how to
-              build a website from scratch and publish it so that anyone can see
-              it. Sir Andrew explained every lesson clearly, which made even new
-              topics easy to follow.
-            </p>
-            <p>
-              The hardest part for me was JavaScript, especially its many syntax
-              details. Working through it taught me patience and how to debug
-              step by step.
-            </p>
-            <p>
-              Along the way, I realized that web development is not only about
-              making a website look good. It is about making sure the site is
-              well structured, responsive, interactive, and comfortable to use.
-            </p>
-          </blockquote>
-          <figcaption
-            class="mt-8 border-t border-neutral-200 pt-5 font-['Archivo'] font-semibold"
-          >
-            Wyane Christian Edgard Panjaitan<span
-              class="block text-sm font-normal text-neutral-600"
-              >Web Programming class, Faculty of Information Technology</span
-            >
-          </figcaption>
-        </figure>
-      </section>
-    </main>
-
-    <!-- FOOTER (same layout as homepage) -->
-    <footer class="lg:mr-[100px]">
-      <div
-        class="grid gap-10 bg-[#e3edd2] px-5 py-12 lg:grid-cols-[1.1fr_1fr_1fr] lg:px-20"
-      >
-        <div>
-          <img
-            src="images/logo/tripatra-logo 1.png"
-            alt="Tripatra logo"
-            class="h-28 w-auto"
-          />
-          <p class="mt-3 font-['Archivo'] text-lg font-semibold">
-            PT Tripatra Engineers and Constructors
-          </p>
-          <address class="mt-4 not-italic leading-relaxed">
-            Indy Bintaro Office Park, Building A.<br />Jl. Boulevard Bintaro
-            Jaya Blok B7/A6<br />Sektor VII, CBD Bintaro Jaya<br />South
-            Tangerang 15224 – Indonesia
-          </address>
-        </div>
-        <nav aria-label="Footer navigation">
-          <h2 class="font-['Archivo'] text-lg font-semibold">Pages</h2>
-          <ul class="mt-4 space-y-3">
-            <li><a href="index.html" class="hover:underline">Home</a></li>
-            <li><a href="biodata.html" class="hover:underline">Biodata</a></li>
-            <li>
-              <a href="contact_us.html" class="hover:underline">Contact Us</a>
-            </li>
-            <li><a href="posts.html" class="hover:underline">Posts</a></li>
-            <li>
-              <a href="freepage.html" class="hover:underline">Free Page</a>
-            </li>
-            <li>
-              <a
-                href="https://fti.unai.edu"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="hover:underline"
-                >FTI UNAI</a
-              >
-            </li>
-            <li>
-              <a
-                href="https://www.unai.edu"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="hover:underline"
-                >UNAI Website</a
-              >
-            </li>
-          </ul>
-        </nav>
-        <div class="flex flex-wrap items-end gap-4 lg:justify-end">
-          <img
-            src="images/certifications/bsi.png"
-            alt="BSI certified ISO 9001, ISO 14001, ISO 45001, ISO 37001 and PAS 99"
-            class="h-24 w-auto"
-          /><img
-            src="images/certifications/hrasia.png"
-            alt="HR Asia Best Companies to Work for in Asia 2025"
-            class="h-24 w-auto"
-          />
-        </div>
-      </div>
-      <p class="bg-[#7ec22f] px-5 py-4 text-sm lg:px-20">
-        © Hak Cipta TRIPATRA.com
-      </p>
-    </footer>
-
-    <script>
-      const $ = (s) => document.querySelector(s);
-      const menu = $("#menu"),
-        menuBtn = $("#menuBtn");
-      function setMenu(open) {
-        menu.classList.toggle("translate-x-full", !open);
-        menu.classList.toggle("invisible", !open);
-        menuBtn.setAttribute("aria-expanded", open);
-        (open ? $("#q") : menuBtn).focus();
-      }
-      menuBtn.onclick = () => setMenu(true);
-      $("#menuClose").onclick = () => setMenu(false);
-      document.addEventListener("keydown", (e) => {
-        if (
-          e.key === "Escape" &&
-          menuBtn.getAttribute("aria-expanded") === "true"
-        )
-          setMenu(false);
-      });
-    </script>
-  </body>
+            menuBtn.onclick = () => setMenu(true);
+            $("#menuClose").onclick = () => setMenu(false);
+            document.addEventListener("keydown", (e) => {
+                if (
+                    e.key === "Escape" &&
+                    menuBtn.getAttribute("aria-expanded") === "true"
+                ) {
+                    setMenu(false);
+                }
+            });
+        </script>
+    </body>
 </html>
