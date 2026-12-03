@@ -34,6 +34,7 @@
                 <img
                     src="images/logo/tripatra-logo 1.png"
                     alt="Tripatra – Member of Indika Energy Group"
+                    decoding="async"
                     class="h-14 w-auto lg:h-20"
                 />
             </a>
@@ -195,7 +196,7 @@
         <a
             id="backToTop"
             href="#main"
-            class="pointer-events-none fixed bottom-6 right-4 z-30 flex translate-y-2 flex-col items-center text-xs text-neutral-700 opacity-0 transition duration-300 ease-out lg:right-[112px]"
+            class="pointer-events-none fixed bottom-6 right-4 z-30 flex translate-y-2 flex-col items-center text-xs text-neutral-700 opacity-0 transition-[opacity,transform] duration-300 ease-out lg:right-[112px]"
         >
             <span
                 class="grid h-10 w-10 place-items-center rounded-full bg-neutral-500 text-white shadow-md transition-colors duration-300 hover:bg-[#262262] active:scale-95"
@@ -282,7 +283,7 @@
                                     id="cardViewBtn"
                                     type="button"
                                     aria-pressed="true"
-                                    class="rounded-full px-4 py-1.5 text-xs font-bold transition duration-200 aria-[pressed=true]:bg-[#262262] aria-[pressed=true]:text-white"
+                                    class="rounded-full px-4 py-1.5 text-xs font-bold transition-colors duration-200 aria-[pressed=true]:bg-[#262262] aria-[pressed=true]:text-white"
                                 >
                                     Card
                                 </button>
@@ -290,7 +291,7 @@
                                     id="tableViewBtn"
                                     type="button"
                                     aria-pressed="false"
-                                    class="rounded-full px-4 py-1.5 text-xs font-bold transition duration-200 aria-[pressed=true]:bg-[#262262] aria-[pressed=true]:text-white"
+                                    class="rounded-full px-4 py-1.5 text-xs font-bold transition-colors duration-200 aria-[pressed=true]:bg-[#262262] aria-[pressed=true]:text-white"
                                 >
                                     Table
                                 </button>
@@ -359,7 +360,7 @@
                         <!-- Success Card View -->
                         <article
                             id="postCard"
-                            class="hidden overflow-hidden rounded-3xl border border-neutral-200 bg-white shadow-xl transition duration-300 ease-out hover:shadow-2xl"
+                            class="hidden overflow-hidden rounded-3xl border border-neutral-200 bg-white shadow-xl transition-shadow duration-300 ease-out hover:shadow-2xl"
                         >
                             <div
                                 class="flex flex-wrap items-center justify-between gap-3 bg-[#262262] px-6 py-5 text-white sm:px-8"
@@ -379,7 +380,7 @@
                                 <button
                                     id="copyPostBtn"
                                     type="button"
-                                    class="rounded-full border border-white/40 px-4 py-1.5 text-xs font-bold text-white transition duration-200 hover:border-[#7ec22f] hover:bg-[#7ec22f] active:scale-95"
+                                    class="rounded-full border border-white/40 px-4 py-1.5 text-xs font-bold text-white transition-colors duration-200 hover:border-[#7ec22f] hover:bg-[#7ec22f] active:scale-95"
                                 >
                                     Copy Post
                                 </button>
@@ -470,6 +471,8 @@
                     <img
                         src="images/logo/tripatra-logo 1.png"
                         alt="Tripatra logo"
+                        loading="lazy"
+                        decoding="async"
                         class="h-28 w-auto"
                     />
                     <p class="mt-3 font-['Archivo'] text-lg font-semibold">
@@ -551,11 +554,15 @@
                     <img
                         src="images/certifications/bsi.png"
                         alt="BSI certified ISO 9001, ISO 14001, ISO 45001, ISO 37001 and PAS 99"
+                        loading="lazy"
+                        decoding="async"
                         class="h-24 w-auto"
                     />
                     <img
                         src="images/certifications/hrasia.png"
                         alt="HR Asia Best Companies to Work for in Asia 2025"
+                        loading="lazy"
+                        decoding="async"
                         class="h-24 w-auto"
                     />
                 </div>
@@ -609,10 +616,14 @@
                 }
             });
 
-            /* Smart Back To Top button */
+            /* Smart Back To Top button (guarded against redundant DOM writes) */
             const backToTop = $("#backToTop");
+            let lastShowTop = null;
+
             function updateBackToTop() {
                 const showTop = window.scrollY > 300;
+                if (showTop === lastShowTop) return;
+                lastShowTop = showTop;
                 backToTop.classList.toggle("opacity-0", !showTop);
                 backToTop.classList.toggle("pointer-events-none", !showTop);
                 backToTop.classList.toggle("translate-y-2", !showTop);
