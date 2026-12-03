@@ -1,4 +1,4 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en" class="scroll-smooth">
     <head>
         <meta charset="UTF-8" />
@@ -35,6 +35,7 @@
                 <img
                     src="images/logo/tripatra-logo 1.png"
                     alt="Tripatra – Member of Indika Energy Group"
+                    decoding="async"
                     class="h-14 w-auto lg:h-20"
                 />
             </a>
@@ -196,7 +197,7 @@
         <a
             id="backToTop"
             href="#home"
-            class="pointer-events-none fixed bottom-6 right-4 z-30 flex translate-y-2 flex-col items-center text-xs text-neutral-700 opacity-0 transition duration-300 ease-out lg:right-[112px]"
+            class="pointer-events-none fixed bottom-6 right-4 z-30 flex translate-y-2 flex-col items-center text-xs text-neutral-700 opacity-0 transition-[opacity,transform] duration-300 ease-out lg:right-[112px]"
         >
             <span
                 class="grid h-10 w-10 place-items-center rounded-full bg-neutral-500 text-white shadow-md transition-colors duration-300 hover:bg-[#262262] active:scale-95"
@@ -231,6 +232,8 @@
                     <img
                         src="images/hero/hero1.jpg"
                         alt="Oil and gas processing plant with yellow pipelines under a blue sky"
+                        fetchpriority="high"
+                        decoding="async"
                         class="h-full w-full object-cover"
                     />
                     <div class="absolute inset-0 bg-black/25"></div>
@@ -255,6 +258,7 @@
                     <img
                         src="images/hero/hero2.jpg"
                         alt="Aerial view of white storage tanks at a port terminal"
+                        decoding="async"
                         class="h-full w-full object-cover"
                     />
                     <div class="absolute inset-0 bg-black/25"></div>
@@ -279,6 +283,7 @@
                     <img
                         src="images/hero/hero3.jpg"
                         alt="Smiling Tripatra workers in orange coveralls reaching toward the sky"
+                        decoding="async"
                         class="h-full w-full object-cover"
                     />
                     <div class="absolute inset-0 bg-black/15"></div>
@@ -302,6 +307,7 @@
                     <img
                         src="images/hero/hero4.jpg"
                         alt="Aerial view of a coastal gas plant and jetty"
+                        decoding="async"
                         class="h-full w-full object-cover"
                     />
                     <div class="absolute inset-0 bg-black/25"></div>
@@ -325,6 +331,7 @@
                     <img
                         src="images/hero/hero5.jpg"
                         alt="Two engineers in helmets reading a technical drawing beside steel tanks"
+                        decoding="async"
                         class="h-full w-full object-cover"
                     />
                     <div class="absolute inset-0 bg-black/25"></div>
@@ -372,17 +379,23 @@
                         <img
                             src="images/about/about1.jpg"
                             alt="Worker in orange coveralls turning a valve wheel"
-                            class="aspect-square w-full rounded-3xl bg-slate-300 object-cover shadow-lg transition duration-300 ease-out hover:scale-[1.02]"
+                            loading="lazy"
+                            decoding="async"
+                            class="aspect-square w-full rounded-3xl bg-slate-300 object-cover shadow-lg transition-transform duration-300 ease-out hover:scale-[1.02]"
                         />
                         <img
                             src="images/about/about2.jpg"
                             alt="Industrial piping and scaffolding at a plant"
-                            class="aspect-square w-full rounded-3xl bg-slate-300 object-cover shadow-lg transition duration-300 ease-out hover:scale-[1.02]"
+                            loading="lazy"
+                            decoding="async"
+                            class="aspect-square w-full rounded-3xl bg-slate-300 object-cover shadow-lg transition-transform duration-300 ease-out hover:scale-[1.02]"
                         />
                         <img
                             src="images/about/about3.jpg"
                             alt="Tripatra team standing on a jetty"
-                            class="col-span-2 aspect-[526/320] w-full rounded-3xl bg-slate-300 object-cover shadow-lg transition duration-300 ease-out hover:scale-[1.01]"
+                            loading="lazy"
+                            decoding="async"
+                            class="col-span-2 aspect-[526/320] w-full rounded-3xl bg-slate-300 object-cover shadow-lg transition-transform duration-300 ease-out hover:scale-[1.01]"
                         />
                     </div>
                     <div>
@@ -470,7 +483,7 @@
                     ></svg>
                     <div class="w-full max-w-lg">
                         <article
-                            class="rounded-3xl bg-white p-6 shadow-lg transition duration-300 sm:p-8"
+                            class="rounded-3xl bg-white p-6 shadow-lg sm:p-8"
                             aria-live="polite"
                         >
                             <h3
@@ -515,12 +528,14 @@
                     class="mx-auto mt-8 grid max-w-6xl gap-5 sm:grid-cols-2 lg:grid-cols-4"
                 >
                     <li
-                        class="group overflow-hidden rounded-3xl bg-white pb-6 transition duration-300 ease-out hover:-translate-y-1 hover:bg-[#e3edd2] hover:shadow-md"
+                        class="group overflow-hidden rounded-3xl bg-white pb-6 transition-[transform,background-color,box-shadow] duration-300 ease-out hover:-translate-y-1 hover:bg-[#e3edd2] hover:shadow-md"
                     >
                         <div class="overflow-hidden rounded-3xl">
                             <img
                                 src="images/solutions/engineering.jpg"
                                 alt="Engineers walking between steel tanks"
+                                loading="lazy"
+                                decoding="async"
                                 class="h-40 w-full bg-slate-300 object-cover transition-transform duration-500 ease-out group-hover:scale-105"
                             />
                         </div>
@@ -531,12 +546,14 @@
                         </h3>
                     </li>
                     <li
-                        class="group overflow-hidden rounded-3xl bg-white pb-6 transition duration-300 ease-out hover:-translate-y-1 hover:bg-[#e3edd2] hover:shadow-md"
+                        class="group overflow-hidden rounded-3xl bg-white pb-6 transition-[transform,background-color,box-shadow] duration-300 ease-out hover:-translate-y-1 hover:bg-[#e3edd2] hover:shadow-md"
                     >
                         <div class="overflow-hidden rounded-3xl">
                             <img
                                 src="images/solutions/projectmanagement.jpg"
                                 alt="Two colleagues reviewing work on a laptop"
+                                loading="lazy"
+                                decoding="async"
                                 class="h-40 w-full bg-slate-300 object-cover transition-transform duration-500 ease-out group-hover:scale-105"
                             />
                         </div>
@@ -547,12 +564,14 @@
                         </h3>
                     </li>
                     <li
-                        class="group overflow-hidden rounded-3xl bg-white pb-6 transition duration-300 ease-out hover:-translate-y-1 hover:bg-[#e3edd2] hover:shadow-md"
+                        class="group overflow-hidden rounded-3xl bg-white pb-6 transition-[transform,background-color,box-shadow] duration-300 ease-out hover:-translate-y-1 hover:bg-[#e3edd2] hover:shadow-md"
                     >
                         <div class="overflow-hidden rounded-3xl">
                             <img
                                 src="images/solutions/asset.jpg"
                                 alt="Engineer with a radio at a process plant"
+                                loading="lazy"
+                                decoding="async"
                                 class="h-40 w-full bg-slate-300 object-cover transition-transform duration-500 ease-out group-hover:scale-105"
                             />
                         </div>
@@ -563,12 +582,14 @@
                         </h3>
                     </li>
                     <li
-                        class="group overflow-hidden rounded-3xl bg-white pb-6 transition duration-300 ease-out hover:-translate-y-1 hover:bg-[#e3edd2] hover:shadow-md"
+                        class="group overflow-hidden rounded-3xl bg-white pb-6 transition-[transform,background-color,box-shadow] duration-300 ease-out hover:-translate-y-1 hover:bg-[#e3edd2] hover:shadow-md"
                     >
                         <div class="overflow-hidden rounded-3xl">
                             <img
                                 src="images/solutions/procurement.jpg"
                                 alt="Three engineers discussing in front of a storage tank"
+                                loading="lazy"
+                                decoding="async"
                                 class="h-40 w-full bg-slate-300 object-cover transition-transform duration-500 ease-out group-hover:scale-105"
                             />
                         </div>
@@ -685,11 +706,13 @@
                     </div>
                     <div class="grid gap-6 sm:grid-cols-2">
                         <article
-                            class="overflow-hidden rounded-3xl bg-white transition duration-300 ease-out hover:-translate-y-1 hover:shadow-lg"
+                            class="overflow-hidden rounded-3xl bg-white transition-[transform,box-shadow] duration-300 ease-out hover:-translate-y-1 hover:shadow-lg"
                         >
                             <img
                                 src="images/commitment/safety.jpg"
                                 alt="Engineers in safety helmets discussing beside a tank"
+                                loading="lazy"
+                                decoding="async"
                                 class="h-56 w-full bg-slate-300 object-cover"
                             />
                             <div class="p-6">
@@ -704,11 +727,13 @@
                             </div>
                         </article>
                         <article
-                            class="overflow-hidden rounded-3xl bg-white transition duration-300 ease-out hover:-translate-y-1 hover:shadow-lg"
+                            class="overflow-hidden rounded-3xl bg-white transition-[transform,box-shadow] duration-300 ease-out hover:-translate-y-1 hover:shadow-lg"
                         >
                             <img
                                 src="images/commitment/sustainability.jpg"
                                 alt="Volunteers planting mangroves in blue shirts"
+                                loading="lazy"
+                                decoding="async"
                                 class="h-56 w-full bg-slate-300 object-cover"
                             />
                             <div class="p-6">
@@ -735,6 +760,8 @@
                 <img
                     src="images/career/carreer.jpg"
                     alt="Smiling colleague giving a high five in an office meeting"
+                    loading="lazy"
+                    decoding="async"
                     class="absolute inset-0 h-full w-full bg-slate-200 object-cover object-right"
                 />
                 <div
@@ -782,7 +809,7 @@
                     class="mx-auto mt-10 grid max-w-5xl gap-x-6 gap-y-8 rounded-3xl bg-[#eef1f7] p-6 md:grid-cols-2"
                 >
                     <div
-                        class="relative rounded-2xl border-2 border-[#262262] bg-white px-5 pb-6 pt-8 text-center transition duration-300 ease-out hover:shadow-md"
+                        class="relative rounded-2xl border-2 border-[#262262] bg-white px-5 pb-6 pt-8 text-center transition-shadow duration-300 ease-out hover:shadow-md"
                     >
                         <h3
                             class="absolute -top-4 left-6 rounded-full bg-[#7ec22f] px-4 py-1 text-sm font-semibold text-white"
@@ -797,7 +824,7 @@
                         </a>
                     </div>
                     <div
-                        class="relative rounded-2xl border-2 border-[#262262] bg-white px-5 pb-6 pt-8 text-center transition duration-300 ease-out hover:shadow-md"
+                        class="relative rounded-2xl border-2 border-[#262262] bg-white px-5 pb-6 pt-8 text-center transition-shadow duration-300 ease-out hover:shadow-md"
                     >
                         <h3
                             class="absolute -top-4 left-6 rounded-full bg-[#7ec22f] px-4 py-1 text-sm font-semibold text-white"
@@ -812,7 +839,7 @@
                         </a>
                     </div>
                     <div
-                        class="relative rounded-2xl border-2 border-[#262262] bg-white px-5 pb-6 pt-8 text-sm transition duration-300 ease-out hover:shadow-md"
+                        class="relative rounded-2xl border-2 border-[#262262] bg-white px-5 pb-6 pt-8 text-sm transition-shadow duration-300 ease-out hover:shadow-md"
                     >
                         <h3
                             class="absolute -top-4 left-6 rounded-full bg-[#7ec22f] px-4 py-1 text-sm font-semibold text-white"
@@ -843,7 +870,7 @@
                         </ul>
                     </div>
                     <div
-                        class="relative rounded-2xl border-2 border-[#262262] bg-white px-5 pb-6 pt-8 text-center transition duration-300 ease-out hover:shadow-md"
+                        class="relative rounded-2xl border-2 border-[#262262] bg-white px-5 pb-6 pt-8 text-center transition-shadow duration-300 ease-out hover:shadow-md"
                     >
                         <h3
                             class="absolute -top-4 left-6 rounded-full bg-[#7ec22f] px-4 py-1 text-sm font-semibold text-white"
@@ -858,7 +885,7 @@
                         </a>
                     </div>
                     <div
-                        class="relative rounded-2xl border-2 border-[#262262] bg-white px-5 pb-6 pt-8 text-sm transition duration-300 ease-out hover:shadow-md md:col-span-2"
+                        class="relative rounded-2xl border-2 border-[#262262] bg-white px-5 pb-6 pt-8 text-sm transition-shadow duration-300 ease-out hover:shadow-md md:col-span-2"
                     >
                         <h3
                             class="absolute -top-4 left-6 rounded-full bg-[#7ec22f] px-4 py-1 text-sm font-semibold text-white"
@@ -957,6 +984,8 @@
                     <img
                         src="images/logo/tripatra-logo 1.png"
                         alt="Tripatra logo"
+                        loading="lazy"
+                        decoding="async"
                         class="h-28 w-auto"
                     />
                     <p class="mt-3 font-['Archivo'] text-lg font-semibold">
@@ -1038,11 +1067,15 @@
                     <img
                         src="images/certifications/bsi.png"
                         alt="BSI certified ISO 9001, ISO 14001, ISO 45001, ISO 37001 and PAS 99"
+                        loading="lazy"
+                        decoding="async"
                         class="h-24 w-auto"
                     />
                     <img
                         src="images/certifications/hrasia.png"
                         alt="HR Asia Best Companies to Work for in Asia 2025"
+                        loading="lazy"
+                        decoding="async"
                         class="h-24 w-auto"
                     />
                 </div>
@@ -1100,10 +1133,14 @@
                 }
             });
 
-            /* Smart Back To Top button */
+            /* Smart Back To Top button (guarded against redundant DOM writes) */
             const backToTop = $("#backToTop");
+            let lastShowTop = null;
+
             function updateBackToTop() {
                 const showTop = window.scrollY > 300;
+                if (showTop === lastShowTop) return;
+                lastShowTop = showTop;
                 backToTop.classList.toggle("opacity-0", !showTop);
                 backToTop.classList.toggle("pointer-events-none", !showTop);
                 backToTop.classList.toggle("translate-y-2", !showTop);
@@ -1134,12 +1171,15 @@
                 const old = slides[cur];
                 next.style.transition = "none";
                 next.style.transform = "translateX(100%)";
-                next.offsetWidth;
-                [next, old].forEach((s) => {
-                    s.style.transition = "transform 700ms ease";
+                requestAnimationFrame(() => {
+                    requestAnimationFrame(() => {
+                        [next, old].forEach((s) => {
+                            s.style.transition = "transform 700ms ease";
+                        });
+                        next.style.transform = "translateX(0)";
+                        old.style.transform = "translateX(-100%)";
+                    });
                 });
-                next.style.transform = "translateX(0)";
-                old.style.transform = "translateX(-100%)";
                 cur = n;
                 mark();
             }
@@ -1147,9 +1187,6 @@
             function mark() {
                 slides.forEach((s, i) => {
                     s.inert = i !== cur;
-                    if (i !== cur && s.style.transform === "") {
-                        s.style.transform = "translateX(100%)";
-                    }
                 });
                 dotBtns.forEach((b, i) => b.setAttribute("aria-current", i === cur));
             }
@@ -1234,7 +1271,7 @@
                 statObserver.observe(statsRow);
             }
 
-            /* Asset lifecycle ring (clickable segments) */
+            /* Asset lifecycle ring (built once, updated by attribute only) */
             const phases = [
                 {
                     n: "Planning Phase",
@@ -1283,11 +1320,14 @@
             ];
 
             let ph = 0;
+            const ringEl = $("#ring");
             const toRad = (deg) => (deg * Math.PI) / 180;
+            let ringGroups = [];
+            let ringPaths = [];
 
-            function drawRing() {
+            function initRing() {
                 let acc = 0;
-                $("#ring").innerHTML = phases
+                ringEl.innerHTML = phases
                     .map((p, i) => {
                         const startDeg = (acc / 100) * 360 - 90;
                         const endDeg = ((acc + p.v) / 100) * 360 - 90;
@@ -1304,30 +1344,38 @@
                         acc += p.v;
 
                         return (
-                            `<g data-phase="${i}" role="button" tabindex="0" aria-label="Select ${p.n}" aria-pressed="${i === ph}" class="cursor-pointer transition-opacity duration-200 hover:opacity-85">` +
-                            `<path d="M ${x1.toFixed(2)} ${y1.toFixed(2)} A ${r} ${r} 0 ${largeArc} 1 ${x2.toFixed(2)} ${y2.toFixed(2)}" fill="none" stroke="${p.c}" stroke-width="${i === ph ? 46 : 36}" />` +
+                            `<g data-phase="${i}" role="button" tabindex="0" aria-label="Select ${p.n}" aria-pressed="false" class="cursor-pointer transition-opacity duration-200 hover:opacity-85">` +
+                            `<path d="M ${x1.toFixed(2)} ${y1.toFixed(2)} A ${r} ${r} 0 ${largeArc} 1 ${x2.toFixed(2)} ${y2.toFixed(2)}" fill="none" stroke="${p.c}" stroke-width="36" />` +
                             `<text x="${lx.toFixed(2)}" y="${ly.toFixed(2)}" text-anchor="middle" dominant-baseline="middle" font-size="7" font-weight="700" fill="${textFill}" class="pointer-events-none select-none">${p.n.replace(" Phase", "")}</text>` +
                             `</g>`
                         );
                     })
                     .join("");
 
-                $("#ring")
-                    .querySelectorAll("[data-phase]")
-                    .forEach((seg) => {
-                        const select = () => {
-                            ph = Number(seg.dataset.phase);
-                            drawRing();
-                        };
-                        seg.addEventListener("click", select);
-                        seg.addEventListener("keydown", (e) => {
-                            if (e.key === "Enter" || e.key === " ") {
-                                e.preventDefault();
-                                select();
-                            }
-                        });
-                    });
+                ringGroups = [...ringEl.querySelectorAll("[data-phase]")];
+                ringPaths = ringGroups.map((g) => g.querySelector("path"));
 
+                ringGroups.forEach((seg, i) => {
+                    const select = () => {
+                        ph = i;
+                        updateRing();
+                    };
+                    seg.addEventListener("click", select);
+                    seg.addEventListener("keydown", (e) => {
+                        if (e.key === "Enter" || e.key === " ") {
+                            e.preventDefault();
+                            select();
+                        }
+                    });
+                });
+            }
+
+            function updateRing() {
+                ringGroups.forEach((seg, i) => {
+                    const active = i === ph;
+                    seg.setAttribute("aria-pressed", String(active));
+                    ringPaths[i].setAttribute("stroke-width", active ? "46" : "36");
+                });
                 $("#phTitle").textContent = phases[ph].n;
                 $("#phList").innerHTML = phases[ph].l
                     .map((t) => `<li>${t}</li>`)
@@ -1336,15 +1384,16 @@
 
             $("#phPrev").onclick = () => {
                 ph = wrap(ph - 1, 4);
-                drawRing();
+                updateRing();
             };
             $("#phNext").onclick = () => {
                 ph = wrap(ph + 1, 4);
-                drawRing();
+                updateRing();
             };
-            drawRing();
+            initRing();
+            updateRing();
 
-            /* Business sectors coverflow (clickable side cards + touch swipe) */
+            /* Business sectors coverflow (GPU transform + opacity overlay) */
             const sec = [
                 ["oilandgas", "Oil & Gas"],
                 ["petrochemical", "Petrochemical"],
@@ -1358,7 +1407,7 @@
             stage.innerHTML = sec
                 .map(
                     (s, i) =>
-                        `<figure data-sector="${i}" class="absolute left-1/2 top-0 m-0 cursor-pointer overflow-hidden rounded-3xl bg-slate-400 transition-all duration-500"><img src="images/sectors/${s[0]}.jpg" alt="${s[1]} sector" class="h-full w-full object-cover"><div class="pointer-events-none absolute inset-x-0 bottom-0 h-20 bg-gradient-to-t from-black/60 to-transparent"></div><figcaption class="absolute inset-x-2 bottom-4 text-center text-sm font-semibold text-white drop-shadow sm:text-base">${s[1]}</figcaption></figure>`
+                        `<figure data-sector="${i}" class="absolute left-1/2 top-0 m-0 cursor-pointer overflow-hidden rounded-3xl bg-slate-400 transition-transform duration-500 ease-out"><img src="images/sectors/${s[0]}.jpg" alt="${s[1]} sector" loading="lazy" decoding="async" class="h-full w-full object-cover"><div data-dim class="pointer-events-none absolute inset-0 bg-black/40 opacity-0 transition-opacity duration-500"></div><div class="pointer-events-none absolute inset-x-0 bottom-0 h-20 bg-gradient-to-t from-black/60 to-transparent"></div><figcaption class="absolute inset-x-2 bottom-4 text-center text-sm font-semibold text-white drop-shadow sm:text-base">${s[1]}</figcaption></figure>`
                 )
                 .join("");
 
@@ -1369,23 +1418,25 @@
                 )
                 .join("");
 
+            const secCards = [...stage.children];
+            const secDims = secCards.map((c) => c.querySelector("[data-dim]"));
+            const secDots = [...$("#secDots").children];
+
             function layout() {
                 const cw = Math.min(300, stage.clientWidth * 0.55);
                 stage.style.height = cw + "px";
-                [...stage.children].forEach((c, i) => {
+                secCards.forEach((c, i) => {
                     const d = wrap(i - sc + 2, 5) - 2;
                     c.style.width = c.style.height = cw + "px";
                     c.style.transform = `translateX(calc(-50% + ${d * cw * 0.62}px)) scale(${1 - 0.17 * Math.abs(d)})`;
                     c.style.zIndex = 10 - Math.abs(d);
-                    c.style.filter = d ? "brightness(.6)" : "";
+                    secDims[i].style.opacity = d ? "1" : "0";
                     c.setAttribute("aria-hidden", d !== 0);
                 });
-                [...$("#secDots").children].forEach((b, i) =>
-                    b.setAttribute("aria-current", i === sc)
-                );
+                secDots.forEach((b, i) => b.setAttribute("aria-current", i === sc));
             }
 
-            [...stage.children].forEach((card, i) => {
+            secCards.forEach((card, i) => {
                 card.addEventListener("click", () => {
                     if (sc !== i) {
                         sc = i;
@@ -1422,13 +1473,13 @@
                 sc = wrap(sc + 1, 5);
                 layout();
             };
-            [...$("#secDots").children].forEach((b, i) => {
+            secDots.forEach((b, i) => {
                 b.onclick = () => {
                     sc = i;
                     layout();
                 };
             });
-            addEventListener("resize", layout);
+            addEventListener("resize", layout, { passive: true });
             layout();
 
             /* Client logos */
@@ -1447,7 +1498,7 @@
             $("#clientList").innerHTML = clients
                 .map(
                     (name, i) =>
-                        `<li class="flex justify-center"><img src="images/clients/client${i + 1}.png" alt="${name}" class="h-12 w-auto max-w-full object-contain transition-transform duration-300 hover:scale-105"></li>`
+                        `<li class="flex justify-center"><img src="images/clients/client${i + 1}.png" alt="${name}" loading="lazy" decoding="async" class="h-12 w-auto max-w-full object-contain transition-transform duration-300 hover:scale-105"></li>`
                 )
                 .join("");
 
@@ -1474,7 +1525,7 @@
             ]
                 .map(
                     (p) =>
-                        `<li class="w-[280px] shrink-0 snap-start overflow-hidden rounded-3xl bg-white transition duration-300 ease-out hover:-translate-y-1 hover:bg-[#e3edd2] hover:shadow-md sm:w-[383px]"><img src="images/projects/${p[0]}.webp" alt="${p[1]}" class="h-48 w-full bg-slate-300 object-cover sm:h-60"><div class="flex min-h-[190px] flex-col p-4"><h3 class="font-['Archivo'] text-lg font-semibold">${p[1]}</h3><p class="mt-auto flex flex-wrap gap-2 pt-4 text-xs"><span class="rounded-full border border-neutral-200 px-3 py-1">Indonesia</span><span class="rounded-full border border-neutral-200 px-3 py-1">${p[2]}</span><span class="rounded-full border border-neutral-200 px-3 py-1">${tags}</span></p></div></li>`
+                        `<li class="w-[280px] shrink-0 snap-start overflow-hidden rounded-3xl bg-white transition-[transform,background-color,box-shadow] duration-300 ease-out hover:-translate-y-1 hover:bg-[#e3edd2] hover:shadow-md sm:w-[383px]"><img src="images/projects/${p[0]}.webp" alt="${p[1]}" loading="lazy" decoding="async" class="h-48 w-full bg-slate-300 object-cover sm:h-60"><div class="flex min-h-[190px] flex-col p-4"><h3 class="font-['Archivo'] text-lg font-semibold">${p[1]}</h3><p class="mt-auto flex flex-wrap gap-2 pt-4 text-xs"><span class="rounded-full border border-neutral-200 px-3 py-1">Indonesia</span><span class="rounded-full border border-neutral-200 px-3 py-1">${p[2]}</span><span class="rounded-full border border-neutral-200 px-3 py-1">${tags}</span></p></div></li>`
                 )
                 .join("");
             $("#projPrev").onclick = () => $("#projTrack").scrollBy({ left: -400 });
@@ -1511,7 +1562,7 @@
             ]
                 .map(
                     (n, i) =>
-                        `<li class="${i === 0 ? "lg:row-span-2 " : ""}flex flex-col overflow-hidden rounded-3xl bg-[#f5f5f5] transition duration-300 ease-out hover:-translate-y-1 hover:bg-[#e3edd2] hover:shadow-md"><img src="images/news/news.jpg" alt="Tripatra news photo" class="${i === 0 ? "h-72 lg:h-[334px]" : "h-40"} w-full rounded-3xl bg-slate-300 object-cover"><div class="flex flex-1 flex-col p-5"><p class="text-sm font-semibold uppercase text-[#7ec22f]">${n[1]}</p><h3 class="${i === 0 ? "text-xl" : "text-base"} mt-3 font-['Archivo'] font-semibold text-black">${n[2]}</h3>${n[3] ? `<p class="mt-3 text-xs">${n[3]}</p>` : ""}<a href="#news" class="mt-auto pt-5 font-semibold transition-colors duration-200 hover:text-[#7ec22f] ${i === 0 ? "text-lg text-[#b8903a]" : "text-sm"}">Read More →</a></div></li>`
+                        `<li class="${i === 0 ? "lg:row-span-2 " : ""}flex flex-col overflow-hidden rounded-3xl bg-[#f5f5f5] transition-[transform,background-color,box-shadow] duration-300 ease-out hover:-translate-y-1 hover:bg-[#e3edd2] hover:shadow-md"><img src="images/news/news.jpg" alt="Tripatra news photo" loading="lazy" decoding="async" class="${i === 0 ? "h-72 lg:h-[334px]" : "h-40"} w-full rounded-3xl bg-slate-300 object-cover"><div class="flex flex-1 flex-col p-5"><p class="text-sm font-semibold uppercase text-[#7ec22f]">${n[1]}</p><h3 class="${i === 0 ? "text-xl" : "text-base"} mt-3 font-['Archivo'] font-semibold text-black">${n[2]}</h3>${n[3] ? `<p class="mt-3 text-xs">${n[3]}</p>` : ""}<a href="#news" class="mt-auto pt-5 font-semibold transition-colors duration-200 hover:text-[#7ec22f] ${i === 0 ? "text-lg text-[#b8903a]" : "text-sm"}">Read More →</a></div></li>`
                 )
                 .join("");
         </script>
