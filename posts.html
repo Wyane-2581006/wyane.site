@@ -1,516 +1,735 @@
 <!DOCTYPE html>
 <html lang="en" class="scroll-smooth">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Posts | API Data Fetch – Tripatra Project</title>
-    <meta
-      name="description"
-      content="Fetching and displaying structured post data from JSONPlaceholder API using JavaScript Fetch API and Tailwind CSS."
-    />
-    <link rel="icon" type="image/png" href="images/logo/tripatra-logo.png" />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700&family=Quicksand:wght@400;500;600;700&display=swap"
-      rel="stylesheet"
-    />
-    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-  </head>
-  <body
-    class="overflow-x-hidden bg-white font-['Quicksand'] text-[#262262] [&_:focus-visible]:outline-[3px] [&_:focus-visible]:outline-offset-2 [&_:focus-visible]:outline-[#f59e0b]"
-  >
-    <a
-      href="#main"
-      class="sr-only focus:not-sr-only focus:fixed focus:left-2 focus:top-2 focus:z-[70] focus:rounded focus:bg-white focus:p-3"
-      >Skip to content</a
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <title>Posts | API Data Fetch – Tripatra Project</title>
+        <meta
+            name="description"
+            content="Fetching and displaying structured post data from JSONPlaceholder API using JavaScript Fetch API and Tailwind CSS."
+        />
+        <link rel="icon" type="image/png" href="images/logo/tripatra-logo.png" />
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700&family=Quicksand:wght@400;500;600;700&display=swap"
+            rel="stylesheet"
+        />
+        <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    </head>
+    <body
+        class="overflow-x-hidden bg-white font-['Quicksand'] text-[#262262] [&_:focus-visible]:outline-[3px] [&_:focus-visible]:outline-offset-2 [&_:focus-visible]:outline-[#f59e0b]"
     >
-
-    <!-- HEADER (same as homepage) -->
-    <header>
-      <div class="fixed inset-x-0 top-0 z-20 h-20 bg-white lg:hidden"></div>
-      <a href="index.html" class="fixed left-4 top-3 z-30 lg:left-20 lg:top-5"
-        ><img
-          src="images/logo/tripatra-logo 1.png"
-          alt="Tripatra – Member of Indika Energy Group"
-          class="h-14 w-auto lg:h-20"
-      /></a>
-      <div
-        class="fixed right-0 top-0 z-40 flex h-20 w-20 items-center justify-center bg-[#262262] lg:right-3 lg:top-1 lg:h-[calc(100vh-8px)] lg:w-[90px] lg:flex-col lg:justify-between lg:rounded-3xl lg:py-8"
-      >
-        <button
-          id="menuBtn"
-          type="button"
-          aria-expanded="false"
-          aria-controls="menu"
-          aria-label="Open menu"
-          class="p-3 text-white transition-transform duration-300 ease-out hover:scale-110 active:scale-95"
+        <a
+            href="#main"
+            class="sr-only focus:not-sr-only focus:fixed focus:left-2 focus:top-2 focus:z-[70] focus:rounded focus:bg-white focus:p-3"
         >
-          <svg
-            class="h-7 w-7"
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="2.5"
-            stroke-linecap="round"
-            aria-hidden="true"
-          >
-            <path d="M4 6h16M8 12h12M12 18h8" />
-          </svg>
-        </button>
-        <svg
-          class="hidden h-12 w-12 text-white lg:block"
-          viewBox="0 0 40 40"
-          fill="none"
-          stroke="currentColor"
-          stroke-width="3"
-          stroke-linecap="round"
-          aria-hidden="true"
-        >
-          <path
-            d="M20 4v10M20 26v10M4 20h10M26 20h10M9 9l7 7M24 24l7 7M31 9l-7 7M16 24l-7 7"
-          />
-        </svg>
-      </div>
-      <nav
-        id="menu"
-        aria-label="Main menu"
-        class="invisible fixed right-0 top-0 z-50 flex h-full w-full translate-x-full flex-col overflow-y-auto bg-[#262262] p-8 text-white transition-[transform,visibility] duration-500 ease-out sm:w-[420px] lg:w-[500px]"
-      >
-        <div class="flex items-center gap-4">
-          <form role="search" class="flex-1" onsubmit="return false;">
-            <label for="q" class="sr-only">Search</label>
-            <input
-              id="q"
-              type="search"
-              placeholder="Search"
-              class="w-full rounded-full border border-white bg-transparent px-5 py-2 text-white transition-colors duration-300 placeholder:text-white/70 focus:bg-white/10 focus:outline-none"
-            />
-          </form>
-          <button
-            id="menuClose"
-            type="button"
-            aria-label="Close menu"
-            class="p-2 transition-transform duration-300 ease-out hover:rotate-90 active:scale-95"
-          >
-            <svg
-              class="h-7 w-7"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="2.5"
-              stroke-linecap="round"
-              aria-hidden="true"
-            >
-              <path d="M5 5l14 14M19 5L5 19" />
-            </svg>
-          </button>
-        </div>
-        <ul class="mt-10 space-y-6 font-['Archivo'] text-3xl font-bold">
-          <li>
-            <a
-              href="index.html"
-              class="block text-white/50 transition-colors duration-300 hover:text-white"
-              >Home</a
-            >
-          </li>
-          <li>
-            <a
-              href="biodata.html"
-              class="block text-white/50 transition-colors duration-300 hover:text-white"
-              >Biodata</a
-            >
-          </li>
-          <li>
-            <a
-              href="contact_us.html"
-              class="block text-white/50 transition-colors duration-300 hover:text-white"
-              >Contact Us</a
-            >
-          </li>
-          <li class="border-b border-white/60 pb-3">
-            <a href="posts.html" aria-current="page" class="block">Posts</a>
-          </li>
-          <li>
-            <a
-              href="freepage.html"
-              class="block text-white/50 transition-colors duration-300 hover:text-white"
-              >Free Page</a
-            >
-          </li>
-        </ul>
-        <ul class="mt-auto flex gap-6 pt-10">
-          <li>
-            <a
-              href="https://www.facebook.com/"
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label="Facebook"
-              class="grid h-8 w-8 place-items-center rounded-full bg-white font-bold text-[#262262] transition-transform duration-300 hover:scale-110"
-              >f</a
-            >
-          </li>
-          <li>
-            <a
-              href="https://www.instagram.com/"
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label="Instagram"
-              class="grid h-8 w-8 place-items-center rounded-full bg-white text-xs font-bold text-[#262262] transition-transform duration-300 hover:scale-110"
-              >ig</a
-            >
-          </li>
-          <li>
-            <a
-              href="https://www.linkedin.com/"
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label="LinkedIn"
-              class="grid h-8 w-8 place-items-center rounded-full bg-white text-xs font-bold text-[#262262] transition-transform duration-300 hover:scale-110"
-              >in</a
-            >
-          </li>
-        </ul>
-      </nav>
-    </header>
+            Skip to content
+        </a>
 
-    <a
-      href="#main"
-      class="fixed bottom-6 right-4 z-30 flex flex-col items-center text-xs text-neutral-700 lg:right-[112px]"
-    >
-      <span
-        class="grid h-10 w-10 place-items-center rounded-full bg-neutral-500 text-white transition-colors duration-300 hover:bg-[#262262] active:scale-95"
-        ><svg
-          class="h-5 w-5"
-          viewBox="0 0 24 24"
-          fill="none"
-          stroke="currentColor"
-          stroke-width="2"
-          stroke-linecap="round"
-          aria-hidden="true"
-        >
-          <path d="M12 19V5M6 11l6-6 6 6" /></svg></span
-      >Back To Top</a
-    >
-
-    <main id="main" class="mt-20 lg:mr-[100px] lg:mt-0">
-      <!-- PAGE HERO -->
-      <section
-        class="relative overflow-hidden bg-gradient-to-br from-white via-sky-100 to-emerald-100 px-5 pb-12 pt-12 lg:px-20 lg:pb-16 lg:pt-36"
-      >
-        <svg
-          class="absolute -right-24 -top-10 h-[380px] w-[380px] text-white/70"
-          viewBox="0 0 40 40"
-          fill="none"
-          stroke="currentColor"
-          stroke-width="3.5"
-          stroke-linecap="round"
-          aria-hidden="true"
-        >
-          <path
-            d="M20 4v10M20 26v10M4 20h10M26 20h10M9 9l7 7M24 24l7 7M31 9l-7 7M16 24l-7 7"
-          />
-        </svg>
-        <div class="relative mx-auto max-w-4xl text-center">
-          <p
-            class="inline-block rounded-full bg-[#7ec22f]/15 px-4 py-1 text-sm font-bold uppercase tracking-wide text-[#262262]"
-          >
-            Fetch API Demo
-          </p>
-          <h1
-            class="mt-4 font-['Archivo'] text-3xl font-bold uppercase leading-tight sm:text-5xl"
-          >
-            External Post Data
-          </h1>
-          <p class="mx-auto mt-4 max-w-2xl text-base text-neutral-700 sm:text-lg">
-            Retrieving post data dynamically using the JavaScript Fetch API
-            based on Student ID (NIM) <strong class="font-bold">2581006</strong>
-            (last two digits <code class="rounded bg-white/80 px-1.5 py-0.5 font-semibold">06</code> → Post ID <strong class="font-bold">6</strong>).
-          </p>
-        </div>
-      </section>
-
-      <!-- FETCHED POST CONTENT -->
-      <section class="px-5 py-12 lg:px-20 lg:py-20">
-        <div class="mx-auto max-w-4xl space-y-6">
-          <!-- Endpoint & Action Bar -->
-          <div
-            class="flex flex-col gap-4 rounded-3xl bg-[#f5f5f5] p-5 sm:flex-row sm:items-center sm:justify-between sm:px-8"
-          >
-            <div class="min-w-0">
-              <p class="text-xs font-bold uppercase tracking-wider text-neutral-500">
-                API Endpoint
-              </p>
-              <p
-                id="endpointUrl"
-                class="mt-1 break-all font-mono text-sm font-semibold text-[#262262]"
-              >
-                https://jsonplaceholder.typicode.com/posts/6
-              </p>
-            </div>
-            <button
-              id="reloadBtn"
-              type="button"
-              class="shrink-0 rounded-full bg-[#262262] px-6 py-2.5 font-['Archivo'] text-sm font-semibold text-white transition duration-300 ease-out hover:bg-[#7ec22f] focus:outline-none focus:ring-4 focus:ring-[#7ec22f]/30 active:scale-95"
-            >
-              Refresh Data
-            </button>
-          </div>
-
-          <!-- Dynamic Output Region -->
-          <div id="postContainer" aria-live="polite">
-            <!-- Loading State -->
+        <!-- HEADER (same as homepage) -->
+        <header>
+            <div class="fixed inset-x-0 top-0 z-20 h-20 bg-white lg:hidden"></div>
+            <a href="index.html" class="fixed left-4 top-3 z-30 lg:left-20 lg:top-5">
+                <img
+                    src="images/logo/tripatra-logo 1.png"
+                    alt="Tripatra – Member of Indika Energy Group"
+                    class="h-14 w-auto lg:h-20"
+                />
+            </a>
             <div
-              id="loadingState"
-              class="flex flex-col items-center justify-center rounded-3xl border border-neutral-200 bg-white p-10 text-center shadow-lg"
+                class="fixed right-0 top-0 z-40 flex h-20 w-20 items-center justify-center bg-[#262262] lg:right-3 lg:top-1 lg:h-[calc(100vh-8px)] lg:w-[90px] lg:flex-col lg:justify-between lg:rounded-3xl lg:py-8"
             >
-              <div
-                class="h-10 w-10 animate-spin rounded-full border-4 border-[#e3edd2] border-t-[#262262]"
-                aria-hidden="true"
-              ></div>
-              <p class="mt-4 font-['Archivo'] text-lg font-semibold">
-                Loading post data...
-              </p>
-              <p class="mt-1 text-sm text-neutral-600">
-                Fetching Post ID 6 from JSONPlaceholder API.
-              </p>
+                <button
+                    id="menuBtn"
+                    type="button"
+                    aria-expanded="false"
+                    aria-controls="menu"
+                    aria-label="Open menu"
+                    class="p-3 text-white transition-transform duration-300 ease-out hover:scale-110 active:scale-95"
+                >
+                    <svg
+                        class="h-7 w-7"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2.5"
+                        stroke-linecap="round"
+                        aria-hidden="true"
+                    >
+                        <path d="M4 6h16M8 12h12M12 18h8" />
+                    </svg>
+                </button>
+                <svg
+                    class="hidden h-12 w-12 text-white lg:block"
+                    viewBox="0 0 40 40"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="3"
+                    stroke-linecap="round"
+                    aria-hidden="true"
+                >
+                    <path
+                        d="M20 4v10M20 26v10M4 20h10M26 20h10M9 9l7 7M24 24l7 7M31 9l-7 7M16 24l-7 7"
+                    />
+                </svg>
             </div>
-
-            <!-- Error State -->
-            <div
-              id="errorState"
-              role="alert"
-              class="hidden rounded-3xl border-2 border-red-500 bg-red-50 p-8 text-center text-red-900 shadow-lg"
+            <nav
+                id="menu"
+                aria-label="Main menu"
+                class="invisible fixed right-0 top-0 z-50 flex h-full w-full translate-x-full flex-col overflow-y-auto bg-[#262262] p-8 text-white transition-[transform,visibility] duration-500 ease-out sm:w-[420px] lg:w-[500px]"
             >
-              <svg
-                class="mx-auto h-12 w-12 text-red-600"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="2"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-                aria-hidden="true"
-              >
-                <circle cx="12" cy="12" r="10" />
-                <path d="M12 8v4M12 16h.01" />
-              </svg>
-              <h2 class="mt-4 font-['Archivo'] text-xl font-bold">
-                Unable to Load Post Data
-              </h2>
-              <p id="errorMessage" class="mt-2 text-sm sm:text-base"></p>
-              <button
-                id="retryBtn"
-                type="button"
-                class="mt-6 rounded-full bg-red-600 px-7 py-2.5 font-['Archivo'] text-sm font-semibold text-white transition duration-300 ease-out hover:bg-red-700 active:scale-95"
-              >
-                Try Again
-              </button>
-            </div>
-
-            <!-- Success Card -->
-            <article
-              id="postCard"
-              class="hidden overflow-hidden rounded-3xl border border-neutral-200 bg-white shadow-xl transition duration-300 ease-out hover:shadow-2xl"
-            >
-              <div
-                class="flex flex-wrap items-center justify-between gap-3 bg-[#262262] px-6 py-5 text-white sm:px-8"
-              >
-                <div class="flex items-center gap-3">
-                  <span
-                    class="rounded-full bg-[#7ec22f] px-4 py-1 font-['Archivo'] text-sm font-bold text-white"
-                  >
-                    Post ID: <span id="postIdValue">-</span>
-                  </span>
-                  <span
-                    class="rounded-full bg-white/15 px-3 py-1 text-xs font-semibold"
-                  >
-                    User ID: <span id="postUserIdValue">-</span>
-                  </span>
+                <div class="flex items-center gap-4">
+                    <form role="search" class="flex-1" onsubmit="return false;">
+                        <label for="q" class="sr-only">Search pages</label>
+                        <input
+                            id="q"
+                            type="search"
+                            placeholder="Search pages..."
+                            class="w-full rounded-full border border-white bg-transparent px-5 py-2 text-white transition-colors duration-300 placeholder:text-white/70 focus:bg-white/10 focus:outline-none"
+                        />
+                    </form>
+                    <button
+                        id="menuClose"
+                        type="button"
+                        aria-label="Close menu"
+                        class="p-2 transition-transform duration-300 ease-out hover:rotate-90 active:scale-95"
+                    >
+                        <svg
+                            class="h-7 w-7"
+                            viewBox="0 0 24 24"
+                            fill="none"
+                            stroke="currentColor"
+                            stroke-width="2.5"
+                            stroke-linecap="round"
+                            aria-hidden="true"
+                        >
+                            <path d="M5 5l14 14M19 5L5 19" />
+                        </svg>
+                    </button>
                 </div>
-                <span class="text-xs font-semibold text-white/80">
-                  Source: JSONPlaceholder REST API
-                </span>
-              </div>
+                <ul id="menuList" class="mt-10 space-y-6 font-['Archivo'] text-3xl font-bold">
+                    <li>
+                        <a
+                            href="index.html"
+                            class="block text-white/50 transition duration-200 hover:translate-x-1 hover:text-white"
+                        >
+                            Home
+                        </a>
+                    </li>
+                    <li>
+                        <a
+                            href="biodata.html"
+                            class="block text-white/50 transition duration-200 hover:translate-x-1 hover:text-white"
+                        >
+                            Biodata
+                        </a>
+                    </li>
+                    <li>
+                        <a
+                            href="contact_us.html"
+                            class="block text-white/50 transition duration-200 hover:translate-x-1 hover:text-white"
+                        >
+                            Contact Us
+                        </a>
+                    </li>
+                    <li class="border-b border-white/60 pb-3">
+                        <a
+                            href="posts.html"
+                            aria-current="page"
+                            class="block transition-transform duration-200 hover:translate-x-1"
+                        >
+                            Posts
+                        </a>
+                    </li>
+                    <li>
+                        <a
+                            href="freepage.html"
+                            class="block text-white/50 transition duration-200 hover:translate-x-1 hover:text-white"
+                        >
+                            Free Page
+                        </a>
+                    </li>
+                </ul>
+                <p id="menuEmpty" class="mt-6 hidden text-sm text-white/70">
+                    No matching page found.
+                </p>
+                <ul class="mt-auto flex gap-6 pt-10">
+                    <li>
+                        <a
+                            href="https://www.facebook.com/"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            aria-label="Facebook"
+                            class="grid h-8 w-8 place-items-center rounded-full bg-white font-bold text-[#262262] transition-transform duration-300 hover:scale-110"
+                        >
+                            f
+                        </a>
+                    </li>
+                    <li>
+                        <a
+                            href="https://www.instagram.com/"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            aria-label="Instagram"
+                            class="grid h-8 w-8 place-items-center rounded-full bg-white text-xs font-bold text-[#262262] transition-transform duration-300 hover:scale-110"
+                        >
+                            ig
+                        </a>
+                    </li>
+                    <li>
+                        <a
+                            href="https://www.linkedin.com/"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            aria-label="LinkedIn"
+                            class="grid h-8 w-8 place-items-center rounded-full bg-white text-xs font-bold text-[#262262] transition-transform duration-300 hover:scale-110"
+                        >
+                            in
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+        </header>
 
-              <div class="space-y-6 p-6 sm:p-10">
+        <a
+            id="backToTop"
+            href="#main"
+            class="pointer-events-none fixed bottom-6 right-4 z-30 flex translate-y-2 flex-col items-center text-xs text-neutral-700 opacity-0 transition duration-300 ease-out lg:right-[112px]"
+        >
+            <span
+                class="grid h-10 w-10 place-items-center rounded-full bg-neutral-500 text-white shadow-md transition-colors duration-300 hover:bg-[#262262] active:scale-95"
+            >
+                <svg
+                    class="h-5 w-5"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    aria-hidden="true"
+                >
+                    <path d="M12 19V5M6 11l6-6 6 6" />
+                </svg>
+            </span>
+            Back To Top
+        </a>
+
+        <main id="main" class="mt-20 lg:mr-[100px] lg:mt-0">
+            <!-- PAGE HERO -->
+            <section
+                class="relative overflow-hidden bg-gradient-to-br from-white via-sky-100 to-emerald-100 px-5 pb-12 pt-12 lg:px-20 lg:pb-16 lg:pt-36"
+            >
+                <svg
+                    class="absolute -right-24 -top-10 h-[380px] w-[380px] text-white/70"
+                    viewBox="0 0 40 40"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="3.5"
+                    stroke-linecap="round"
+                    aria-hidden="true"
+                >
+                    <path
+                        d="M20 4v10M20 26v10M4 20h10M26 20h10M9 9l7 7M24 24l7 7M31 9l-7 7M16 24l-7 7"
+                    />
+                </svg>
+                <div class="relative mx-auto max-w-4xl text-center">
+                    <p
+                        class="inline-block rounded-full bg-[#7ec22f]/15 px-4 py-1 text-sm font-bold uppercase tracking-wide text-[#262262]"
+                    >
+                        Fetch API Demo
+                    </p>
+                    <h1
+                        class="mt-4 font-['Archivo'] text-3xl font-bold uppercase leading-tight sm:text-5xl"
+                    >
+                        External Post Data
+                    </h1>
+                    <p class="mx-auto mt-4 max-w-2xl text-base text-neutral-700 sm:text-lg">
+                        Retrieving post data dynamically using the JavaScript Fetch API
+                        based on Student ID (NIM) <strong class="font-bold">2581006</strong>
+                        (last two digits
+                        <code class="rounded bg-white/80 px-1.5 py-0.5 font-semibold">06</code>
+                        → Post ID <strong class="font-bold">6</strong>).
+                    </p>
+                </div>
+            </section>
+
+            <!-- FETCHED POST CONTENT -->
+            <section class="px-5 py-12 lg:px-20 lg:py-20">
+                <div class="mx-auto max-w-4xl space-y-6">
+                    <!-- Endpoint & Controls Bar -->
+                    <div
+                        class="flex flex-col gap-4 rounded-3xl bg-[#f5f5f5] p-5 sm:flex-row sm:items-center sm:justify-between sm:px-8"
+                    >
+                        <div class="min-w-0">
+                            <p class="text-xs font-bold uppercase tracking-wider text-neutral-500">
+                                API Endpoint
+                            </p>
+                            <p
+                                id="endpointUrl"
+                                class="mt-1 break-all font-mono text-sm font-semibold text-[#262262]"
+                            >
+                                https://jsonplaceholder.typicode.com/posts/6
+                            </p>
+                        </div>
+                        <div class="flex flex-wrap items-center gap-2">
+                            <div
+                                class="flex rounded-full border border-[#262262]/20 bg-white p-1"
+                                role="group"
+                                aria-label="Switch layout view"
+                            >
+                                <button
+                                    id="cardViewBtn"
+                                    type="button"
+                                    aria-pressed="true"
+                                    class="rounded-full px-4 py-1.5 text-xs font-bold transition duration-200 aria-[pressed=true]:bg-[#262262] aria-[pressed=true]:text-white"
+                                >
+                                    Card
+                                </button>
+                                <button
+                                    id="tableViewBtn"
+                                    type="button"
+                                    aria-pressed="false"
+                                    class="rounded-full px-4 py-1.5 text-xs font-bold transition duration-200 aria-[pressed=true]:bg-[#262262] aria-[pressed=true]:text-white"
+                                >
+                                    Table
+                                </button>
+                            </div>
+                            <button
+                                id="reloadBtn"
+                                type="button"
+                                class="shrink-0 rounded-full bg-[#262262] px-5 py-2 font-['Archivo'] text-sm font-semibold text-white transition duration-300 ease-out hover:bg-[#7ec22f] focus:outline-none focus:ring-4 focus:ring-[#7ec22f]/30 active:scale-95"
+                            >
+                                Refresh
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Dynamic Output Region -->
+                    <div id="postContainer" aria-live="polite">
+                        <!-- Loading State -->
+                        <div
+                            id="loadingState"
+                            class="flex flex-col items-center justify-center rounded-3xl border border-neutral-200 bg-white p-10 text-center shadow-lg"
+                        >
+                            <div
+                                class="h-10 w-10 animate-spin rounded-full border-4 border-[#e3edd2] border-t-[#262262]"
+                                aria-hidden="true"
+                            ></div>
+                            <p class="mt-4 font-['Archivo'] text-lg font-semibold">
+                                Loading post data...
+                            </p>
+                            <p class="mt-1 text-sm text-neutral-600">
+                                Fetching Post ID 6 from JSONPlaceholder API.
+                            </p>
+                        </div>
+
+                        <!-- Error State -->
+                        <div
+                            id="errorState"
+                            role="alert"
+                            class="hidden rounded-3xl border-2 border-red-500 bg-red-50 p-8 text-center text-red-900 shadow-lg"
+                        >
+                            <svg
+                                class="mx-auto h-12 w-12 text-red-600"
+                                viewBox="0 0 24 24"
+                                fill="none"
+                                stroke="currentColor"
+                                stroke-width="2"
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                                aria-hidden="true"
+                            >
+                                <circle cx="12" cy="12" r="10" />
+                                <path d="M12 8v4M12 16h.01" />
+                            </svg>
+                            <h2 class="mt-4 font-['Archivo'] text-xl font-bold">
+                                Unable to Load Post Data
+                            </h2>
+                            <p id="errorMessage" class="mt-2 text-sm sm:text-base"></p>
+                            <button
+                                id="retryBtn"
+                                type="button"
+                                class="mt-6 rounded-full bg-red-600 px-7 py-2.5 font-['Archivo'] text-sm font-semibold text-white transition duration-300 ease-out hover:bg-red-700 active:scale-95"
+                            >
+                                Try Again
+                            </button>
+                        </div>
+
+                        <!-- Success Card View -->
+                        <article
+                            id="postCard"
+                            class="hidden overflow-hidden rounded-3xl border border-neutral-200 bg-white shadow-xl transition duration-300 ease-out hover:shadow-2xl"
+                        >
+                            <div
+                                class="flex flex-wrap items-center justify-between gap-3 bg-[#262262] px-6 py-5 text-white sm:px-8"
+                            >
+                                <div class="flex flex-wrap items-center gap-3">
+                                    <span
+                                        class="rounded-full bg-[#7ec22f] px-4 py-1 font-['Archivo'] text-sm font-bold text-white"
+                                    >
+                                        Post ID: <span id="postIdValue">-</span>
+                                    </span>
+                                    <span
+                                        class="rounded-full bg-white/15 px-3 py-1 text-xs font-semibold"
+                                    >
+                                        User ID: <span id="postUserIdValue">-</span>
+                                    </span>
+                                </div>
+                                <button
+                                    id="copyPostBtn"
+                                    type="button"
+                                    class="rounded-full border border-white/40 px-4 py-1.5 text-xs font-bold text-white transition duration-200 hover:border-[#7ec22f] hover:bg-[#7ec22f] active:scale-95"
+                                >
+                                    Copy Post
+                                </button>
+                            </div>
+
+                            <div class="space-y-6 p-6 sm:p-10">
+                                <div>
+                                    <p
+                                        class="text-xs font-bold uppercase tracking-wider text-[#7ec22f]"
+                                    >
+                                        Post Title
+                                    </p>
+                                    <h2
+                                        id="postTitleValue"
+                                        class="mt-2 font-['Archivo'] text-2xl font-bold capitalize leading-snug text-[#262262] sm:text-3xl"
+                                    ></h2>
+                                </div>
+
+                                <div class="border-t border-neutral-200 pt-6">
+                                    <p
+                                        class="text-xs font-bold uppercase tracking-wider text-neutral-500"
+                                    >
+                                        Post Body
+                                    </p>
+                                    <p
+                                        id="postBodyValue"
+                                        class="mt-3 text-base leading-relaxed text-neutral-700 sm:text-lg"
+                                    ></p>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- Success Table View -->
+                        <div
+                            id="postTableWrap"
+                            class="hidden overflow-hidden rounded-3xl border border-neutral-200 bg-white shadow-xl"
+                        >
+                            <table class="w-full border-collapse text-left text-sm sm:text-base">
+                                <thead class="bg-[#262262] text-white">
+                                    <tr>
+                                        <th scope="col" class="w-28 px-4 py-4 font-['Archivo'] sm:w-40 sm:px-6">
+                                            Field
+                                        </th>
+                                        <th scope="col" class="px-4 py-4 font-['Archivo'] sm:px-6">
+                                            Value
+                                        </th>
+                                    </tr>
+                                </thead>
+                                <tbody class="divide-y divide-neutral-200">
+                                    <tr class="transition-colors duration-200 hover:bg-[#e3edd2]/40">
+                                        <th scope="row" class="px-4 py-4 font-bold text-neutral-600 sm:px-6">
+                                            Post ID
+                                        </th>
+                                        <td id="tablePostId" class="px-4 py-4 font-bold text-[#262262] sm:px-6"></td>
+                                    </tr>
+                                    <tr class="transition-colors duration-200 hover:bg-[#e3edd2]/40">
+                                        <th scope="row" class="px-4 py-4 font-bold text-neutral-600 sm:px-6">
+                                            User ID
+                                        </th>
+                                        <td id="tableUserId" class="px-4 py-4 text-neutral-700 sm:px-6"></td>
+                                    </tr>
+                                    <tr class="transition-colors duration-200 hover:bg-[#e3edd2]/40">
+                                        <th scope="row" class="px-4 py-4 align-top font-bold text-neutral-600 sm:px-6">
+                                            Title
+                                        </th>
+                                        <td id="tableTitle" class="px-4 py-4 font-['Archivo'] font-semibold capitalize text-[#262262] sm:px-6"></td>
+                                    </tr>
+                                    <tr class="transition-colors duration-200 hover:bg-[#e3edd2]/40">
+                                        <th scope="row" class="px-4 py-4 align-top font-bold text-neutral-600 sm:px-6">
+                                            Body
+                                        </th>
+                                        <td id="tableBody" class="px-4 py-4 leading-relaxed text-neutral-700 sm:px-6"></td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- FOOTER (same layout as homepage) -->
+        <footer class="lg:mr-[100px]">
+            <div
+                class="grid gap-10 bg-[#e3edd2] px-5 py-12 lg:grid-cols-[1.1fr_1fr_1fr] lg:px-20"
+            >
                 <div>
-                  <p
-                    class="text-xs font-bold uppercase tracking-wider text-[#7ec22f]"
-                  >
-                    Post Title
-                  </p>
-                  <h2
-                    id="postTitleValue"
-                    class="mt-2 font-['Archivo'] text-2xl font-bold capitalize leading-snug text-[#262262] sm:text-3xl"
-                  ></h2>
+                    <img
+                        src="images/logo/tripatra-logo 1.png"
+                        alt="Tripatra logo"
+                        class="h-28 w-auto"
+                    />
+                    <p class="mt-3 font-['Archivo'] text-lg font-semibold">
+                        PT Tripatra Engineers and Constructors
+                    </p>
+                    <address class="mt-4 not-italic leading-relaxed">
+                        Indy Bintaro Office Park, Building A.<br />
+                        Jl. Boulevard Bintaro Jaya Blok B7/A6<br />
+                        Sektor VII, CBD Bintaro Jaya<br />
+                        South Tangerang 15224 – Indonesia
+                    </address>
                 </div>
-
-                <div class="border-t border-neutral-200 pt-6">
-                  <p
-                    class="text-xs font-bold uppercase tracking-wider text-neutral-500"
-                  >
-                    Post Body
-                  </p>
-                  <p
-                    id="postBodyValue"
-                    class="mt-3 text-base leading-relaxed text-neutral-700 sm:text-lg"
-                  ></p>
+                <nav aria-label="Footer navigation">
+                    <h2 class="font-['Archivo'] text-lg font-semibold">Pages</h2>
+                    <ul class="mt-4 space-y-3">
+                        <li>
+                            <a
+                                href="index.html"
+                                class="inline-block transition-transform duration-200 hover:translate-x-1 hover:underline"
+                            >
+                                Home
+                            </a>
+                        </li>
+                        <li>
+                            <a
+                                href="biodata.html"
+                                class="inline-block transition-transform duration-200 hover:translate-x-1 hover:underline"
+                            >
+                                Biodata
+                            </a>
+                        </li>
+                        <li>
+                            <a
+                                href="contact_us.html"
+                                class="inline-block transition-transform duration-200 hover:translate-x-1 hover:underline"
+                            >
+                                Contact Us
+                            </a>
+                        </li>
+                        <li>
+                            <a
+                                href="posts.html"
+                                class="inline-block transition-transform duration-200 hover:translate-x-1 hover:underline"
+                            >
+                                Posts
+                            </a>
+                        </li>
+                        <li>
+                            <a
+                                href="freepage.html"
+                                class="inline-block transition-transform duration-200 hover:translate-x-1 hover:underline"
+                            >
+                                Free Page
+                            </a>
+                        </li>
+                        <li>
+                            <a
+                                href="https://fti.unai.edu"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                class="inline-block transition-transform duration-200 hover:translate-x-1 hover:underline"
+                            >
+                                FTI UNAI
+                            </a>
+                        </li>
+                        <li>
+                            <a
+                                href="https://www.unai.edu"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                class="inline-block transition-transform duration-200 hover:translate-x-1 hover:underline"
+                            >
+                                UNAI Website
+                            </a>
+                        </li>
+                    </ul>
+                </nav>
+                <div class="flex flex-wrap items-end gap-4 lg:justify-end">
+                    <img
+                        src="images/certifications/bsi.png"
+                        alt="BSI certified ISO 9001, ISO 14001, ISO 45001, ISO 37001 and PAS 99"
+                        class="h-24 w-auto"
+                    />
+                    <img
+                        src="images/certifications/hrasia.png"
+                        alt="HR Asia Best Companies to Work for in Asia 2025"
+                        class="h-24 w-auto"
+                    />
                 </div>
-              </div>
-            </article>
-          </div>
-        </div>
-      </section>
-    </main>
+            </div>
+            <p class="bg-[#7ec22f] px-5 py-4 text-sm lg:px-20">
+                © Hak Cipta TRIPATRA.com
+            </p>
+        </footer>
 
-    <!-- FOOTER (same layout as homepage) -->
-    <footer class="lg:mr-[100px]">
-      <div
-        class="grid gap-10 bg-[#e3edd2] px-5 py-12 lg:grid-cols-[1.1fr_1fr_1fr] lg:px-20"
-      >
-        <div>
-          <img
-            src="images/logo/tripatra-logo 1.png"
-            alt="Tripatra logo"
-            class="h-28 w-auto"
-          />
-          <p class="mt-3 font-['Archivo'] text-lg font-semibold">
-            PT Tripatra Engineers and Constructors
-          </p>
-          <address class="mt-4 not-italic leading-relaxed">
-            Indy Bintaro Office Park, Building A.<br />Jl. Boulevard Bintaro
-            Jaya Blok B7/A6<br />Sektor VII, CBD Bintaro Jaya<br />South
-            Tangerang 15224 – Indonesia
-          </address>
-        </div>
-        <nav aria-label="Footer navigation">
-          <h2 class="font-['Archivo'] text-lg font-semibold">Pages</h2>
-          <ul class="mt-4 space-y-3">
-            <li><a href="index.html" class="hover:underline">Home</a></li>
-            <li><a href="biodata.html" class="hover:underline">Biodata</a></li>
-            <li>
-              <a href="contact_us.html" class="hover:underline">Contact Us</a>
-            </li>
-            <li><a href="posts.html" class="hover:underline">Posts</a></li>
-            <li>
-              <a href="freepage.html" class="hover:underline">Free Page</a>
-            </li>
-            <li>
-              <a
-                href="https://fti.unai.edu"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="hover:underline"
-                >FTI UNAI</a
-              >
-            </li>
-            <li>
-              <a
-                href="https://www.unai.edu"
-                target="_blank"
-                rel="noopener noreferrer"
-                class="hover:underline"
-                >UNAI Website</a
-              >
-            </li>
-          </ul>
-        </nav>
-        <div class="flex flex-wrap items-end gap-4 lg:justify-end">
-          <img
-            src="images/certifications/bsi.png"
-            alt="BSI certified ISO 9001, ISO 14001, ISO 45001, ISO 37001 and PAS 99"
-            class="h-24 w-auto"
-          /><img
-            src="images/certifications/hrasia.png"
-            alt="HR Asia Best Companies to Work for in Asia 2025"
-            class="h-24 w-auto"
-          />
-        </div>
-      </div>
-      <p class="bg-[#7ec22f] px-5 py-4 text-sm lg:px-20">
-        © Hak Cipta TRIPATRA.com
-      </p>
-    </footer>
+        <script>
+            const $ = (s) => document.querySelector(s);
 
-    <script>
-      const $ = (s) => document.querySelector(s);
+            /* Menu overlay + live page search */
+            const menu = $("#menu");
+            const menuBtn = $("#menuBtn");
+            const searchInput = $("#q");
+            const menuItems = [...document.querySelectorAll("#menuList li")];
+            const menuEmpty = $("#menuEmpty");
 
-      /* Menu overlay */
-      const menu = $("#menu"),
-        menuBtn = $("#menuBtn");
-      function setMenu(open) {
-        menu.classList.toggle("translate-x-full", !open);
-        menu.classList.toggle("invisible", !open);
-        menuBtn.setAttribute("aria-expanded", open);
-        (open ? $("#q") : menuBtn).focus();
-      }
-      menuBtn.onclick = () => setMenu(true);
-      $("#menuClose").onclick = () => setMenu(false);
-      document.addEventListener("keydown", (e) => {
-        if (
-          e.key === "Escape" &&
-          menuBtn.getAttribute("aria-expanded") === "true"
-        )
-          setMenu(false);
-      });
+            function filterMenu(term) {
+                const q = term.trim().toLowerCase();
+                let visibleCount = 0;
+                menuItems.forEach((item) => {
+                    const match = item.textContent.toLowerCase().includes(q);
+                    item.classList.toggle("hidden", !match);
+                    if (match) visibleCount++;
+                });
+                menuEmpty.classList.toggle("hidden", visibleCount > 0);
+            }
 
-      /* Fetch Post by NIM rule */
-      const STUDENT_NIM = "2581006";
+            function setMenu(open) {
+                menu.classList.toggle("translate-x-full", !open);
+                menu.classList.toggle("invisible", !open);
+                menuBtn.setAttribute("aria-expanded", open);
+                if (!open) {
+                    searchInput.value = "";
+                    filterMenu("");
+                }
+                (open ? searchInput : menuBtn).focus();
+            }
 
-      function getPostIdFromNim(nim) {
-        const lastTwo = parseInt(nim.slice(-2), 10);
-        return lastTwo === 0 ? 100 : lastTwo;
-      }
+            searchInput.addEventListener("input", () => filterMenu(searchInput.value));
+            menuBtn.onclick = () => setMenu(true);
+            $("#menuClose").onclick = () => setMenu(false);
+            document.addEventListener("keydown", (e) => {
+                if (
+                    e.key === "Escape" &&
+                    menuBtn.getAttribute("aria-expanded") === "true"
+                ) {
+                    setMenu(false);
+                }
+            });
 
-      const postId = getPostIdFromNim(STUDENT_NIM);
-      const apiUrl = `https://jsonplaceholder.typicode.com/posts/${postId}`;
-      $("#endpointUrl").textContent = apiUrl;
+            /* Smart Back To Top button */
+            const backToTop = $("#backToTop");
+            function updateBackToTop() {
+                const showTop = window.scrollY > 300;
+                backToTop.classList.toggle("opacity-0", !showTop);
+                backToTop.classList.toggle("pointer-events-none", !showTop);
+                backToTop.classList.toggle("translate-y-2", !showTop);
+                backToTop.classList.toggle("opacity-100", showTop);
+                backToTop.classList.toggle("translate-y-0", showTop);
+            }
+            window.addEventListener("scroll", updateBackToTop, { passive: true });
+            updateBackToTop();
 
-      const loadingState = $("#loadingState");
-      const errorState = $("#errorState");
-      const errorMessage = $("#errorMessage");
-      const postCard = $("#postCard");
+            /* Fetch Post by NIM rule + Card/Table toggle + Copy */
+            const STUDENT_NIM = "2581006";
 
-      function showState(state) {
-        loadingState.classList.toggle("hidden", state !== "loading");
-        errorState.classList.toggle("hidden", state !== "error");
-        postCard.classList.toggle("hidden", state !== "success");
-      }
+            function getPostIdFromNim(nim) {
+                const lastTwo = parseInt(nim.slice(-2), 10);
+                return lastTwo === 0 ? 100 : lastTwo;
+            }
 
-      async function loadPost() {
-        showState("loading");
-        try {
-          const response = await fetch(apiUrl);
-          if (!response.ok) {
-            throw new Error(
-              `Request failed with status ${response.status} (${response.statusText || "Error"}).`,
-            );
-          }
+            const postId = getPostIdFromNim(STUDENT_NIM);
+            const apiUrl = `https://jsonplaceholder.typicode.com/posts/${postId}`;
+            $("#endpointUrl").textContent = apiUrl;
 
-          const data = await response.json();
-          if (!data || data.id == null || !data.title || !data.body) {
-            throw new Error(
-              "No valid post content was returned by the server.",
-            );
-          }
+            const loadingState = $("#loadingState");
+            const errorState = $("#errorState");
+            const errorMessage = $("#errorMessage");
+            const postCard = $("#postCard");
+            const postTableWrap = $("#postTableWrap");
+            const cardViewBtn = $("#cardViewBtn");
+            const tableViewBtn = $("#tableViewBtn");
+            const copyPostBtn = $("#copyPostBtn");
 
-          $("#postIdValue").textContent = data.id;
-          $("#postUserIdValue").textContent = data.userId ?? "-";
-          $("#postTitleValue").textContent = data.title;
-          $("#postBodyValue").textContent = data.body;
-          showState("success");
-        } catch (err) {
-          errorMessage.textContent =
-            err.message ||
-            "Could not connect to JSONPlaceholder API. Please check your internet connection and try again.";
-          showState("error");
-        }
-      }
+            let viewMode = "card";
+            let currentPost = null;
 
-      $("#reloadBtn").addEventListener("click", loadPost);
-      $("#retryBtn").addEventListener("click", loadPost);
-      loadPost();
-    </script>
-  </body>
+            function renderSuccessView() {
+                if (!currentPost) return;
+                postCard.classList.toggle("hidden", viewMode !== "card");
+                postTableWrap.classList.toggle("hidden", viewMode !== "table");
+                cardViewBtn.setAttribute("aria-pressed", String(viewMode === "card"));
+                tableViewBtn.setAttribute("aria-pressed", String(viewMode === "table"));
+            }
+
+            function showState(state) {
+                loadingState.classList.toggle("hidden", state !== "loading");
+                errorState.classList.toggle("hidden", state !== "error");
+                if (state !== "success") {
+                    postCard.classList.add("hidden");
+                    postTableWrap.classList.add("hidden");
+                } else {
+                    renderSuccessView();
+                }
+            }
+
+            cardViewBtn.addEventListener("click", () => {
+                viewMode = "card";
+                if (currentPost) renderSuccessView();
+            });
+
+            tableViewBtn.addEventListener("click", () => {
+                viewMode = "table";
+                if (currentPost) renderSuccessView();
+            });
+
+            copyPostBtn.addEventListener("click", async () => {
+                if (!currentPost) return;
+                const text = `Post #${currentPost.id}: ${currentPost.title}\n\n${currentPost.body}`;
+                try {
+                    await navigator.clipboard.writeText(text);
+                    copyPostBtn.textContent = "Copied!";
+                    setTimeout(() => {
+                        copyPostBtn.textContent = "Copy Post";
+                    }, 1500);
+                } catch {
+                    copyPostBtn.textContent = "Copy Failed";
+                }
+            });
+
+            async function loadPost() {
+                currentPost = null;
+                showState("loading");
+                try {
+                    const response = await fetch(apiUrl);
+                    if (!response.ok) {
+                        throw new Error(
+                            `Request failed with status ${response.status} (${response.statusText || "Error"}).`
+                        );
+                    }
+
+                    const data = await response.json();
+                    if (!data || data.id == null || !data.title || !data.body) {
+                        throw new Error(
+                            "No valid post content was returned by the server."
+                        );
+                    }
+
+                    currentPost = data;
+                    $("#postIdValue").textContent = data.id;
+                    $("#postUserIdValue").textContent = data.userId ?? "-";
+                    $("#postTitleValue").textContent = data.title;
+                    $("#postBodyValue").textContent = data.body;
+
+                    $("#tablePostId").textContent = data.id;
+                    $("#tableUserId").textContent = data.userId ?? "-";
+                    $("#tableTitle").textContent = data.title;
+                    $("#tableBody").textContent = data.body;
+
+                    showState("success");
+                } catch (err) {
+                    errorMessage.textContent =
+                        err.message ||
+                        "Could not connect to JSONPlaceholder API. Please check your internet connection and try again.";
+                    showState("error");
+                }
+            }
+
+            $("#reloadBtn").addEventListener("click", loadPost);
+            $("#retryBtn").addEventListener("click", loadPost);
+            loadPost();
+        </script>
+    </body>
 </html>
