@@ -34,6 +34,7 @@
                 <img
                     src="images/logo/tripatra-logo 1.png"
                     alt="Tripatra – Member of Indika Energy Group"
+                    decoding="async"
                     class="h-14 w-auto lg:h-20"
                 />
             </a>
@@ -195,7 +196,7 @@
         <a
             id="backToTop"
             href="#main"
-            class="pointer-events-none fixed bottom-6 right-4 z-30 flex translate-y-2 flex-col items-center text-xs text-neutral-700 opacity-0 transition duration-300 ease-out lg:right-[112px]"
+            class="pointer-events-none fixed bottom-6 right-4 z-30 flex translate-y-2 flex-col items-center text-xs text-neutral-700 opacity-0 transition-[opacity,transform] duration-300 ease-out lg:right-[112px]"
         >
             <span
                 class="grid h-10 w-10 place-items-center rounded-full bg-neutral-500 text-white shadow-md transition-colors duration-300 hover:bg-[#262262] active:scale-95"
@@ -258,6 +259,8 @@
                             <img
                                 src="images/Biodata/Wyane Panjaitan.jpg"
                                 alt="Portrait of Wyane Christian Edgard Panjaitan"
+                                fetchpriority="high"
+                                decoding="async"
                                 class="absolute inset-0 h-full w-full object-cover object-top"
                                 onerror="this.remove()"
                             />
@@ -301,7 +304,7 @@
                 </h2>
                 <dl class="mx-auto mt-10 grid max-w-5xl gap-5 md:grid-cols-3">
                     <div
-                        class="rounded-3xl bg-[#f5f5f5] p-6 transition duration-300 ease-out hover:-translate-y-1 hover:bg-[#e3edd2] hover:shadow-md"
+                        class="rounded-3xl bg-[#f5f5f5] p-6 transition-[transform,background-color,box-shadow] duration-300 ease-out hover:-translate-y-1 hover:bg-[#e3edd2] hover:shadow-md"
                     >
                         <dt class="text-sm font-semibold text-neutral-600">Full Name</dt>
                         <dd class="mt-2 font-['Archivo'] text-xl font-semibold">
@@ -309,7 +312,7 @@
                         </dd>
                     </div>
                     <div
-                        class="rounded-3xl bg-[#f5f5f5] p-6 transition duration-300 ease-out hover:-translate-y-1 hover:bg-[#e3edd2] hover:shadow-md"
+                        class="rounded-3xl bg-[#f5f5f5] p-6 transition-[transform,background-color,box-shadow] duration-300 ease-out hover:-translate-y-1 hover:bg-[#e3edd2] hover:shadow-md"
                     >
                         <dt class="text-sm font-semibold text-neutral-600">
                             Student ID (NIM)
@@ -328,7 +331,7 @@
                         </dd>
                     </div>
                     <div
-                        class="rounded-3xl bg-[#f5f5f5] p-6 transition duration-300 ease-out hover:-translate-y-1 hover:bg-[#e3edd2] hover:shadow-md"
+                        class="rounded-3xl bg-[#f5f5f5] p-6 transition-[transform,background-color,box-shadow] duration-300 ease-out hover:-translate-y-1 hover:bg-[#e3edd2] hover:shadow-md"
                     >
                         <dt class="text-sm font-semibold text-neutral-600">Faculty</dt>
                         <dd class="mt-2 font-['Archivo'] text-xl font-semibold">
@@ -354,7 +357,7 @@
                         tabindex="0"
                         role="button"
                         aria-pressed="false"
-                        class="group relative cursor-pointer overflow-hidden rounded-3xl border-2 border-transparent bg-white p-4 shadow-sm transition-all duration-300 ease-out hover:-translate-y-2 hover:scale-[1.02] hover:border-[#7ec22f] hover:bg-[#e3edd2] hover:shadow-2xl hover:ring-4 hover:ring-[#7ec22f]/30 focus:border-[#7ec22f] focus:bg-[#e3edd2] focus:outline-none focus:ring-4 focus:ring-[#7ec22f]/30 aria-[pressed=true]:-translate-y-2 aria-[pressed=true]:scale-[1.02] aria-[pressed=true]:border-[#7ec22f] aria-[pressed=true]:bg-[#e3edd2] aria-[pressed=true]:shadow-2xl aria-[pressed=true]:ring-4 aria-[pressed=true]:ring-[#7ec22f]/30"
+                        class="group relative cursor-pointer overflow-hidden rounded-3xl border-2 border-transparent bg-white p-4 shadow-sm transition-[transform,border-color,background-color,box-shadow] duration-300 ease-out hover:-translate-y-2 hover:scale-[1.02] hover:border-[#7ec22f] hover:bg-[#e3edd2] hover:shadow-xl hover:ring-4 hover:ring-[#7ec22f]/30 focus:border-[#7ec22f] focus:bg-[#e3edd2] focus:outline-none focus:ring-4 focus:ring-[#7ec22f]/30 aria-[pressed=true]:-translate-y-2 aria-[pressed=true]:scale-[1.02] aria-[pressed=true]:border-[#7ec22f] aria-[pressed=true]:bg-[#e3edd2] aria-[pressed=true]:shadow-xl aria-[pressed=true]:ring-4 aria-[pressed=true]:ring-[#7ec22f]/30"
                     >
                         <div
                             class="relative aspect-[4/3] w-full overflow-hidden rounded-2xl bg-gradient-to-br from-[#262262] to-[#21b3b1]"
@@ -376,21 +379,23 @@
                             <img
                                 src="images/Biodata/swimming.jpg"
                                 alt="Swimming hobby"
-                                class="relative h-full w-full object-cover transition-transform duration-500 ease-out group-hover:scale-110 group-aria-[pressed=true]:scale-110"
+                                loading="lazy"
+                                decoding="async"
+                                class="relative h-full w-full object-cover transition-transform duration-500 ease-out group-hover:scale-105 group-aria-[pressed=true]:scale-105"
                                 onerror="this.remove()"
                             />
                             <div
                                 class="pointer-events-none absolute inset-0 bg-[#262262]/15 opacity-0 transition-opacity duration-300 group-hover:opacity-100 group-aria-[pressed=true]:opacity-100"
                             ></div>
                             <span
-                                class="absolute left-3 top-3 rounded-full bg-[#7ec22f] px-3 py-1 text-xs font-bold text-white opacity-0 shadow transition-all duration-300 group-hover:opacity-100 group-aria-[pressed=true]:opacity-100"
+                                class="absolute left-3 top-3 rounded-full bg-[#7ec22f] px-3 py-1 text-xs font-bold text-white opacity-0 shadow transition-opacity duration-300 group-hover:opacity-100 group-aria-[pressed=true]:opacity-100"
                             >
                                 Active Sport
                             </span>
                         </div>
                         <div class="px-2 pb-2 pt-5 text-center">
                             <div
-                                class="mx-auto mb-3 h-1 w-10 rounded-full bg-[#7ec22f]/60 transition-all duration-300 group-hover:w-24 group-hover:bg-[#7ec22f] group-aria-[pressed=true]:w-24 group-aria-[pressed=true]:bg-[#7ec22f]"
+                                class="mx-auto mb-3 h-1 w-10 rounded-full bg-[#7ec22f]/60 transition-[width,background-color] duration-300 group-hover:w-24 group-hover:bg-[#7ec22f] group-aria-[pressed=true]:w-24 group-aria-[pressed=true]:bg-[#7ec22f]"
                             ></div>
                             <h3 class="font-['Archivo'] text-xl font-bold text-[#262262]">
                                 Swimming
@@ -406,7 +411,7 @@
                         tabindex="0"
                         role="button"
                         aria-pressed="false"
-                        class="group relative cursor-pointer overflow-hidden rounded-3xl border-2 border-transparent bg-white p-4 shadow-sm transition-all duration-300 ease-out hover:-translate-y-2 hover:scale-[1.02] hover:border-[#7ec22f] hover:bg-[#e3edd2] hover:shadow-2xl hover:ring-4 hover:ring-[#7ec22f]/30 focus:border-[#7ec22f] focus:bg-[#e3edd2] focus:outline-none focus:ring-4 focus:ring-[#7ec22f]/30 aria-[pressed=true]:-translate-y-2 aria-[pressed=true]:scale-[1.02] aria-[pressed=true]:border-[#7ec22f] aria-[pressed=true]:bg-[#e3edd2] aria-[pressed=true]:shadow-2xl aria-[pressed=true]:ring-4 aria-[pressed=true]:ring-[#7ec22f]/30"
+                        class="group relative cursor-pointer overflow-hidden rounded-3xl border-2 border-transparent bg-white p-4 shadow-sm transition-[transform,border-color,background-color,box-shadow] duration-300 ease-out hover:-translate-y-2 hover:scale-[1.02] hover:border-[#7ec22f] hover:bg-[#e3edd2] hover:shadow-xl hover:ring-4 hover:ring-[#7ec22f]/30 focus:border-[#7ec22f] focus:bg-[#e3edd2] focus:outline-none focus:ring-4 focus:ring-[#7ec22f]/30 aria-[pressed=true]:-translate-y-2 aria-[pressed=true]:scale-[1.02] aria-[pressed=true]:border-[#7ec22f] aria-[pressed=true]:bg-[#e3edd2] aria-[pressed=true]:shadow-xl aria-[pressed=true]:ring-4 aria-[pressed=true]:ring-[#7ec22f]/30"
                     >
                         <div
                             class="relative aspect-[4/3] w-full overflow-hidden rounded-2xl bg-gradient-to-br from-[#262262] to-[#55b87a]"
@@ -428,21 +433,23 @@
                             <img
                                 src="images/Biodata/badminton.jpg"
                                 alt="Badminton hobby"
-                                class="relative h-full w-full object-cover transition-transform duration-500 ease-out group-hover:scale-110 group-aria-[pressed=true]:scale-110"
+                                loading="lazy"
+                                decoding="async"
+                                class="relative h-full w-full object-cover transition-transform duration-500 ease-out group-hover:scale-105 group-aria-[pressed=true]:scale-105"
                                 onerror="this.remove()"
                             />
                             <div
                                 class="pointer-events-none absolute inset-0 bg-[#262262]/15 opacity-0 transition-opacity duration-300 group-hover:opacity-100 group-aria-[pressed=true]:opacity-100"
                             ></div>
                             <span
-                                class="absolute left-3 top-3 rounded-full bg-[#7ec22f] px-3 py-1 text-xs font-bold text-white opacity-0 shadow transition-all duration-300 group-hover:opacity-100 group-aria-[pressed=true]:opacity-100"
+                                class="absolute left-3 top-3 rounded-full bg-[#7ec22f] px-3 py-1 text-xs font-bold text-white opacity-0 shadow transition-opacity duration-300 group-hover:opacity-100 group-aria-[pressed=true]:opacity-100"
                             >
                                 Court Sport
                             </span>
                         </div>
                         <div class="px-2 pb-2 pt-5 text-center">
                             <div
-                                class="mx-auto mb-3 h-1 w-10 rounded-full bg-[#7ec22f]/60 transition-all duration-300 group-hover:w-24 group-hover:bg-[#7ec22f] group-aria-[pressed=true]:w-24 group-aria-[pressed=true]:bg-[#7ec22f]"
+                                class="mx-auto mb-3 h-1 w-10 rounded-full bg-[#7ec22f]/60 transition-[width,background-color] duration-300 group-hover:w-24 group-hover:bg-[#7ec22f] group-aria-[pressed=true]:w-24 group-aria-[pressed=true]:bg-[#7ec22f]"
                             ></div>
                             <h3 class="font-['Archivo'] text-xl font-bold text-[#262262]">
                                 Badminton
@@ -458,7 +465,7 @@
                         tabindex="0"
                         role="button"
                         aria-pressed="false"
-                        class="group relative cursor-pointer overflow-hidden rounded-3xl border-2 border-transparent bg-white p-4 shadow-sm transition-all duration-300 ease-out hover:-translate-y-2 hover:scale-[1.02] hover:border-[#7ec22f] hover:bg-[#e3edd2] hover:shadow-2xl hover:ring-4 hover:ring-[#7ec22f]/30 focus:border-[#7ec22f] focus:bg-[#e3edd2] focus:outline-none focus:ring-4 focus:ring-[#7ec22f]/30 aria-[pressed=true]:-translate-y-2 aria-[pressed=true]:scale-[1.02] aria-[pressed=true]:border-[#7ec22f] aria-[pressed=true]:bg-[#e3edd2] aria-[pressed=true]:shadow-2xl aria-[pressed=true]:ring-4 aria-[pressed=true]:ring-[#7ec22f]/30"
+                        class="group relative cursor-pointer overflow-hidden rounded-3xl border-2 border-transparent bg-white p-4 shadow-sm transition-[transform,border-color,background-color,box-shadow] duration-300 ease-out hover:-translate-y-2 hover:scale-[1.02] hover:border-[#7ec22f] hover:bg-[#e3edd2] hover:shadow-xl hover:ring-4 hover:ring-[#7ec22f]/30 focus:border-[#7ec22f] focus:bg-[#e3edd2] focus:outline-none focus:ring-4 focus:ring-[#7ec22f]/30 aria-[pressed=true]:-translate-y-2 aria-[pressed=true]:scale-[1.02] aria-[pressed=true]:border-[#7ec22f] aria-[pressed=true]:bg-[#e3edd2] aria-[pressed=true]:shadow-xl aria-[pressed=true]:ring-4 aria-[pressed=true]:ring-[#7ec22f]/30"
                     >
                         <div
                             class="relative aspect-[4/3] w-full overflow-hidden rounded-2xl bg-gradient-to-br from-[#262262] to-[#5a52b5]"
@@ -480,21 +487,23 @@
                             <img
                                 src="images/Biodata/gaming.jpg"
                                 alt="Gaming hobby"
-                                class="relative h-full w-full object-cover transition-transform duration-500 ease-out group-hover:scale-110 group-aria-[pressed=true]:scale-110"
+                                loading="lazy"
+                                decoding="async"
+                                class="relative h-full w-full object-cover transition-transform duration-500 ease-out group-hover:scale-105 group-aria-[pressed=true]:scale-105"
                                 onerror="this.remove()"
                             />
                             <div
                                 class="pointer-events-none absolute inset-0 bg-[#262262]/15 opacity-0 transition-opacity duration-300 group-hover:opacity-100 group-aria-[pressed=true]:opacity-100"
                             ></div>
                             <span
-                                class="absolute left-3 top-3 rounded-full bg-[#7ec22f] px-3 py-1 text-xs font-bold text-white opacity-0 shadow transition-all duration-300 group-hover:opacity-100 group-aria-[pressed=true]:opacity-100"
+                                class="absolute left-3 top-3 rounded-full bg-[#7ec22f] px-3 py-1 text-xs font-bold text-white opacity-0 shadow transition-opacity duration-300 group-hover:opacity-100 group-aria-[pressed=true]:opacity-100"
                             >
                                 Strategy &amp; Fun
                             </span>
                         </div>
                         <div class="px-2 pb-2 pt-5 text-center">
                             <div
-                                class="mx-auto mb-3 h-1 w-10 rounded-full bg-[#7ec22f]/60 transition-all duration-300 group-hover:w-24 group-hover:bg-[#7ec22f] group-aria-[pressed=true]:w-24 group-aria-[pressed=true]:bg-[#7ec22f]"
+                                class="mx-auto mb-3 h-1 w-10 rounded-full bg-[#7ec22f]/60 transition-[width,background-color] duration-300 group-hover:w-24 group-hover:bg-[#7ec22f] group-aria-[pressed=true]:w-24 group-aria-[pressed=true]:bg-[#7ec22f]"
                             ></div>
                             <h3 class="font-['Archivo'] text-xl font-bold text-[#262262]">
                                 Gaming
@@ -519,7 +528,7 @@
                         type="button"
                         data-skill-filter="all"
                         aria-pressed="true"
-                        class="rounded-full border border-[#262262] px-5 py-2 text-sm font-semibold transition duration-200 hover:bg-[#e3edd2] aria-[pressed=true]:bg-[#262262] aria-[pressed=true]:text-white"
+                        class="rounded-full border border-[#262262] px-5 py-2 text-sm font-semibold transition-colors duration-200 hover:bg-[#e3edd2] aria-[pressed=true]:bg-[#262262] aria-[pressed=true]:text-white"
                     >
                         All
                     </button>
@@ -527,7 +536,7 @@
                         type="button"
                         data-skill-filter="technical"
                         aria-pressed="false"
-                        class="rounded-full border border-[#262262] px-5 py-2 text-sm font-semibold transition duration-200 hover:bg-[#e3edd2] aria-[pressed=true]:bg-[#262262] aria-[pressed=true]:text-white"
+                        class="rounded-full border border-[#262262] px-5 py-2 text-sm font-semibold transition-colors duration-200 hover:bg-[#e3edd2] aria-[pressed=true]:bg-[#262262] aria-[pressed=true]:text-white"
                     >
                         Technical
                     </button>
@@ -535,13 +544,13 @@
                         type="button"
                         data-skill-filter="non-technical"
                         aria-pressed="false"
-                        class="rounded-full border border-[#262262] px-5 py-2 text-sm font-semibold transition duration-200 hover:bg-[#e3edd2] aria-[pressed=true]:bg-[#262262] aria-[pressed=true]:text-white"
+                        class="rounded-full border border-[#262262] px-5 py-2 text-sm font-semibold transition-colors duration-200 hover:bg-[#e3edd2] aria-[pressed=true]:bg-[#262262] aria-[pressed=true]:text-white"
                     >
                         Non-Technical
                     </button>
                 </div>
                 <div class="mx-auto mt-8 grid max-w-5xl gap-6 md:grid-cols-2">
-                    <article data-skill-group="technical" class="rounded-3xl bg-[#262262] p-8 text-white transition duration-300">
+                    <article data-skill-group="technical" class="rounded-3xl bg-[#262262] p-8 text-white">
                         <h3 class="font-['Archivo'] text-2xl font-semibold">Technical</h3>
                         <ul class="mt-5 flex flex-wrap gap-3">
                             <li
@@ -556,7 +565,7 @@
                             </li>
                         </ul>
                     </article>
-                    <article data-skill-group="non-technical" class="rounded-3xl bg-[#e3edd2] p-8 transition duration-300">
+                    <article data-skill-group="non-technical" class="rounded-3xl bg-[#e3edd2] p-8">
                         <h3 class="font-['Archivo'] text-2xl font-semibold">
                             Non-Technical
                         </h3>
@@ -643,6 +652,8 @@
                     <img
                         src="images/logo/tripatra-logo 1.png"
                         alt="Tripatra logo"
+                        loading="lazy"
+                        decoding="async"
                         class="h-28 w-auto"
                     />
                     <p class="mt-3 font-['Archivo'] text-lg font-semibold">
@@ -724,11 +735,15 @@
                     <img
                         src="images/certifications/bsi.png"
                         alt="BSI certified ISO 9001, ISO 14001, ISO 45001, ISO 37001 and PAS 99"
+                        loading="lazy"
+                        decoding="async"
                         class="h-24 w-auto"
                     />
                     <img
                         src="images/certifications/hrasia.png"
                         alt="HR Asia Best Companies to Work for in Asia 2025"
+                        loading="lazy"
+                        decoding="async"
                         class="h-24 w-auto"
                     />
                 </div>
@@ -782,10 +797,14 @@
                 }
             });
 
-            /* Smart Back To Top button */
+            /* Smart Back To Top button (guarded against redundant DOM writes) */
             const backToTop = $("#backToTop");
+            let lastShowTop = null;
+
             function updateBackToTop() {
                 const showTop = window.scrollY > 300;
+                if (showTop === lastShowTop) return;
+                lastShowTop = showTop;
                 backToTop.classList.toggle("opacity-0", !showTop);
                 backToTop.classList.toggle("pointer-events-none", !showTop);
                 backToTop.classList.toggle("translate-y-2", !showTop);
