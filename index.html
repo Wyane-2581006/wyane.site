@@ -1,4 +1,4 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en" class="scroll-smooth">
   <head>
     <meta charset="UTF-8" />
@@ -45,7 +45,7 @@
           aria-expanded="false"
           aria-controls="menu"
           aria-label="Open menu"
-          class="p-3 text-white"
+          class="p-3 text-white transition-transform duration-300 ease-out hover:scale-110 active:scale-95"
         >
           <svg
             class="h-7 w-7"
@@ -76,7 +76,7 @@
       <nav
         id="menu"
         aria-label="Main menu"
-        class="invisible fixed right-0 top-0 z-50 flex h-full w-full translate-x-full flex-col overflow-y-auto bg-[#262262] p-8 text-white transition-[transform,visibility] duration-500 sm:w-[420px] lg:w-[500px]"
+        class="invisible fixed right-0 top-0 z-50 flex h-full w-full translate-x-full flex-col overflow-y-auto bg-[#262262] p-8 text-white transition-[transform,visibility] duration-500 ease-out sm:w-[420px] lg:w-[500px]"
       >
         <div class="flex items-center gap-4">
           <form role="search" class="flex-1" onsubmit="return false;">
@@ -85,14 +85,14 @@
               id="q"
               type="search"
               placeholder="Search"
-              class="w-full rounded-full border border-white bg-transparent px-5 py-2 text-white placeholder:text-white/70"
+              class="w-full rounded-full border border-white bg-transparent px-5 py-2 text-white transition-colors duration-300 placeholder:text-white/70 focus:bg-white/10 focus:outline-none"
             />
           </form>
           <button
             id="menuClose"
             type="button"
             aria-label="Close menu"
-            class="p-2"
+            class="p-2 transition-transform duration-300 ease-out hover:rotate-90 active:scale-95"
           >
             <svg
               class="h-7 w-7"
@@ -140,28 +140,34 @@
             >
           </li>
         </ul>
-        <ul class="mt-auto flex gap-6">
+        <ul class="mt-auto flex gap-6 pt-10">
           <li>
             <a
               href="https://www.facebook.com/"
+              target="_blank"
+              rel="noopener noreferrer"
               aria-label="Facebook"
-              class="grid h-8 w-8 place-items-center rounded-full bg-white font-bold text-[#262262]"
+              class="grid h-8 w-8 place-items-center rounded-full bg-white font-bold text-[#262262] transition-transform duration-300 hover:scale-110"
               >f</a
             >
           </li>
           <li>
             <a
               href="https://www.instagram.com/"
+              target="_blank"
+              rel="noopener noreferrer"
               aria-label="Instagram"
-              class="grid h-8 w-8 place-items-center rounded-full bg-white text-xs font-bold text-[#262262]"
+              class="grid h-8 w-8 place-items-center rounded-full bg-white text-xs font-bold text-[#262262] transition-transform duration-300 hover:scale-110"
               >ig</a
             >
           </li>
           <li>
             <a
               href="https://www.linkedin.com/"
+              target="_blank"
+              rel="noopener noreferrer"
               aria-label="LinkedIn"
-              class="grid h-8 w-8 place-items-center rounded-full bg-white text-xs font-bold text-[#262262]"
+              class="grid h-8 w-8 place-items-center rounded-full bg-white text-xs font-bold text-[#262262] transition-transform duration-300 hover:scale-110"
               >in</a
             >
           </li>
@@ -174,7 +180,7 @@
       class="fixed bottom-6 right-4 z-30 flex flex-col items-center text-xs text-neutral-700 lg:right-[112px]"
     >
       <span
-        class="grid h-10 w-10 place-items-center rounded-full bg-neutral-500 text-white"
+        class="grid h-10 w-10 place-items-center rounded-full bg-neutral-500 text-white transition-colors duration-300 hover:bg-[#262262] active:scale-95"
         ><svg
           class="h-5 w-5"
           viewBox="0 0 24 24"
@@ -205,19 +211,19 @@
             alt="Oil and gas processing plant with yellow pipelines under a blue sky"
             class="h-full w-full object-cover"
           />
-          <div class="absolute inset-0 bg-black/20"></div>
+          <div class="absolute inset-0 bg-black/25"></div>
           <div
-            class="absolute bottom-[22%] left-5 max-w-3xl text-white lg:bottom-auto lg:left-20 lg:top-[42%]"
+            class="absolute bottom-[20%] left-5 right-5 max-w-3xl text-white lg:bottom-auto lg:left-20 lg:right-20 lg:top-[42%]"
           >
             <p
-              class="font-['Archivo'] text-3xl font-semibold drop-shadow lg:text-[2rem]"
+              class="font-['Archivo'] text-2xl font-semibold drop-shadow sm:text-3xl lg:text-[2rem]"
             >
               To Engineer Sustainable Solutions that Transform Energy and
               Accelerate Downstream
             </p>
             <a
               href="#about"
-              class="mt-5 inline-block rounded-full bg-white px-10 py-2 font-semibold text-[#262262]"
+              class="mt-5 inline-block rounded-full bg-white px-10 py-2.5 font-semibold text-[#262262] transition duration-300 ease-out hover:bg-[#7ec22f] hover:text-white active:scale-95"
               >About Us</a
             >
           </div>
@@ -228,19 +234,19 @@
             alt="Aerial view of white storage tanks at a port terminal"
             class="h-full w-full object-cover"
           />
-          <div class="absolute inset-0 bg-black/20"></div>
+          <div class="absolute inset-0 bg-black/25"></div>
           <div
-            class="absolute bottom-[22%] left-5 max-w-3xl text-white lg:bottom-auto lg:left-20 lg:top-[42%]"
+            class="absolute bottom-[20%] left-5 right-5 max-w-3xl text-white lg:bottom-auto lg:left-20 lg:right-20 lg:top-[42%]"
           >
             <p
-              class="font-['Archivo'] text-3xl font-semibold drop-shadow lg:text-[2rem]"
+              class="font-['Archivo'] text-2xl font-semibold drop-shadow sm:text-3xl lg:text-[2rem]"
             >
               We envision, we engineer, we empower. We are ready to transform
               aspirations into achievements.
             </p>
             <a
               href="#solutions"
-              class="mt-5 inline-block rounded-full bg-white px-10 py-2 font-semibold text-[#262262]"
+              class="mt-5 inline-block rounded-full bg-white px-10 py-2.5 font-semibold text-[#262262] transition duration-300 ease-out hover:bg-[#7ec22f] hover:text-white active:scale-95"
               >Our Solution</a
             >
           </div>
@@ -251,18 +257,18 @@
             alt="Smiling Tripatra workers in orange coveralls reaching toward the sky"
             class="h-full w-full object-cover"
           />
-          <div class="absolute inset-0 bg-black/10"></div>
+          <div class="absolute inset-0 bg-black/15"></div>
           <div
-            class="absolute bottom-[22%] left-5 max-w-3xl text-white lg:bottom-auto lg:left-20 lg:top-[42%]"
+            class="absolute bottom-[20%] left-5 right-5 max-w-3xl text-white lg:bottom-auto lg:left-20 lg:right-20 lg:top-[42%]"
           >
             <p
-              class="font-['Archivo'] text-3xl font-semibold drop-shadow lg:text-[2rem]"
+              class="font-['Archivo'] text-2xl font-semibold drop-shadow sm:text-3xl lg:text-[2rem]"
             >
               Ready to make impact? Join us.
             </p>
             <a
               href="#career"
-              class="mt-5 inline-block rounded-full bg-white px-10 py-2 font-semibold text-[#262262]"
+              class="mt-5 inline-block rounded-full bg-white px-10 py-2.5 font-semibold text-[#262262] transition duration-300 ease-out hover:bg-[#7ec22f] hover:text-white active:scale-95"
               >Career</a
             >
           </div>
@@ -273,18 +279,18 @@
             alt="Aerial view of a coastal gas plant and jetty"
             class="h-full w-full object-cover"
           />
-          <div class="absolute inset-0 bg-black/20"></div>
+          <div class="absolute inset-0 bg-black/25"></div>
           <div
-            class="absolute bottom-[22%] left-5 max-w-3xl text-white lg:bottom-auto lg:left-20 lg:top-[42%]"
+            class="absolute bottom-[20%] left-5 right-5 max-w-3xl text-white lg:bottom-auto lg:left-20 lg:right-20 lg:top-[42%]"
           >
             <p
-              class="font-['Archivo'] text-3xl font-semibold drop-shadow lg:text-[2rem]"
+              class="font-['Archivo'] text-2xl font-semibold drop-shadow sm:text-3xl lg:text-[2rem]"
             >
               Discover Tripatra’s Project
             </p>
             <a
               href="#projects"
-              class="mt-5 inline-block rounded-full bg-white px-10 py-2 font-semibold text-[#262262]"
+              class="mt-5 inline-block rounded-full bg-white px-10 py-2.5 font-semibold text-[#262262] transition duration-300 ease-out hover:bg-[#7ec22f] hover:text-white active:scale-95"
               >Our Project</a
             >
           </div>
@@ -295,25 +301,25 @@
             alt="Two engineers in helmets reading a technical drawing beside steel tanks"
             class="h-full w-full object-cover"
           />
-          <div class="absolute inset-0 bg-black/20"></div>
+          <div class="absolute inset-0 bg-black/25"></div>
           <div
-            class="absolute bottom-[22%] left-5 max-w-3xl text-white lg:bottom-auto lg:left-20 lg:top-[42%]"
+            class="absolute bottom-[20%] left-5 right-5 max-w-3xl text-white lg:bottom-auto lg:left-20 lg:right-20 lg:top-[42%]"
           >
             <p
-              class="font-['Archivo'] text-3xl font-semibold drop-shadow lg:text-[2rem]"
+              class="font-['Archivo'] text-2xl font-semibold drop-shadow sm:text-3xl lg:text-[2rem]"
             >
               E-Procurement
             </p>
             <a
               href="#contact"
-              class="mt-5 inline-block rounded-full bg-white px-10 py-2 font-semibold text-[#262262]"
+              class="mt-5 inline-block rounded-full bg-white px-10 py-2.5 font-semibold text-[#262262] transition duration-300 ease-out hover:bg-[#7ec22f] hover:text-white active:scale-95"
               >Open E-Procurement</a
             >
           </div>
         </div>
         <div
           id="heroDots"
-          class="absolute bottom-4 left-4 z-10 flex gap-3 lg:left-[76px]"
+          class="absolute bottom-4 left-4 z-10 flex gap-2 sm:gap-3 lg:left-[76px]"
         ></div>
       </section>
 
@@ -354,7 +360,7 @@
           </div>
           <div>
             <h2
-              class="font-['Archivo'] text-4xl font-bold uppercase lg:text-5xl"
+              class="font-['Archivo'] text-3xl font-bold uppercase sm:text-4xl lg:text-5xl"
             >
               Who We Are
             </h2>
@@ -366,27 +372,33 @@
               tailored engineering solutions backed by technological advances,
               we strive to provide the highest satisfaction to our clients.
             </p>
-            <dl class="mt-8 flex flex-wrap gap-x-12 gap-y-4">
+            <dl class="mt-8 flex flex-wrap gap-x-10 gap-y-4 sm:gap-x-12">
               <div>
                 <dt class="text-sm font-semibold text-neutral-600">
                   Technical Experts
                 </dt>
-                <dd class="font-['Archivo'] text-5xl font-bold">1,000+</dd>
+                <dd class="font-['Archivo'] text-4xl font-bold sm:text-5xl">
+                  1,000+
+                </dd>
               </div>
               <div>
                 <dt class="text-sm font-semibold text-neutral-600">Projects</dt>
-                <dd class="font-['Archivo'] text-5xl font-bold">300+</dd>
+                <dd class="font-['Archivo'] text-4xl font-bold sm:text-5xl">
+                  300+
+                </dd>
               </div>
               <div>
                 <dt class="text-sm font-semibold text-neutral-600">
                   Establishment
                 </dt>
-                <dd class="font-['Archivo'] text-5xl font-bold">1973</dd>
+                <dd class="font-['Archivo'] text-4xl font-bold sm:text-5xl">
+                  1973
+                </dd>
               </div>
             </dl>
             <a
               href="#solutions"
-              class="mt-8 inline-block rounded-full bg-[#262262] px-6 py-3 font-semibold text-white hover:bg-[#7ec22f]"
+              class="mt-8 inline-block rounded-full bg-[#262262] px-6 py-3 font-semibold text-white transition duration-300 ease-out hover:bg-[#7ec22f] active:scale-95"
               >What We Do</a
             >
           </div>
@@ -416,7 +428,7 @@
           ></svg>
           <div class="w-full max-w-lg">
             <article
-              class="rounded-3xl bg-white p-8 shadow-lg"
+              class="rounded-3xl bg-white p-6 shadow-lg sm:p-8"
               aria-live="polite"
             >
               <h3
@@ -433,7 +445,7 @@
                 id="phPrev"
                 type="button"
                 aria-label="Previous phase"
-                class="grid h-10 w-10 place-items-center rounded-full border border-[#262262] hover:bg-[#e3edd2]"
+                class="grid h-10 w-10 place-items-center rounded-full border border-[#262262] transition duration-300 ease-out hover:bg-[#e3edd2] active:scale-95"
               >
                 ←
               </button>
@@ -441,7 +453,7 @@
                 id="phNext"
                 type="button"
                 aria-label="Next phase"
-                class="grid h-10 w-10 place-items-center rounded-full border border-[#262262] hover:bg-[#e3edd2]"
+                class="grid h-10 w-10 place-items-center rounded-full border border-[#262262] transition duration-300 ease-out hover:bg-[#e3edd2] active:scale-95"
               >
                 →
               </button>
@@ -460,7 +472,9 @@
         <ul
           class="mx-auto mt-8 grid max-w-6xl gap-5 sm:grid-cols-2 lg:grid-cols-4"
         >
-          <li class="rounded-3xl bg-white pb-6 hover:bg-[#e3edd2]">
+          <li
+            class="rounded-3xl bg-white pb-6 transition duration-300 ease-out hover:-translate-y-1 hover:bg-[#e3edd2] hover:shadow-md"
+          >
             <img
               src="images/solutions/engineering.jpg"
               alt="Engineers walking between steel tanks"
@@ -472,7 +486,9 @@
               Engineering and Construction
             </h3>
           </li>
-          <li class="rounded-3xl bg-white pb-6 hover:bg-[#e3edd2]">
+          <li
+            class="rounded-3xl bg-white pb-6 transition duration-300 ease-out hover:-translate-y-1 hover:bg-[#e3edd2] hover:shadow-md"
+          >
             <img
               src="images/solutions/projectmanagement.jpg"
               alt="Two colleagues reviewing work on a laptop"
@@ -484,7 +500,9 @@
               Project Management Services
             </h3>
           </li>
-          <li class="rounded-3xl bg-white pb-6 hover:bg-[#e3edd2]">
+          <li
+            class="rounded-3xl bg-white pb-6 transition duration-300 ease-out hover:-translate-y-1 hover:bg-[#e3edd2] hover:shadow-md"
+          >
             <img
               src="images/solutions/asset.jpg"
               alt="Engineer with a radio at a process plant"
@@ -496,7 +514,9 @@
               Asset Solutions
             </h3>
           </li>
-          <li class="rounded-3xl bg-white pb-6 hover:bg-[#e3edd2]">
+          <li
+            class="rounded-3xl bg-white pb-6 transition duration-300 ease-out hover:-translate-y-1 hover:bg-[#e3edd2] hover:shadow-md"
+          >
             <img
               src="images/solutions/procurement.jpg"
               alt="Three engineers discussing in front of a storage tank"
@@ -528,7 +548,7 @@
             id="secPrev"
             type="button"
             aria-label="Previous sector"
-            class="grid h-10 w-10 place-items-center rounded-full border border-[#262262] hover:bg-[#e3edd2]"
+            class="grid h-10 w-10 place-items-center rounded-full border border-[#262262] transition duration-300 ease-out hover:bg-[#e3edd2] active:scale-95"
           >
             ←
           </button>
@@ -537,7 +557,7 @@
             id="secNext"
             type="button"
             aria-label="Next sector"
-            class="grid h-10 w-10 place-items-center rounded-full border border-[#262262] hover:bg-[#e3edd2]"
+            class="grid h-10 w-10 place-items-center rounded-full border border-[#262262] transition duration-300 ease-out hover:bg-[#e3edd2] active:scale-95"
           >
             →
           </button>
@@ -563,7 +583,7 @@
         class="bg-gradient-to-b from-white via-sky-100 to-sky-200 py-16"
       >
         <h2
-          class="text-center font-['Archivo'] text-3xl font-bold uppercase lg:text-4xl"
+          class="px-5 text-center font-['Archivo'] text-3xl font-bold uppercase lg:text-4xl"
         >
           Discover Our Projects
         </h2>
@@ -581,7 +601,7 @@
             id="projPrev"
             type="button"
             aria-label="Previous projects"
-            class="grid h-10 w-10 place-items-center rounded-full border border-[#262262] bg-white/60 hover:bg-white"
+            class="grid h-10 w-10 place-items-center rounded-full border border-[#262262] bg-white/60 transition duration-300 ease-out hover:bg-white active:scale-95"
           >
             ←
           </button>
@@ -589,7 +609,7 @@
             id="projNext"
             type="button"
             aria-label="Next projects"
-            class="grid h-10 w-10 place-items-center rounded-full border border-[#262262] bg-white/60 hover:bg-white"
+            class="grid h-10 w-10 place-items-center rounded-full border border-[#262262] bg-white/60 transition duration-300 ease-out hover:bg-white active:scale-95"
           >
             →
           </button>
@@ -608,13 +628,15 @@
             >
               Our Commitment
             </h2>
-            <p class="mt-6 text-3xl font-medium leading-snug">
+            <p class="mt-6 text-2xl font-medium leading-snug sm:text-3xl">
               We prioritize a safe, sustainable workplace, valuing our employees
               and protecting the environment.
             </p>
           </div>
           <div class="grid gap-6 sm:grid-cols-2">
-            <article class="overflow-hidden rounded-3xl bg-white">
+            <article
+              class="overflow-hidden rounded-3xl bg-white transition duration-300 ease-out hover:-translate-y-1 hover:shadow-lg"
+            >
               <img
                 src="images/commitment/safety.jpg"
                 alt="Engineers in safety helmets discussing beside a tank"
@@ -631,7 +653,9 @@
                 </p>
               </div>
             </article>
-            <article class="overflow-hidden rounded-3xl bg-white">
+            <article
+              class="overflow-hidden rounded-3xl bg-white transition duration-300 ease-out hover:-translate-y-1 hover:shadow-lg"
+            >
               <img
                 src="images/commitment/sustainability.jpg"
                 alt="Volunteers planting mangroves in blue shirts"
@@ -664,13 +688,13 @@
           class="absolute inset-0 h-full w-full bg-slate-200 object-cover object-right"
         />
         <div
-          class="absolute inset-0 bg-gradient-to-r from-white via-white/80 to-transparent"
+          class="absolute inset-0 bg-gradient-to-r from-white via-white/85 to-white/20 sm:to-transparent"
         ></div>
         <div class="relative max-w-xl">
           <h2 class="font-['Archivo'] text-3xl font-bold uppercase lg:text-4xl">
             Why Join Tripatra
           </h2>
-          <p class="mt-6 font-['Archivo'] text-2xl font-semibold">
+          <p class="mt-6 font-['Archivo'] text-xl font-semibold sm:text-2xl">
             At Tripatra, we believe that everyone has the potential to achieve
             greatness.
           </p>
@@ -708,7 +732,7 @@
           class="mx-auto mt-10 grid max-w-5xl gap-x-6 gap-y-8 rounded-3xl bg-[#eef1f7] p-6 md:grid-cols-2"
         >
           <div
-            class="relative rounded-2xl border-2 border-[#262262] bg-white px-5 pb-6 pt-8 text-center"
+            class="relative rounded-2xl border-2 border-[#262262] bg-white px-5 pb-6 pt-8 text-center transition duration-300 ease-out hover:shadow-md"
           >
             <h3
               class="absolute -top-4 left-6 rounded-full bg-[#7ec22f] px-4 py-1 text-sm font-semibold text-white"
@@ -717,12 +741,12 @@
             </h3>
             <a
               href="mailto:corporate.communication@tripatra.com"
-              class="break-all underline"
+              class="break-all underline transition-colors duration-200 hover:text-[#7ec22f]"
               >corporate.communication@tripatra.com</a
             >
           </div>
           <div
-            class="relative rounded-2xl border-2 border-[#262262] bg-white px-5 pb-6 pt-8 text-center"
+            class="relative rounded-2xl border-2 border-[#262262] bg-white px-5 pb-6 pt-8 text-center transition duration-300 ease-out hover:shadow-md"
           >
             <h3
               class="absolute -top-4 left-6 rounded-full bg-[#7ec22f] px-4 py-1 text-sm font-semibold text-white"
@@ -731,12 +755,12 @@
             </h3>
             <a
               href="mailto:supplychainpartner@tripatra.com"
-              class="break-all underline"
+              class="break-all underline transition-colors duration-200 hover:text-[#7ec22f]"
               >supplychainpartner@tripatra.com</a
             >
           </div>
           <div
-            class="relative rounded-2xl border-2 border-[#262262] bg-white px-5 pb-6 pt-8 text-sm"
+            class="relative rounded-2xl border-2 border-[#262262] bg-white px-5 pb-6 pt-8 text-sm transition duration-300 ease-out hover:shadow-md"
           >
             <h3
               class="absolute -top-4 left-6 rounded-full bg-[#7ec22f] px-4 py-1 text-sm font-semibold text-white"
@@ -748,7 +772,9 @@
                 <strong>Job Vacancy:</strong>
                 <a
                   href="https://tripatra.darwinbox.com/ms/candidate/careers"
-                  class="break-all underline"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="break-all underline transition-colors duration-200 hover:text-[#7ec22f]"
                   >tripatra.darwinbox.com/ms/candidate/careers</a
                 >
               </li>
@@ -756,26 +782,28 @@
                 <strong>Job Inquiry:</strong>
                 <a
                   href="mailto:talent.acquisition@tripatra.com"
-                  class="break-all underline"
+                  class="break-all underline transition-colors duration-200 hover:text-[#7ec22f]"
                   >talent.acquisition@tripatra.com</a
                 >
               </li>
             </ul>
           </div>
           <div
-            class="relative rounded-2xl border-2 border-[#262262] bg-white px-5 pb-6 pt-8 text-center"
+            class="relative rounded-2xl border-2 border-[#262262] bg-white px-5 pb-6 pt-8 text-center transition duration-300 ease-out hover:shadow-md"
           >
             <h3
               class="absolute -top-4 left-6 rounded-full bg-[#7ec22f] px-4 py-1 text-sm font-semibold text-white"
             >
               Business Inquiry
             </h3>
-            <a href="mailto:ppd@tripatra.com" class="underline"
+            <a
+              href="mailto:ppd@tripatra.com"
+              class="underline transition-colors duration-200 hover:text-[#7ec22f]"
               >ppd@tripatra.com</a
             >
           </div>
           <div
-            class="relative rounded-2xl border-2 border-[#262262] bg-white px-5 pb-6 pt-8 text-sm md:col-span-2"
+            class="relative rounded-2xl border-2 border-[#262262] bg-white px-5 pb-6 pt-8 text-sm transition duration-300 ease-out hover:shadow-md md:col-span-2"
           >
             <h3
               class="absolute -top-4 left-6 rounded-full bg-[#7ec22f] px-4 py-1 text-sm font-semibold text-white"
@@ -824,7 +852,9 @@
                 <p>
                   <strong>WhatsApp:</strong><br /><a
                     href="https://wa.me/628111689473"
-                    class="underline"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="underline transition-colors duration-200 hover:text-[#7ec22f]"
                     >0811 1689 473</a
                   >
                 </p>
@@ -846,7 +876,7 @@
                 <p>
                   <strong>Email:</strong><br /><a
                     href="mailto:Komite.Etika@tripatra.com"
-                    class="break-all underline"
+                    class="break-all underline transition-colors duration-200 hover:text-[#7ec22f]"
                     >Komite.Etika@tripatra.com</a
                   >
                 </p>
@@ -909,7 +939,7 @@
             </li>
           </ul>
         </nav>
-        <div class="flex items-end gap-4 lg:justify-end">
+        <div class="flex flex-wrap items-end gap-4 lg:justify-end">
           <img
             src="images/certifications/bsi.png"
             alt="BSI certified ISO 9001, ISO 14001, ISO 45001, ISO 37001 and PAS 99"
@@ -960,7 +990,7 @@
       dots.innerHTML = slides
         .map(
           (_, i) =>
-            `<button type="button" aria-label="Go to slide ${i + 1}" class="group py-3"><span class="block h-0.5 w-16 bg-white/50 group-aria-[current=true]:bg-white"></span></button>`,
+            `<button type="button" aria-label="Go to slide ${i + 1}" class="group py-3"><span class="block h-0.5 w-10 transition-colors duration-300 sm:w-16 bg-white/50 group-aria-[current=true]:bg-white"></span></button>`,
         )
         .join("");
       const dotBtns = [...dots.children];
@@ -1099,13 +1129,13 @@
       stage.innerHTML = sec
         .map(
           (s) =>
-            `<figure class="absolute left-1/2 top-0 m-0 overflow-hidden rounded-3xl bg-slate-400 transition-all duration-500"><img src="images/sectors/${s[0]}.jpg" alt="${s[1]} sector" class="h-full w-full object-cover"><figcaption class="absolute inset-x-0 bottom-4 text-center font-semibold text-white drop-shadow">${s[1]}</figcaption></figure>`,
+            `<figure class="absolute left-1/2 top-0 m-0 overflow-hidden rounded-3xl bg-slate-400 transition-all duration-500"><img src="images/sectors/${s[0]}.jpg" alt="${s[1]} sector" class="h-full w-full object-cover"><div class="pointer-events-none absolute inset-x-0 bottom-0 h-20 bg-gradient-to-t from-black/60 to-transparent"></div><figcaption class="absolute inset-x-2 bottom-4 text-center text-sm font-semibold text-white drop-shadow sm:text-base">${s[1]}</figcaption></figure>`,
         )
         .join("");
       $("#secDots").innerHTML = sec
         .map(
           (s, i) =>
-            `<button type="button" aria-label="Show ${s[1]}" class="group py-3"><span class="block h-0.5 w-8 bg-[#262262]/30 group-aria-[current=true]:bg-[#262262]"></span></button>`,
+            `<button type="button" aria-label="Show ${s[1]}" class="group py-3"><span class="block h-0.5 w-8 bg-[#262262]/30 transition-colors duration-300 group-aria-[current=true]:bg-[#262262]"></span></button>`,
         )
         .join("");
       function layout() {
@@ -1157,7 +1187,7 @@
       $("#clientList").innerHTML = clients
         .map(
           (name, i) =>
-            `<li class="flex justify-center"><img src="images/clients/client${i + 1}.png" alt="${name}" class="h-12 w-auto max-w-full object-contain"></li>`,
+            `<li class="flex justify-center"><img src="images/clients/client${i + 1}.png" alt="${name}" class="h-12 w-auto max-w-full object-contain transition-transform duration-300 hover:scale-105"></li>`,
         )
         .join("");
 
@@ -1184,7 +1214,7 @@
       ]
         .map(
           (p) =>
-            `<li class="w-[280px] shrink-0 snap-start overflow-hidden rounded-3xl bg-white hover:bg-[#e3edd2] sm:w-[383px]"><img src="images/projects/${p[0]}.webp" alt="${p[1]}" class="h-48 w-full bg-slate-300 object-cover sm:h-60"><div class="flex h-[190px] flex-col p-4"><h3 class="font-['Archivo'] text-lg font-semibold">${p[1]}</h3><p class="mt-auto flex flex-wrap gap-2 text-xs"><span class="rounded-full border border-neutral-200 px-3 py-1">Indonesia</span><span class="rounded-full border border-neutral-200 px-3 py-1">${p[2]}</span><span class="rounded-full border border-neutral-200 px-3 py-1">${tags}</span></p></div></li>`,
+            `<li class="w-[280px] shrink-0 snap-start overflow-hidden rounded-3xl bg-white transition duration-300 ease-out hover:-translate-y-1 hover:bg-[#e3edd2] hover:shadow-md sm:w-[383px]"><img src="images/projects/${p[0]}.webp" alt="${p[1]}" class="h-48 w-full bg-slate-300 object-cover sm:h-60"><div class="flex min-h-[190px] flex-col p-4"><h3 class="font-['Archivo'] text-lg font-semibold">${p[1]}</h3><p class="mt-auto flex flex-wrap gap-2 pt-4 text-xs"><span class="rounded-full border border-neutral-200 px-3 py-1">Indonesia</span><span class="rounded-full border border-neutral-200 px-3 py-1">${p[2]}</span><span class="rounded-full border border-neutral-200 px-3 py-1">${tags}</span></p></div></li>`,
         )
         .join("");
       $("#projPrev").onclick = () => $("#projTrack").scrollBy({ left: -400 });
@@ -1221,7 +1251,7 @@
       ]
         .map(
           (n, i) =>
-            `<li class="${i === 0 ? "lg:row-span-2 " : ""}flex flex-col overflow-hidden rounded-3xl bg-[#f5f5f5] hover:bg-[#e3edd2]"><img src="images/news/news.jpg" alt="Tripatra news photo" class="${i === 0 ? "h-72 lg:h-[334px]" : "h-40"} w-full rounded-3xl bg-slate-300 object-cover"><div class="flex flex-1 flex-col p-5"><p class="text-sm font-semibold uppercase text-[#7ec22f]">${n[1]}</p><h3 class="${i === 0 ? "text-xl" : "text-base"} mt-3 font-['Archivo'] font-semibold text-black">${n[2]}</h3>${n[3] ? `<p class="mt-3 text-xs">${n[3]}</p>` : ""}<a href="#news" class="mt-auto pt-5 font-semibold ${i === 0 ? "text-lg text-[#b8903a]" : "text-sm"}">Read More →</a></div></li>`,
+            `<li class="${i === 0 ? "lg:row-span-2 " : ""}flex flex-col overflow-hidden rounded-3xl bg-[#f5f5f5] transition duration-300 ease-out hover:-translate-y-1 hover:bg-[#e3edd2] hover:shadow-md"><img src="images/news/news.jpg" alt="Tripatra news photo" class="${i === 0 ? "h-72 lg:h-[334px]" : "h-40"} w-full rounded-3xl bg-slate-300 object-cover"><div class="flex flex-1 flex-col p-5"><p class="text-sm font-semibold uppercase text-[#7ec22f]">${n[1]}</p><h3 class="${i === 0 ? "text-xl" : "text-base"} mt-3 font-['Archivo'] font-semibold text-black">${n[2]}</h3>${n[3] ? `<p class="mt-3 text-xs">${n[3]}</p>` : ""}<a href="#news" class="mt-auto pt-5 font-semibold transition-colors duration-200 hover:text-[#7ec22f] ${i === 0 ? "text-lg text-[#b8903a]" : "text-sm"}">Read More →</a></div></li>`,
         )
         .join("");
     </script>
