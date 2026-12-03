@@ -81,11 +81,11 @@
             >
                 <div class="flex items-center gap-4">
                     <form role="search" class="flex-1" onsubmit="return false;">
-                        <label for="q" class="sr-only">Search</label>
+                        <label for="q" class="sr-only">Search pages</label>
                         <input
                             id="q"
                             type="search"
-                            placeholder="Search"
+                            placeholder="Search pages..."
                             class="w-full rounded-full border border-white bg-transparent px-5 py-2 text-white transition-colors duration-300 placeholder:text-white/70 focus:bg-white/10 focus:outline-none"
                         />
                     </form>
@@ -108,11 +108,11 @@
                         </svg>
                     </button>
                 </div>
-                <ul class="mt-10 space-y-6 font-['Archivo'] text-3xl font-bold">
+                <ul id="menuList" class="mt-10 space-y-6 font-['Archivo'] text-3xl font-bold">
                     <li>
                         <a
                             href="index.html"
-                            class="block text-white/50 transition-colors duration-300 hover:text-white"
+                            class="block text-white/50 transition duration-200 hover:translate-x-1 hover:text-white"
                         >
                             Home
                         </a>
@@ -120,20 +120,24 @@
                     <li>
                         <a
                             href="biodata.html"
-                            class="block text-white/50 transition-colors duration-300 hover:text-white"
+                            class="block text-white/50 transition duration-200 hover:translate-x-1 hover:text-white"
                         >
                             Biodata
                         </a>
                     </li>
                     <li class="border-b border-white/60 pb-3">
-                        <a href="contact_us.html" aria-current="page" class="block">
+                        <a
+                            href="contact_us.html"
+                            aria-current="page"
+                            class="block transition-transform duration-200 hover:translate-x-1"
+                        >
                             Contact Us
                         </a>
                     </li>
                     <li>
                         <a
                             href="posts.html"
-                            class="block text-white/50 transition-colors duration-300 hover:text-white"
+                            class="block text-white/50 transition duration-200 hover:translate-x-1 hover:text-white"
                         >
                             Posts
                         </a>
@@ -141,12 +145,15 @@
                     <li>
                         <a
                             href="freepage.html"
-                            class="block text-white/50 transition-colors duration-300 hover:text-white"
+                            class="block text-white/50 transition duration-200 hover:translate-x-1 hover:text-white"
                         >
                             Free Page
                         </a>
                     </li>
                 </ul>
+                <p id="menuEmpty" class="mt-6 hidden text-sm text-white/70">
+                    No matching page found.
+                </p>
                 <ul class="mt-auto flex gap-6 pt-10">
                     <li>
                         <a
@@ -186,11 +193,12 @@
         </header>
 
         <a
+            id="backToTop"
             href="#main"
-            class="fixed bottom-6 right-4 z-30 flex flex-col items-center text-xs text-neutral-700 lg:right-[112px]"
+            class="pointer-events-none fixed bottom-6 right-4 z-30 flex translate-y-2 flex-col items-center text-xs text-neutral-700 opacity-0 transition duration-300 ease-out lg:right-[112px]"
         >
             <span
-                class="grid h-10 w-10 place-items-center rounded-full bg-neutral-500 text-white transition-colors duration-300 hover:bg-[#262262] active:scale-95"
+                class="grid h-10 w-10 place-items-center rounded-full bg-neutral-500 text-white shadow-md transition-colors duration-300 hover:bg-[#262262] active:scale-95"
             >
                 <svg
                     class="h-5 w-5"
@@ -303,12 +311,20 @@
                             <div class="grid gap-6 md:grid-cols-2">
                                 <!-- Full Name -->
                                 <div>
-                                    <label
-                                        for="fullName"
-                                        class="block text-sm font-bold text-[#262262]"
-                                    >
-                                        Full Name <span class="text-red-600">*</span>
-                                    </label>
+                                    <div class="flex items-center justify-between">
+                                        <label
+                                            for="fullName"
+                                            class="block text-sm font-bold text-[#262262]"
+                                        >
+                                            Full Name <span class="text-red-600">*</span>
+                                        </label>
+                                        <span
+                                            id="ok-fullName"
+                                            class="hidden text-xs font-bold text-[#5a921b]"
+                                        >
+                                            ✓ Valid
+                                        </span>
+                                    </div>
                                     <input
                                         id="fullName"
                                         name="fullName"
@@ -325,12 +341,20 @@
 
                                 <!-- Student ID (NIM) -->
                                 <div>
-                                    <label
-                                        for="nim"
-                                        class="block text-sm font-bold text-[#262262]"
-                                    >
-                                        Student ID (NIM) <span class="text-red-600">*</span>
-                                    </label>
+                                    <div class="flex items-center justify-between">
+                                        <label
+                                            for="nim"
+                                            class="block text-sm font-bold text-[#262262]"
+                                        >
+                                            Student ID (NIM) <span class="text-red-600">*</span>
+                                        </label>
+                                        <span
+                                            id="ok-nim"
+                                            class="hidden text-xs font-bold text-[#5a921b]"
+                                        >
+                                            ✓ Valid
+                                        </span>
+                                    </div>
                                     <input
                                         id="nim"
                                         name="nim"
@@ -347,12 +371,20 @@
 
                                 <!-- Email Address -->
                                 <div>
-                                    <label
-                                        for="email"
-                                        class="block text-sm font-bold text-[#262262]"
-                                    >
-                                        Email Address <span class="text-red-600">*</span>
-                                    </label>
+                                    <div class="flex items-center justify-between">
+                                        <label
+                                            for="email"
+                                            class="block text-sm font-bold text-[#262262]"
+                                        >
+                                            Email Address <span class="text-red-600">*</span>
+                                        </label>
+                                        <span
+                                            id="ok-email"
+                                            class="hidden text-xs font-bold text-[#5a921b]"
+                                        >
+                                            ✓ Valid
+                                        </span>
+                                    </div>
                                     <input
                                         id="email"
                                         name="email"
@@ -369,12 +401,20 @@
 
                                 <!-- Phone Number -->
                                 <div>
-                                    <label
-                                        for="phone"
-                                        class="block text-sm font-bold text-[#262262]"
-                                    >
-                                        Phone Number <span class="text-red-600">*</span>
-                                    </label>
+                                    <div class="flex items-center justify-between">
+                                        <label
+                                            for="phone"
+                                            class="block text-sm font-bold text-[#262262]"
+                                        >
+                                            Phone Number <span class="text-red-600">*</span>
+                                        </label>
+                                        <span
+                                            id="ok-phone"
+                                            class="hidden text-xs font-bold text-[#5a921b]"
+                                        >
+                                            ✓ Valid
+                                        </span>
+                                    </div>
                                     <input
                                         id="phone"
                                         name="phone"
@@ -384,9 +424,17 @@
                                         placeholder="e.g. 081234567890"
                                         class="mt-2 w-full rounded-2xl border-2 border-neutral-300 bg-[#f9fafb] px-4 py-3 text-base text-[#262262] transition duration-200 ease-out placeholder:text-neutral-400 hover:border-[#262262]/60 focus:border-[#7ec22f] focus:bg-white focus:outline-none focus:ring-4 focus:ring-[#7ec22f]/25"
                                     />
-                                    <p class="mt-1 text-xs text-neutral-500">
-                                        Digits only, minimum 10 digits.
-                                    </p>
+                                    <div class="mt-1 flex items-center justify-between gap-2 text-xs">
+                                        <span class="text-neutral-500">
+                                            Digits only, minimum 10 digits.
+                                        </span>
+                                        <span
+                                            id="phoneCounter"
+                                            class="font-semibold text-neutral-500"
+                                        >
+                                            0 / 10+ digits
+                                        </span>
+                                    </div>
                                     <p
                                         id="err-phone"
                                         class="mt-1 hidden text-sm font-semibold text-red-600"
@@ -395,12 +443,20 @@
 
                                 <!-- Faculty / Major -->
                                 <div>
-                                    <label
-                                        for="faculty"
-                                        class="block text-sm font-bold text-[#262262]"
-                                    >
-                                        Faculty / Major <span class="text-red-600">*</span>
-                                    </label>
+                                    <div class="flex items-center justify-between">
+                                        <label
+                                            for="faculty"
+                                            class="block text-sm font-bold text-[#262262]"
+                                        >
+                                            Faculty / Major <span class="text-red-600">*</span>
+                                        </label>
+                                        <span
+                                            id="ok-faculty"
+                                            class="hidden text-xs font-bold text-[#5a921b]"
+                                        >
+                                            ✓ Valid
+                                        </span>
+                                    </div>
                                     <select
                                         id="faculty"
                                         name="faculty"
@@ -434,12 +490,20 @@
 
                                 <!-- Date of Birth -->
                                 <div>
-                                    <label
-                                        for="dob"
-                                        class="block text-sm font-bold text-[#262262]"
-                                    >
-                                        Date of Birth <span class="text-red-600">*</span>
-                                    </label>
+                                    <div class="flex items-center justify-between">
+                                        <label
+                                            for="dob"
+                                            class="block text-sm font-bold text-[#262262]"
+                                        >
+                                            Date of Birth <span class="text-red-600">*</span>
+                                        </label>
+                                        <span
+                                            id="ok-dob"
+                                            class="hidden text-xs font-bold text-[#5a921b]"
+                                        >
+                                            ✓ Valid
+                                        </span>
+                                    </div>
                                     <input
                                         id="dob"
                                         name="dob"
@@ -455,9 +519,17 @@
 
                             <!-- Gender -->
                             <fieldset id="genderGroup">
-                                <legend class="block text-sm font-bold text-[#262262]">
-                                    Gender <span class="text-red-600">*</span>
-                                </legend>
+                                <div class="flex items-center justify-between">
+                                    <legend class="block text-sm font-bold text-[#262262]">
+                                        Gender <span class="text-red-600">*</span>
+                                    </legend>
+                                    <span
+                                        id="ok-gender"
+                                        class="hidden text-xs font-bold text-[#5a921b]"
+                                    >
+                                        ✓ Valid
+                                    </span>
+                                </div>
                                 <div class="mt-2 grid gap-4 sm:grid-cols-2">
                                     <label
                                         class="flex cursor-pointer items-center gap-3 rounded-2xl border-2 border-neutral-300 bg-[#f9fafb] px-4 py-3 transition duration-200 ease-out hover:border-[#262262]/60 focus-within:border-[#7ec22f] focus-within:bg-white focus-within:ring-4 focus-within:ring-[#7ec22f]/25 has-[:checked]:border-[#262262] has-[:checked]:bg-[#e3edd2]/50"
@@ -492,12 +564,20 @@
 
                             <!-- Address -->
                             <div>
-                                <label
-                                    for="address"
-                                    class="block text-sm font-bold text-[#262262]"
-                                >
-                                    Address <span class="text-red-600">*</span>
-                                </label>
+                                <div class="flex items-center justify-between">
+                                    <label
+                                        for="address"
+                                        class="block text-sm font-bold text-[#262262]"
+                                    >
+                                        Address <span class="text-red-600">*</span>
+                                    </label>
+                                    <span
+                                        id="ok-address"
+                                        class="hidden text-xs font-bold text-[#5a921b]"
+                                    >
+                                        ✓ Valid
+                                    </span>
+                                </div>
                                 <textarea
                                     id="address"
                                     name="address"
@@ -548,29 +628,61 @@
                         PT Tripatra Engineers and Constructors
                     </p>
                     <address class="mt-4 not-italic leading-relaxed">
-                        Indy Bintaro Office Park, Building A.<br />Jl. Boulevard Bintaro
-                        Jaya Blok B7/A6<br />Sektor VII, CBD Bintaro Jaya<br />South
-                        Tangerang 15224 – Indonesia
+                        Indy Bintaro Office Park, Building A.<br />
+                        Jl. Boulevard Bintaro Jaya Blok B7/A6<br />
+                        Sektor VII, CBD Bintaro Jaya<br />
+                        South Tangerang 15224 – Indonesia
                     </address>
                 </div>
                 <nav aria-label="Footer navigation">
                     <h2 class="font-['Archivo'] text-lg font-semibold">Pages</h2>
                     <ul class="mt-4 space-y-3">
-                        <li><a href="index.html" class="hover:underline">Home</a></li>
-                        <li><a href="biodata.html" class="hover:underline">Biodata</a></li>
                         <li>
-                            <a href="contact_us.html" class="hover:underline">Contact Us</a>
+                            <a
+                                href="index.html"
+                                class="inline-block transition-transform duration-200 hover:translate-x-1 hover:underline"
+                            >
+                                Home
+                            </a>
                         </li>
-                        <li><a href="posts.html" class="hover:underline">Posts</a></li>
                         <li>
-                            <a href="freepage.html" class="hover:underline">Free Page</a>
+                            <a
+                                href="biodata.html"
+                                class="inline-block transition-transform duration-200 hover:translate-x-1 hover:underline"
+                            >
+                                Biodata
+                            </a>
+                        </li>
+                        <li>
+                            <a
+                                href="contact_us.html"
+                                class="inline-block transition-transform duration-200 hover:translate-x-1 hover:underline"
+                            >
+                                Contact Us
+                            </a>
+                        </li>
+                        <li>
+                            <a
+                                href="posts.html"
+                                class="inline-block transition-transform duration-200 hover:translate-x-1 hover:underline"
+                            >
+                                Posts
+                            </a>
+                        </li>
+                        <li>
+                            <a
+                                href="freepage.html"
+                                class="inline-block transition-transform duration-200 hover:translate-x-1 hover:underline"
+                            >
+                                Free Page
+                            </a>
                         </li>
                         <li>
                             <a
                                 href="https://fti.unai.edu"
                                 target="_blank"
                                 rel="noopener noreferrer"
-                                class="hover:underline"
+                                class="inline-block transition-transform duration-200 hover:translate-x-1 hover:underline"
                             >
                                 FTI UNAI
                             </a>
@@ -580,7 +692,7 @@
                                 href="https://www.unai.edu"
                                 target="_blank"
                                 rel="noopener noreferrer"
-                                class="hover:underline"
+                                class="inline-block transition-transform duration-200 hover:translate-x-1 hover:underline"
                             >
                                 UNAI Website
                             </a>
@@ -608,17 +720,36 @@
         <script>
             const $ = (s) => document.querySelector(s);
 
-            /* Menu overlay */
+            /* Menu overlay + live page search */
             const menu = $("#menu");
             const menuBtn = $("#menuBtn");
+            const searchInput = $("#q");
+            const menuItems = [...document.querySelectorAll("#menuList li")];
+            const menuEmpty = $("#menuEmpty");
+
+            function filterMenu(term) {
+                const q = term.trim().toLowerCase();
+                let visibleCount = 0;
+                menuItems.forEach((item) => {
+                    const match = item.textContent.toLowerCase().includes(q);
+                    item.classList.toggle("hidden", !match);
+                    if (match) visibleCount++;
+                });
+                menuEmpty.classList.toggle("hidden", visibleCount > 0);
+            }
 
             function setMenu(open) {
                 menu.classList.toggle("translate-x-full", !open);
                 menu.classList.toggle("invisible", !open);
                 menuBtn.setAttribute("aria-expanded", open);
-                (open ? $("#q") : menuBtn).focus();
+                if (!open) {
+                    searchInput.value = "";
+                    filterMenu("");
+                }
+                (open ? searchInput : menuBtn).focus();
             }
 
+            searchInput.addEventListener("input", () => filterMenu(searchInput.value));
             menuBtn.onclick = () => setMenu(true);
             $("#menuClose").onclick = () => setMenu(false);
             document.addEventListener("keydown", (e) => {
@@ -630,11 +761,25 @@
                 }
             });
 
-            /* Student Registration Form validation */
+            /* Smart Back To Top button */
+            const backToTop = $("#backToTop");
+            function updateBackToTop() {
+                const showTop = window.scrollY > 300;
+                backToTop.classList.toggle("opacity-0", !showTop);
+                backToTop.classList.toggle("pointer-events-none", !showTop);
+                backToTop.classList.toggle("translate-y-2", !showTop);
+                backToTop.classList.toggle("opacity-100", showTop);
+                backToTop.classList.toggle("translate-y-0", showTop);
+            }
+            window.addEventListener("scroll", updateBackToTop, { passive: true });
+            updateBackToTop();
+
+            /* Student Registration Form validation + real-time indicators */
             const form = $("#registrationForm");
             const successBanner = $("#formSuccess");
             const errorSummary = $("#formErrorSummary");
             const errorSummaryList = $("#errorSummaryList");
+            const phoneCounter = $("#phoneCounter");
 
             const fieldIds = [
                 "fullName",
@@ -646,46 +791,162 @@
                 "address",
             ];
 
-            function setFieldError(key, message) {
+            function setFieldState(key, state, message = "") {
                 const errEl = $(`#err-${key}`);
+                const okEl = $(`#ok-${key}`);
                 const inputEl = $(`#${key}`);
-                if (message) {
+
+                if (errEl) {
                     errEl.textContent = message;
-                    errEl.classList.remove("hidden");
-                    if (inputEl) {
+                    errEl.classList.toggle("hidden", state !== "error");
+                }
+                if (okEl) {
+                    okEl.classList.toggle("hidden", state !== "valid");
+                }
+                if (inputEl) {
+                    inputEl.classList.remove(
+                        "border-red-600",
+                        "bg-red-50/40",
+                        "border-[#7ec22f]",
+                        "border-neutral-300",
+                        "bg-[#f9fafb]"
+                    );
+                    if (state === "error") {
                         inputEl.classList.add("border-red-600", "bg-red-50/40");
-                        inputEl.classList.remove("border-neutral-300", "bg-[#f9fafb]");
                         inputEl.setAttribute("aria-invalid", "true");
-                    }
-                } else {
-                    errEl.textContent = "";
-                    errEl.classList.add("hidden");
-                    if (inputEl) {
-                        inputEl.classList.remove("border-red-600", "bg-red-50/40");
+                    } else if (state === "valid") {
+                        inputEl.classList.add("border-[#7ec22f]", "bg-[#f9fafb]");
+                        inputEl.removeAttribute("aria-invalid");
+                    } else {
                         inputEl.classList.add("border-neutral-300", "bg-[#f9fafb]");
                         inputEl.removeAttribute("aria-invalid");
                     }
                 }
             }
 
+            function checkField(key) {
+                if (key === "gender") {
+                    const checked = document.querySelector('input[name="gender"]:checked');
+                    if (!checked) {
+                        return {
+                            key: "gender",
+                            focusEl: $("#genderMale"),
+                            msg: "Please select a Gender (Male or Female).",
+                        };
+                    }
+                    return null;
+                }
+
+                const el = $(`#${key}`);
+                const val = key === "faculty" || key === "dob" ? el.value : el.value.trim();
+
+                if (key === "fullName" && !val) {
+                    return { key, focusEl: el, msg: "Full Name is required." };
+                }
+                if (key === "nim" && !val) {
+                    return { key, focusEl: el, msg: "Student ID (NIM) is required." };
+                }
+                if (key === "email") {
+                    if (!val) {
+                        return { key, focusEl: el, msg: "Email Address is required." };
+                    }
+                    if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(val)) {
+                        return {
+                            key,
+                            focusEl: el,
+                            msg: "Please enter a valid email address (e.g. name@example.com).",
+                        };
+                    }
+                }
+                if (key === "phone") {
+                    if (!val) {
+                        return { key, focusEl: el, msg: "Phone Number is required." };
+                    }
+                    if (!/^\d+$/.test(val)) {
+                        return {
+                            key,
+                            focusEl: el,
+                            msg: "Phone Number must contain numeric digits only (0–9).",
+                        };
+                    }
+                    if (val.length < 10) {
+                        return {
+                            key,
+                            focusEl: el,
+                            msg: "Phone Number must be at least 10 digits long.",
+                        };
+                    }
+                }
+                if (key === "faculty" && !val) {
+                    return { key, focusEl: el, msg: "Please select a Faculty / Major." };
+                }
+                if (key === "dob" && !val) {
+                    return { key, focusEl: el, msg: "Date of Birth is required." };
+                }
+                if (key === "address" && !val) {
+                    return { key, focusEl: el, msg: "Address is required." };
+                }
+                return null;
+            }
+
+            function updatePhoneCounter() {
+                const raw = $("#phone").value.trim();
+                const hasNonDigits = raw.length > 0 && !/^\d+$/.test(raw);
+                const len = raw.length;
+                phoneCounter.classList.remove(
+                    "text-neutral-500",
+                    "text-[#5a921b]",
+                    "text-red-600"
+                );
+                if (hasNonDigits) {
+                    phoneCounter.textContent = "Digits only (0–9)";
+                    phoneCounter.classList.add("text-red-600");
+                } else if (len >= 10) {
+                    phoneCounter.textContent = `${len} / 10+ digits ✓`;
+                    phoneCounter.classList.add("text-[#5a921b]");
+                } else {
+                    phoneCounter.textContent = `${len} / 10+ digits`;
+                    phoneCounter.classList.add("text-neutral-500");
+                }
+            }
+
             function clearAllFeedback() {
-                fieldIds.forEach((id) => setFieldError(id, ""));
+                fieldIds.forEach((id) => setFieldState(id, "neutral"));
                 $("#err-gender").textContent = "";
                 $("#err-gender").classList.add("hidden");
+                $("#ok-gender").classList.add("hidden");
                 errorSummary.classList.add("hidden");
                 errorSummaryList.innerHTML = "";
+                updatePhoneCounter();
             }
 
             fieldIds.forEach((id) => {
                 const el = $(`#${id}`);
-                el.addEventListener("input", () => setFieldError(id, ""));
-                el.addEventListener("change", () => setFieldError(id, ""));
+                el.addEventListener("input", () => {
+                    if (id === "phone") updatePhoneCounter();
+                    const err = checkField(id);
+                    setFieldState(id, err ? "neutral" : "valid");
+                });
+                el.addEventListener("blur", () => {
+                    const raw = el.value.trim();
+                    if (!raw) {
+                        setFieldState(id, "neutral");
+                        return;
+                    }
+                    const err = checkField(id);
+                    setFieldState(id, err ? "error" : "valid", err ? err.msg : "");
+                });
+                el.addEventListener("change", () => {
+                    const err = checkField(id);
+                    setFieldState(id, err ? "error" : "valid", err ? err.msg : "");
+                });
             });
 
             document.querySelectorAll('input[name="gender"]').forEach((radio) => {
                 radio.addEventListener("change", () => {
                     $("#err-gender").textContent = "";
                     $("#err-gender").classList.add("hidden");
+                    $("#ok-gender").classList.remove("hidden");
                 });
             });
 
@@ -700,90 +961,9 @@
                 clearAllFeedback();
                 successBanner.classList.add("hidden");
 
-                const errors = [];
-                const fullName = $("#fullName").value.trim();
-                const nim = $("#nim").value.trim();
-                const email = $("#email").value.trim();
-                const phone = $("#phone").value.trim();
-                const faculty = $("#faculty").value;
-                const dob = $("#dob").value;
-                const gender = document.querySelector('input[name="gender"]:checked');
-                const address = $("#address").value.trim();
-
-                if (!fullName) {
-                    errors.push({
-                        key: "fullName",
-                        focusEl: $("#fullName"),
-                        msg: "Full Name is required.",
-                    });
-                }
-                if (!nim) {
-                    errors.push({
-                        key: "nim",
-                        focusEl: $("#nim"),
-                        msg: "Student ID (NIM) is required.",
-                    });
-                }
-                if (!email) {
-                    errors.push({
-                        key: "email",
-                        focusEl: $("#email"),
-                        msg: "Email Address is required.",
-                    });
-                } else if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) {
-                    errors.push({
-                        key: "email",
-                        focusEl: $("#email"),
-                        msg: "Please enter a valid email address (e.g. name@example.com).",
-                    });
-                }
-                if (!phone) {
-                    errors.push({
-                        key: "phone",
-                        focusEl: $("#phone"),
-                        msg: "Phone Number is required.",
-                    });
-                } else if (!/^\d+$/.test(phone)) {
-                    errors.push({
-                        key: "phone",
-                        focusEl: $("#phone"),
-                        msg: "Phone Number must contain numeric digits only (0–9).",
-                    });
-                } else if (phone.length < 10) {
-                    errors.push({
-                        key: "phone",
-                        focusEl: $("#phone"),
-                        msg: "Phone Number must be at least 10 digits long.",
-                    });
-                }
-                if (!faculty) {
-                    errors.push({
-                        key: "faculty",
-                        focusEl: $("#faculty"),
-                        msg: "Please select a Faculty / Major.",
-                    });
-                }
-                if (!dob) {
-                    errors.push({
-                        key: "dob",
-                        focusEl: $("#dob"),
-                        msg: "Date of Birth is required.",
-                    });
-                }
-                if (!gender) {
-                    errors.push({
-                        key: "gender",
-                        focusEl: $("#genderMale"),
-                        msg: "Please select a Gender (Male or Female).",
-                    });
-                }
-                if (!address) {
-                    errors.push({
-                        key: "address",
-                        focusEl: $("#address"),
-                        msg: "Address is required.",
-                    });
-                }
+                const errors = [...fieldIds, "gender"]
+                    .map((key) => checkField(key))
+                    .filter(Boolean);
 
                 if (errors.length > 0) {
                     errors.forEach((err) => {
@@ -791,7 +971,7 @@
                             $("#err-gender").textContent = err.msg;
                             $("#err-gender").classList.remove("hidden");
                         } else {
-                            setFieldError(err.key, err.msg);
+                            setFieldState(err.key, "error", err.msg);
                         }
                     });
                     errorSummaryList.innerHTML = errors
