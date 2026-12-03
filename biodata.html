@@ -1,4 +1,4 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en" class="scroll-smooth">
   <head>
     <meta charset="UTF-8" />
@@ -44,7 +44,7 @@
           aria-expanded="false"
           aria-controls="menu"
           aria-label="Open menu"
-          class="p-3 text-white transition-transform duration-300 hover:scale-110"
+          class="p-3 text-white transition-transform duration-300 ease-out hover:scale-110 active:scale-95"
         >
           <svg
             class="h-7 w-7"
@@ -75,14 +75,23 @@
       <nav
         id="menu"
         aria-label="Main menu"
-        class="invisible fixed right-0 top-0 z-50 flex h-full w-full translate-x-full flex-col overflow-y-auto bg-[#262262] p-8 text-white transition-[transform,visibility] duration-500 sm:w-[420px] lg:w-[500px]"
+        class="invisible fixed right-0 top-0 z-50 flex h-full w-full translate-x-full flex-col overflow-y-auto bg-[#262262] p-8 text-white transition-[transform,visibility] duration-500 ease-out sm:w-[420px] lg:w-[500px]"
       >
-        <div class="flex items-center justify-end">
+        <div class="flex items-center gap-4">
+          <form role="search" class="flex-1" onsubmit="return false;">
+            <label for="q" class="sr-only">Search</label>
+            <input
+              id="q"
+              type="search"
+              placeholder="Search"
+              class="w-full rounded-full border border-white bg-transparent px-5 py-2 text-white transition-colors duration-300 placeholder:text-white/70 focus:bg-white/10 focus:outline-none"
+            />
+          </form>
           <button
             id="menuClose"
             type="button"
             aria-label="Close menu"
-            class="p-2 transition-transform duration-300 hover:rotate-90"
+            class="p-2 transition-transform duration-300 ease-out hover:rotate-90 active:scale-95"
           >
             <svg
               class="h-7 w-7"
@@ -97,7 +106,7 @@
             </svg>
           </button>
         </div>
-        <ul class="mt-6 space-y-6 font-['Archivo'] text-3xl font-bold">
+        <ul class="mt-10 space-y-6 font-['Archivo'] text-3xl font-bold">
           <li>
             <a
               href="index.html"
@@ -134,6 +143,8 @@
           <li>
             <a
               href="https://www.facebook.com/"
+              target="_blank"
+              rel="noopener noreferrer"
               aria-label="Facebook"
               class="grid h-8 w-8 place-items-center rounded-full bg-white font-bold text-[#262262] transition-transform duration-300 hover:scale-110"
               >f</a
@@ -142,6 +153,8 @@
           <li>
             <a
               href="https://www.instagram.com/"
+              target="_blank"
+              rel="noopener noreferrer"
               aria-label="Instagram"
               class="grid h-8 w-8 place-items-center rounded-full bg-white text-xs font-bold text-[#262262] transition-transform duration-300 hover:scale-110"
               >ig</a
@@ -150,6 +163,8 @@
           <li>
             <a
               href="https://www.linkedin.com/"
+              target="_blank"
+              rel="noopener noreferrer"
               aria-label="LinkedIn"
               class="grid h-8 w-8 place-items-center rounded-full bg-white text-xs font-bold text-[#262262] transition-transform duration-300 hover:scale-110"
               >in</a
@@ -164,7 +179,7 @@
       class="fixed bottom-6 right-4 z-30 flex flex-col items-center text-xs text-neutral-700 lg:right-[112px]"
     >
       <span
-        class="grid h-10 w-10 place-items-center rounded-full bg-neutral-500 text-white transition-colors duration-300 hover:bg-[#262262]"
+        class="grid h-10 w-10 place-items-center rounded-full bg-neutral-500 text-white transition-colors duration-300 hover:bg-[#262262] active:scale-95"
         ><svg
           class="h-5 w-5"
           viewBox="0 0 24 24"
@@ -228,7 +243,7 @@
           </div>
           <div>
             <h1
-              class="font-['Archivo'] text-4xl font-bold leading-tight sm:text-5xl lg:text-6xl"
+              class="font-['Archivo'] text-3xl font-bold leading-tight sm:text-5xl lg:text-6xl"
             >
               Wyane Christian Edgard Panjaitan
             </h1>
@@ -240,12 +255,12 @@
             <div class="mt-8 flex flex-wrap gap-3">
               <a
                 href="#info"
-                class="rounded-full bg-[#262262] px-6 py-3 font-semibold text-white transition-colors duration-300 hover:bg-[#7ec22f]"
+                class="rounded-full bg-[#262262] px-6 py-3 font-semibold text-white transition duration-300 ease-out hover:bg-[#7ec22f] active:scale-95"
                 >Personal Information</a
               >
               <a
                 href="#testimonial"
-                class="rounded-full border-2 border-[#262262] px-6 py-3 font-semibold transition-colors duration-300 hover:bg-white"
+                class="rounded-full border-2 border-[#262262] px-6 py-3 font-semibold transition duration-300 ease-out hover:bg-white active:scale-95"
                 >Read My Testimonial</a
               >
             </div>
@@ -262,7 +277,7 @@
         </h2>
         <dl class="mx-auto mt-10 grid max-w-5xl gap-5 md:grid-cols-3">
           <div
-            class="rounded-3xl bg-[#f5f5f5] p-6 transition duration-300 hover:-translate-y-1 hover:bg-[#e3edd2]"
+            class="rounded-3xl bg-[#f5f5f5] p-6 transition duration-300 ease-out hover:-translate-y-1 hover:bg-[#e3edd2] hover:shadow-md"
           >
             <dt class="text-sm font-semibold text-neutral-600">Full Name</dt>
             <dd class="mt-2 font-['Archivo'] text-xl font-semibold">
@@ -270,7 +285,7 @@
             </dd>
           </div>
           <div
-            class="rounded-3xl bg-[#f5f5f5] p-6 transition duration-300 hover:-translate-y-1 hover:bg-[#e3edd2]"
+            class="rounded-3xl bg-[#f5f5f5] p-6 transition duration-300 ease-out hover:-translate-y-1 hover:bg-[#e3edd2] hover:shadow-md"
           >
             <dt class="text-sm font-semibold text-neutral-600">
               Student ID (NIM)
@@ -278,7 +293,7 @@
             <dd class="mt-2 font-['Archivo'] text-xl font-semibold">2581006</dd>
           </div>
           <div
-            class="rounded-3xl bg-[#f5f5f5] p-6 transition duration-300 hover:-translate-y-1 hover:bg-[#e3edd2]"
+            class="rounded-3xl bg-[#f5f5f5] p-6 transition duration-300 ease-out hover:-translate-y-1 hover:bg-[#e3edd2] hover:shadow-md"
           >
             <dt class="text-sm font-semibold text-neutral-600">Faculty</dt>
             <dd class="mt-2 font-['Archivo'] text-xl font-semibold">
@@ -297,7 +312,7 @@
         </h2>
         <ul class="mx-auto mt-10 grid max-w-5xl gap-5 sm:grid-cols-3">
           <li
-            class="rounded-3xl bg-white p-8 text-center transition duration-300 hover:-translate-y-1 hover:shadow-lg"
+            class="rounded-3xl bg-white p-8 text-center transition duration-300 ease-out hover:-translate-y-1 hover:shadow-lg"
           >
             <span class="text-5xl" aria-hidden="true">🏊</span>
             <h3 class="mt-4 font-['Archivo'] text-xl font-semibold">
@@ -305,7 +320,7 @@
             </h3>
           </li>
           <li
-            class="rounded-3xl bg-white p-8 text-center transition duration-300 hover:-translate-y-1 hover:shadow-lg"
+            class="rounded-3xl bg-white p-8 text-center transition duration-300 ease-out hover:-translate-y-1 hover:shadow-lg"
           >
             <span class="text-5xl" aria-hidden="true">🏸</span>
             <h3 class="mt-4 font-['Archivo'] text-xl font-semibold">
@@ -313,7 +328,7 @@
             </h3>
           </li>
           <li
-            class="rounded-3xl bg-white p-8 text-center transition duration-300 hover:-translate-y-1 hover:shadow-lg"
+            class="rounded-3xl bg-white p-8 text-center transition duration-300 ease-out hover:-translate-y-1 hover:shadow-lg"
           >
             <span class="text-5xl" aria-hidden="true">🎮</span>
             <h3 class="mt-4 font-['Archivo'] text-xl font-semibold">Gaming</h3>
@@ -474,7 +489,7 @@
             </li>
           </ul>
         </nav>
-        <div class="flex items-end gap-4 lg:justify-end">
+        <div class="flex flex-wrap items-end gap-4 lg:justify-end">
           <img
             src="images/certifications/bsi.png"
             alt="BSI certified ISO 9001, ISO 14001, ISO 45001, ISO 37001 and PAS 99"
@@ -499,7 +514,7 @@
         menu.classList.toggle("translate-x-full", !open);
         menu.classList.toggle("invisible", !open);
         menuBtn.setAttribute("aria-expanded", open);
-        (open ? $("#menuClose") : menuBtn).focus();
+        (open ? $("#q") : menuBtn).focus();
       }
       menuBtn.onclick = () => setMenu(true);
       $("#menuClose").onclick = () => setMenu(false);
