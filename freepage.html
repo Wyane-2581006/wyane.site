@@ -1,0 +1,1243 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <title>Free Page | Mini Portfolio &amp; Learning Roadmap – Wyane Panjaitan</title>
+        <meta
+            name="description"
+            content="Mini portfolio, tech stack, and software development to cybersecurity learning roadmap of Wyane Christian Edgard Panjaitan."
+        />
+        <link rel="icon" type="image/png" href="images/logo/tripatra-logo.png" />
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700&family=Quicksand:wght@400;500;600;700&display=swap"
+            rel="stylesheet"
+        />
+        <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    </head>
+    <body
+        class="overflow-x-hidden bg-white font-['Quicksand'] text-[#262262] [&_:focus-visible]:outline-[3px] [&_:focus-visible]:outline-offset-2 [&_:focus-visible]:outline-[#f59e0b]"
+    >
+        <a
+            href="#main"
+            class="sr-only focus:not-sr-only focus:fixed focus:left-2 focus:top-2 focus:z-[70] focus:rounded focus:bg-white focus:p-3"
+        >
+            Skip to content
+        </a>
+
+        <!-- HEADER (same as homepage) -->
+        <header>
+            <div class="fixed inset-x-0 top-0 z-20 h-20 bg-white lg:hidden"></div>
+            <a href="index.html" class="fixed left-4 top-3 z-30 lg:left-20 lg:top-5">
+                <img
+                    src="images/logo/tripatra-logo 1.png"
+                    alt="Tripatra – Member of Indika Energy Group"
+                    decoding="async"
+                    class="h-14 w-auto lg:h-20"
+                />
+            </a>
+            <div
+                class="fixed right-0 top-0 z-40 flex h-20 w-20 items-center justify-center bg-[#262262] lg:right-3 lg:top-1 lg:h-[calc(100vh-8px)] lg:w-[90px] lg:flex-col lg:justify-between lg:rounded-3xl lg:py-8"
+            >
+                <button
+                    id="menuBtn"
+                    type="button"
+                    aria-expanded="false"
+                    aria-controls="menu"
+                    aria-label="Open menu"
+                    class="p-3 text-white transition-transform duration-300 ease-out hover:scale-110 active:scale-95"
+                >
+                    <svg
+                        class="h-7 w-7"
+                        viewBox="0 0 24 24"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="2.5"
+                        stroke-linecap="round"
+                        aria-hidden="true"
+                    >
+                        <path d="M4 6h16M8 12h12M12 18h8" />
+                    </svg>
+                </button>
+                <svg
+                    class="hidden h-12 w-12 text-white lg:block"
+                    viewBox="0 0 40 40"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="3"
+                    stroke-linecap="round"
+                    aria-hidden="true"
+                >
+                    <path
+                        d="M20 4v10M20 26v10M4 20h10M26 20h10M9 9l7 7M24 24l7 7M31 9l-7 7M16 24l-7 7"
+                    />
+                </svg>
+            </div>
+            <nav
+                id="menu"
+                aria-label="Main menu"
+                class="invisible fixed right-0 top-0 z-50 flex h-full w-full translate-x-full flex-col overflow-y-auto bg-[#262262] p-8 text-white transition-[transform,visibility] duration-500 ease-out sm:w-[420px] lg:w-[500px]"
+            >
+                <div class="flex items-center gap-4">
+                    <form role="search" class="flex-1" onsubmit="return false;">
+                        <label for="q" class="sr-only">Search pages</label>
+                        <input
+                            id="q"
+                            type="search"
+                            placeholder="Search pages..."
+                            class="w-full rounded-full border border-white bg-transparent px-5 py-2 text-white transition-colors duration-300 placeholder:text-white/70 focus:bg-white/10 focus:outline-none"
+                        />
+                    </form>
+                    <button
+                        id="menuClose"
+                        type="button"
+                        aria-label="Close menu"
+                        class="p-2 transition-transform duration-300 ease-out hover:rotate-90 active:scale-95"
+                    >
+                        <svg
+                            class="h-7 w-7"
+                            viewBox="0 0 24 24"
+                            fill="none"
+                            stroke="currentColor"
+                            stroke-width="2.5"
+                            stroke-linecap="round"
+                            aria-hidden="true"
+                        >
+                            <path d="M5 5l14 14M19 5L5 19" />
+                        </svg>
+                    </button>
+                </div>
+                <ul id="menuList" class="mt-10 space-y-6 font-['Archivo'] text-3xl font-bold">
+                    <li>
+                        <a
+                            href="index.html"
+                            class="block text-white/50 transition duration-200 hover:translate-x-1 hover:text-white"
+                        >
+                            Home
+                        </a>
+                    </li>
+                    <li>
+                        <a
+                            href="biodata.html"
+                            class="block text-white/50 transition duration-200 hover:translate-x-1 hover:text-white"
+                        >
+                            Biodata
+                        </a>
+                    </li>
+                    <li>
+                        <a
+                            href="contact_us.html"
+                            class="block text-white/50 transition duration-200 hover:translate-x-1 hover:text-white"
+                        >
+                            Contact Us
+                        </a>
+                    </li>
+                    <li>
+                        <a
+                            href="posts.html"
+                            class="block text-white/50 transition duration-200 hover:translate-x-1 hover:text-white"
+                        >
+                            Posts
+                        </a>
+                    </li>
+                    <li class="border-b border-white/60 pb-3">
+                        <a
+                            href="freepage.html"
+                            aria-current="page"
+                            class="block transition-transform duration-200 hover:translate-x-1"
+                        >
+                            Free Page
+                        </a>
+                    </li>
+                </ul>
+                <p id="menuEmpty" class="mt-6 hidden text-sm text-white/70">
+                    No matching page found.
+                </p>
+                <ul class="mt-auto flex gap-6 pt-10">
+                    <li>
+                        <a
+                            href="https://www.facebook.com/"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            aria-label="Facebook"
+                            class="grid h-9 w-9 place-items-center rounded-full bg-white text-[#262262] transition duration-300 hover:scale-110 hover:bg-[#7ec22f] hover:text-white"
+                        >
+                            <svg class="h-4 w-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                <path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.326-.043-1.557-.14-2.857-.14C11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5z" />
+                            </svg>
+                        </a>
+                    </li>
+                    <li>
+                        <a
+                            href="https://www.instagram.com/"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            aria-label="Instagram"
+                            class="grid h-9 w-9 place-items-center rounded-full bg-white text-[#262262] transition duration-300 hover:scale-110 hover:bg-[#7ec22f] hover:text-white"
+                        >
+                            <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <rect x="2" y="2" width="20" height="20" rx="5" />
+                                <circle cx="12" cy="12" r="4" />
+                                <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
+                            </svg>
+                        </a>
+                    </li>
+                    <li>
+                        <a
+                            href="https://www.linkedin.com/"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            aria-label="LinkedIn"
+                            class="grid h-9 w-9 place-items-center rounded-full bg-white text-[#262262] transition duration-300 hover:scale-110 hover:bg-[#7ec22f] hover:text-white"
+                        >
+                            <svg class="h-4 w-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                <path d="M6.94 8.5H3.56V19.5H6.94V8.5ZM5.25 3.5C4.14 3.5 3.25 4.39 3.25 5.5C3.25 6.6 4.14 7.5 5.25 7.5C6.35 7.5 7.25 6.6 7.25 5.5C7.25 4.39 6.35 3.5 5.25 3.5ZM20.44 13.02C20.44 9.88 18.76 8.22 16.16 8.22C14.37 8.22 13.48 9.2 13.02 9.93V8.5H9.65C9.7 9.48 9.65 19.5 9.65 19.5H13.02V13.36C13.02 13.02 13.05 12.69 13.15 12.45C13.42 11.78 14.03 11.09 15.07 11.09C16.41 11.09 17.06 12.11 17.06 13.6V19.5H20.44V13.02Z" />
+                            </svg>
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+        </header>
+
+        <a
+            id="backToTop"
+            href="#main"
+            class="pointer-events-none fixed bottom-6 right-4 z-30 flex translate-y-2 flex-col items-center text-xs text-neutral-700 opacity-0 transition-[opacity,transform] duration-300 ease-out lg:right-[112px]"
+        >
+            <span
+                class="grid h-10 w-10 place-items-center rounded-full bg-neutral-500 text-white shadow-md transition-colors duration-300 hover:bg-[#262262] active:scale-95"
+            >
+                <svg
+                    class="h-5 w-5"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    aria-hidden="true"
+                >
+                    <path d="M12 19V5M6 11l6-6 6 6" />
+                </svg>
+            </span>
+            Back To Top
+        </a>
+
+        <main id="main" class="mt-20 lg:mr-[100px] lg:mt-0">
+            <!-- PAGE HERO -->
+            <section
+                class="relative overflow-hidden bg-gradient-to-br from-white via-sky-100 to-emerald-100 px-5 pb-14 pt-12 lg:px-20 lg:pb-20 lg:pt-36"
+            >
+                <svg
+                    class="absolute -right-24 -top-10 h-[380px] w-[380px] text-white/70"
+                    viewBox="0 0 40 40"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="3.5"
+                    stroke-linecap="round"
+                    aria-hidden="true"
+                >
+                    <path
+                        d="M20 4v10M20 26v10M4 20h10M26 20h10M9 9l7 7M24 24l7 7M31 9l-7 7M16 24l-7 7"
+                    />
+                </svg>
+                <div class="relative mx-auto max-w-5xl text-center">
+                    <p
+                        class="inline-block rounded-full bg-[#7ec22f]/15 px-4 py-1 text-sm font-bold uppercase tracking-wide text-[#262262]"
+                    >
+                        Personal Creative Space
+                    </p>
+                    <h1
+                        class="mt-4 font-['Archivo'] text-3xl font-bold uppercase leading-tight sm:text-5xl"
+                    >
+                        Mini Portfolio &amp; Learning Roadmap
+                    </h1>
+                    <p class="mx-auto mt-4 max-w-2xl text-base text-neutral-700 sm:text-lg">
+                        A showcase of selected coursework, creative design, web development,
+                        my technical toolkit, and my path toward software engineering and
+                        cybersecurity.
+                    </p>
+                    <div class="mt-8 flex flex-wrap justify-center gap-3">
+                        <a
+                            href="#portfolio"
+                            class="rounded-full bg-[#262262] px-6 py-3 font-semibold text-white transition duration-300 ease-out hover:bg-[#7ec22f] active:scale-95"
+                        >
+                            View Projects
+                        </a>
+                        <a
+                            href="#techstack"
+                            class="rounded-full border-2 border-[#262262] px-6 py-3 font-semibold transition duration-300 ease-out hover:bg-white active:scale-95"
+                        >
+                            Tech Stack
+                        </a>
+                        <a
+                            href="#roadmap"
+                            class="rounded-full border-2 border-[#262262] px-6 py-3 font-semibold transition duration-300 ease-out hover:bg-white active:scale-95"
+                        >
+                            Learning Roadmap
+                        </a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 1. MINI PORTFOLIO -->
+            <section id="portfolio" class="px-5 py-16 lg:px-20 lg:py-24">
+                <div class="mx-auto max-w-6xl">
+                    <h2
+                        class="text-center font-['Archivo'] text-3xl font-bold uppercase lg:text-4xl"
+                    >
+                        Mini Portfolio
+                    </h2>
+                    <p class="mt-3 text-center text-neutral-600">
+                        Filter by category or click any project card to inspect details.
+                    </p>
+
+                    <!-- Filter Buttons -->
+                    <div
+                        class="mt-8 flex flex-wrap justify-center gap-2"
+                        role="group"
+                        aria-label="Filter projects by category"
+                    >
+                        <button
+                            type="button"
+                            data-project-filter="all"
+                            aria-pressed="true"
+                            class="rounded-full border border-[#262262] px-5 py-2 text-sm font-semibold transition-colors duration-200 hover:bg-[#e3edd2] active:scale-95 aria-[pressed=true]:bg-[#262262] aria-[pressed=true]:text-white"
+                        >
+                            All (3)
+                        </button>
+                        <button
+                            type="button"
+                            data-project-filter="design"
+                            aria-pressed="false"
+                            class="rounded-full border border-[#262262] px-5 py-2 text-sm font-semibold transition-colors duration-200 hover:bg-[#e3edd2] active:scale-95 aria-[pressed=true]:bg-[#262262] aria-[pressed=true]:text-white"
+                        >
+                            Design
+                        </button>
+                        <button
+                            type="button"
+                            data-project-filter="programming"
+                            aria-pressed="false"
+                            class="rounded-full border border-[#262262] px-5 py-2 text-sm font-semibold transition-colors duration-200 hover:bg-[#e3edd2] active:scale-95 aria-[pressed=true]:bg-[#262262] aria-[pressed=true]:text-white"
+                        >
+                            Programming
+                        </button>
+                        <button
+                            type="button"
+                            data-project-filter="webdev"
+                            aria-pressed="false"
+                            class="rounded-full border border-[#262262] px-5 py-2 text-sm font-semibold transition-colors duration-200 hover:bg-[#e3edd2] active:scale-95 aria-[pressed=true]:bg-[#262262] aria-[pressed=true]:text-white"
+                        >
+                            Web Dev
+                        </button>
+                    </div>
+
+                    <!-- Portfolio Grid -->
+                    <div class="mt-10 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+                        <!-- Project 1: Design (with image slot) -->
+                        <article
+                            data-project-card
+                            data-category="design"
+                            class="group flex flex-col overflow-hidden rounded-3xl border border-neutral-200 bg-white shadow-md transition-[transform,box-shadow,border-color] duration-300 ease-out hover:-translate-y-1.5 hover:border-[#7ec22f] hover:shadow-xl"
+                        >
+                            <div
+                                class="relative aspect-[4/3] w-full overflow-hidden bg-gradient-to-br from-amber-500 via-orange-500 to-rose-600"
+                            >
+                                <!-- Fallback illustration when poster image is not yet placed -->
+                                <div
+                                    class="absolute inset-0 flex flex-col items-center justify-center p-6 text-center text-white"
+                                >
+                                    <svg
+                                        class="h-12 w-12 text-white/80"
+                                        viewBox="0 0 24 24"
+                                        fill="none"
+                                        stroke="currentColor"
+                                        stroke-width="1.5"
+                                        stroke-linecap="round"
+                                        stroke-linejoin="round"
+                                        aria-hidden="true"
+                                    >
+                                        <rect x="3" y="4" width="18" height="16" rx="3" />
+                                        <circle cx="8.5" cy="9.5" r="1.5" />
+                                        <path d="M21 15l-5-5L5 20" />
+                                    </svg>
+                                    <p class="mt-3 font-['Archivo'] text-lg font-bold italic uppercase tracking-wide">
+                                        ICCC Recap Cover
+                                    </p>
+                                    <p class="mt-1 text-xs text-white/85">
+                                        Place poster at images/freepage/iccc-poster.jpg
+                                    </p>
+                                </div>
+                                <img
+                                    src="images/freepage/iccc-poster.png"
+                                    alt="ICCC Recap Cover Design for UNAI Student Choir"
+                                    loading="lazy"
+                                    decoding="async"
+                                    class="relative h-full w-full object-cover transition-transform duration-500 ease-out group-hover:scale-105"
+                                    onerror="this.remove()"
+                                />
+                                <span
+                                    class="absolute left-4 top-4 rounded-full bg-white/95 px-3 py-1 text-xs font-bold uppercase text-[#262262] shadow"
+                                >
+                                    Design
+                                </span>
+                            </div>
+                            <div class="flex flex-1 flex-col p-6">
+                                <p class="text-xs font-bold uppercase tracking-wider text-[#7ec22f]">
+                                    Organization Poster • PSM UNAI
+                                </p>
+                                <h3 class="mt-2 font-['Archivo'] text-xl font-bold leading-snug">
+                                    ICCC Recap Cover Design — UNAI Student Choir
+                                </h3>
+                                <p class="mt-3 text-sm leading-relaxed text-neutral-600">
+                                    Dynamic social media cover highlighting UNAI Student Choir's
+                                    performance at the Indonesia Choral Conductors Club (ICCC)
+                                    Conference using an isometric collage and bold typography.
+                                </p>
+                                <div class="mt-5 flex flex-wrap gap-2">
+                                    <span class="rounded-full bg-[#f5f5f5] px-3 py-1 text-xs font-semibold">
+                                        Canva
+                                    </span>
+                                    <span class="rounded-full bg-[#f5f5f5] px-3 py-1 text-xs font-semibold">
+                                        Figma
+                                    </span>
+                                    <span class="rounded-full bg-[#f5f5f5] px-3 py-1 text-xs font-semibold">
+                                        Isometric Collage
+                                    </span>
+                                </div>
+                                <button
+                                    type="button"
+                                    data-open-project="iccc"
+                                    class="mt-6 w-full rounded-full bg-[#262262] px-5 py-2.5 font-['Archivo'] text-sm font-semibold text-white transition duration-300 ease-out hover:bg-[#7ec22f] active:scale-95"
+                                >
+                                    View Project Details
+                                </button>
+                            </div>
+                        </article>
+
+                        <!-- Project 2: Programming (Java SOLID Refactoring) -->
+                        <article
+                            data-project-card
+                            data-category="programming"
+                            class="group flex flex-col overflow-hidden rounded-3xl border border-neutral-200 bg-white shadow-md transition-[transform,box-shadow,border-color] duration-300 ease-out hover:-translate-y-1.5 hover:border-[#7ec22f] hover:shadow-xl"
+                        >
+                            <div
+                                class="relative flex aspect-[4/3] w-full flex-col justify-between overflow-hidden bg-[#1e1b4b] p-5 text-white"
+                            >
+                                <div class="flex items-center justify-between">
+                                    <span
+                                        class="rounded-full bg-white/95 px-3 py-1 text-xs font-bold uppercase text-[#262262]"
+                                    >
+                                        Programming
+                                    </span>
+                                    <span class="font-mono text-xs text-emerald-300">
+                                        Java OOP • SOLID
+                                    </span>
+                                </div>
+                                <div
+                                    class="my-auto rounded-2xl border border-white/15 bg-black/30 p-4 font-mono text-xs leading-relaxed text-sky-100 transition-transform duration-300 group-hover:scale-[1.02]"
+                                >
+                                    <p class="text-[#7ec22f]">// Clean Architecture</p>
+                                    <p>interface Discountable { ... }</p>
+                                    <p>class CheckoutService {</p>
+                                    <p class="pl-4">private final PaymentGateway gw;</p>
+                                    <p class="pl-4">// Constructor DI</p>
+                                    <p>}</p>
+                                </div>
+                                <div class="flex gap-1.5 text-[11px] font-bold">
+                                    <span class="rounded bg-white/15 px-2 py-0.5">S</span>
+                                    <span class="rounded bg-white/15 px-2 py-0.5">O</span>
+                                    <span class="rounded bg-white/15 px-2 py-0.5">L</span>
+                                    <span class="rounded bg-white/15 px-2 py-0.5">I</span>
+                                    <span class="rounded bg-white/15 px-2 py-0.5">D</span>
+                                </div>
+                            </div>
+                            <div class="flex flex-1 flex-col p-6">
+                                <p class="text-xs font-bold uppercase tracking-wider text-[#7ec22f]">
+                                    Coursework • Object-Oriented Design
+                                </p>
+                                <h3 class="mt-2 font-['Archivo'] text-xl font-bold leading-snug">
+                                    Bookstore POS Refactoring — SOLID Principles in Java
+                                </h3>
+                                <p class="mt-3 text-sm leading-relaxed text-neutral-600">
+                                    Refactored a tightly coupled monolithic Java checkout system
+                                    into a clean OOP architecture adhering to all five SOLID
+                                    principles with Dependency Injection and full output parity.
+                                </p>
+                                <div class="mt-5 flex flex-wrap gap-2">
+                                    <span class="rounded-full bg-[#f5f5f5] px-3 py-1 text-xs font-semibold">
+                                        Java
+                                    </span>
+                                    <span class="rounded-full bg-[#f5f5f5] px-3 py-1 text-xs font-semibold">
+                                        SOLID
+                                    </span>
+                                    <span class="rounded-full bg-[#f5f5f5] px-3 py-1 text-xs font-semibold">
+                                        Dependency Injection
+                                    </span>
+                                </div>
+                                <button
+                                    type="button"
+                                    data-open-project="pos"
+                                    class="mt-6 w-full rounded-full bg-[#262262] px-5 py-2.5 font-['Archivo'] text-sm font-semibold text-white transition duration-300 ease-out hover:bg-[#7ec22f] active:scale-95"
+                                >
+                                    View Project Details
+                                </button>
+                            </div>
+                        </article>
+
+                        <!-- Project 3: Web Dev (This Website) -->
+                        <article
+                            data-project-card
+                            data-category="webdev"
+                            class="group flex flex-col overflow-hidden rounded-3xl border border-neutral-200 bg-white shadow-md transition-[transform,box-shadow,border-color] duration-300 ease-out hover:-translate-y-1.5 hover:border-[#7ec22f] hover:shadow-xl"
+                        >
+                            <div
+                                class="relative flex aspect-[4/3] w-full flex-col justify-between overflow-hidden bg-gradient-to-br from-[#262262] via-[#312d7c] to-[#21b3b1] p-5 text-white"
+                            >
+                                <div class="flex items-center justify-between">
+                                    <span
+                                        class="rounded-full bg-white/95 px-3 py-1 text-xs font-bold uppercase text-[#262262]"
+                                    >
+                                        Web Dev
+                                    </span>
+                                    <span class="text-xs font-semibold text-[#e3edd2]">
+                                        5-Page Responsive App
+                                    </span>
+                                </div>
+                                <div
+                                    class="my-auto rounded-2xl border border-white/20 bg-white/10 p-4 backdrop-blur-xs transition-transform duration-300 group-hover:scale-[1.02]"
+                                >
+                                    <div class="mb-3 flex items-center gap-1.5">
+                                        <span class="h-2.5 w-2.5 rounded-full bg-rose-400"></span>
+                                        <span class="h-2.5 w-2.5 rounded-full bg-amber-300"></span>
+                                        <span class="h-2.5 w-2.5 rounded-full bg-emerald-400"></span>
+                                    </div>
+                                    <div class="grid grid-cols-3 gap-2 text-center text-[11px] font-bold">
+                                        <div class="rounded-lg bg-white/20 py-2">Home</div>
+                                        <div class="rounded-lg bg-white/20 py-2">Biodata</div>
+                                        <div class="rounded-lg bg-white/20 py-2">Contact</div>
+                                        <div class="rounded-lg bg-white/20 py-2">Posts API</div>
+                                        <div class="col-span-2 rounded-lg bg-[#7ec22f] py-2">
+                                            Free Page
+                                        </div>
+                                    </div>
+                                </div>
+                                <p class="text-xs text-white/85">
+                                    Mobile-first • 360px to Desktop
+                                </p>
+                            </div>
+                            <div class="flex flex-1 flex-col p-6">
+                                <p class="text-xs font-bold uppercase tracking-wider text-[#7ec22f]">
+                                    Final Project • Web Programming
+                                </p>
+                                <h3 class="mt-2 font-['Archivo'] text-xl font-bold leading-snug">
+                                    Tripatra Multi-Page Corporate Website Clone
+                                </h3>
+                                <p class="mt-3 text-sm leading-relaxed text-neutral-600">
+                                    Built a 5-page responsive web project recreating the Tripatra
+                                    homepage with Tailwind CSS, interactive carousels, JS form
+                                    validation, REST API fetching, and this portfolio page.
+                                </p>
+                                <div class="mt-5 flex flex-wrap gap-2">
+                                    <span class="rounded-full bg-[#f5f5f5] px-3 py-1 text-xs font-semibold">
+                                        HTML5
+                                    </span>
+                                    <span class="rounded-full bg-[#f5f5f5] px-3 py-1 text-xs font-semibold">
+                                        Tailwind CSS
+                                    </span>
+                                    <span class="rounded-full bg-[#f5f5f5] px-3 py-1 text-xs font-semibold">
+                                        JavaScript
+                                    </span>
+                                </div>
+                                <button
+                                    type="button"
+                                    data-open-project="web"
+                                    class="mt-6 w-full rounded-full bg-[#262262] px-5 py-2.5 font-['Archivo'] text-sm font-semibold text-white transition duration-300 ease-out hover:bg-[#7ec22f] active:scale-95"
+                                >
+                                    View Project Details
+                                </button>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 2. TECH STACK & TOOLS -->
+            <section id="techstack" class="bg-[#f5f5f5] px-5 py-16 lg:px-20 lg:py-24">
+                <div class="mx-auto max-w-6xl">
+                    <h2
+                        class="text-center font-['Archivo'] text-3xl font-bold uppercase lg:text-4xl"
+                    >
+                        Tech Stack &amp; Tools
+                    </h2>
+                    <p class="mt-3 text-center text-neutral-600">
+                        Technologies, languages, and tools I work with across development and design.
+                    </p>
+
+                    <div
+                        class="mt-8 flex flex-wrap justify-center gap-2"
+                        role="group"
+                        aria-label="Filter tech stack"
+                    >
+                        <button
+                            type="button"
+                            data-stack-filter="all"
+                            aria-pressed="true"
+                            class="rounded-full border border-[#262262] px-5 py-2 text-sm font-semibold transition-colors duration-200 hover:bg-[#e3edd2] active:scale-95 aria-[pressed=true]:bg-[#262262] aria-[pressed=true]:text-white"
+                        >
+                            All
+                        </button>
+                        <button
+                            type="button"
+                            data-stack-filter="web"
+                            aria-pressed="false"
+                            class="rounded-full border border-[#262262] px-5 py-2 text-sm font-semibold transition-colors duration-200 hover:bg-[#e3edd2] active:scale-95 aria-[pressed=true]:bg-[#262262] aria-[pressed=true]:text-white"
+                        >
+                            Web Frontend
+                        </button>
+                        <button
+                            type="button"
+                            data-stack-filter="lang"
+                            aria-pressed="false"
+                            class="rounded-full border border-[#262262] px-5 py-2 text-sm font-semibold transition-colors duration-200 hover:bg-[#e3edd2] active:scale-95 aria-[pressed=true]:bg-[#262262] aria-[pressed=true]:text-white"
+                        >
+                            Languages
+                        </button>
+                        <button
+                            type="button"
+                            data-stack-filter="tools"
+                            aria-pressed="false"
+                            class="rounded-full border border-[#262262] px-5 py-2 text-sm font-semibold transition-colors duration-200 hover:bg-[#e3edd2] active:scale-95 aria-[pressed=true]:bg-[#262262] aria-[pressed=true]:text-white"
+                        >
+                            Design &amp; Workflow
+                        </button>
+                    </div>
+
+                    <ul class="mt-10 grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-5">
+                        <li
+                            data-stack-card="web"
+                            class="rounded-2xl border border-neutral-200 bg-white p-5 text-center transition-[transform,border-color,background-color] duration-300 hover:-translate-y-1 hover:border-[#7ec22f] hover:bg-[#e3edd2]"
+                        >
+                            <p class="font-['Archivo'] text-lg font-bold">HTML5</p>
+                            <p class="mt-1 text-xs font-semibold text-neutral-500">Semantic Markup</p>
+                        </li>
+                        <li
+                            data-stack-card="web"
+                            class="rounded-2xl border border-neutral-200 bg-white p-5 text-center transition-[transform,border-color,background-color] duration-300 hover:-translate-y-1 hover:border-[#7ec22f] hover:bg-[#e3edd2]"
+                        >
+                            <p class="font-['Archivo'] text-lg font-bold">CSS3</p>
+                            <p class="mt-1 text-xs font-semibold text-neutral-500">Responsive Layout</p>
+                        </li>
+                        <li
+                            data-stack-card="web"
+                            class="rounded-2xl border border-neutral-200 bg-white p-5 text-center transition-[transform,border-color,background-color] duration-300 hover:-translate-y-1 hover:border-[#7ec22f] hover:bg-[#e3edd2]"
+                        >
+                            <p class="font-['Archivo'] text-lg font-bold">Tailwind CSS</p>
+                            <p class="mt-1 text-xs font-semibold text-neutral-500">Utility-First UI</p>
+                        </li>
+                        <li
+                            data-stack-card="web"
+                            class="rounded-2xl border border-neutral-200 bg-white p-5 text-center transition-[transform,border-color,background-color] duration-300 hover:-translate-y-1 hover:border-[#7ec22f] hover:bg-[#e3edd2]"
+                        >
+                            <p class="font-['Archivo'] text-lg font-bold">JavaScript</p>
+                            <p class="mt-1 text-xs font-semibold text-neutral-500">DOM &amp; Fetch API</p>
+                        </li>
+                        <li
+                            data-stack-card="lang"
+                            class="rounded-2xl border border-neutral-200 bg-white p-5 text-center transition-[transform,border-color,background-color] duration-300 hover:-translate-y-1 hover:border-[#7ec22f] hover:bg-[#e3edd2]"
+                        >
+                            <p class="font-['Archivo'] text-lg font-bold">Java</p>
+                            <p class="mt-1 text-xs font-semibold text-neutral-500">OOP &amp; SOLID</p>
+                        </li>
+                        <li
+                            data-stack-card="lang"
+                            class="rounded-2xl border border-neutral-200 bg-white p-5 text-center transition-[transform,border-color,background-color] duration-300 hover:-translate-y-1 hover:border-[#7ec22f] hover:bg-[#e3edd2]"
+                        >
+                            <p class="font-['Archivo'] text-lg font-bold">Python</p>
+                            <p class="mt-1 text-xs font-semibold text-neutral-500">Scripting &amp; Logic</p>
+                        </li>
+                        <li
+                            data-stack-card="lang"
+                            class="rounded-2xl border border-neutral-200 bg-white p-5 text-center transition-[transform,border-color,background-color] duration-300 hover:-translate-y-1 hover:border-[#7ec22f] hover:bg-[#e3edd2]"
+                        >
+                            <p class="font-['Archivo'] text-lg font-bold">C++</p>
+                            <p class="mt-1 text-xs font-semibold text-neutral-500">Core Programming</p>
+                        </li>
+                        <li
+                            data-stack-card="tools"
+                            class="rounded-2xl border border-neutral-200 bg-white p-5 text-center transition-[transform,border-color,background-color] duration-300 hover:-translate-y-1 hover:border-[#7ec22f] hover:bg-[#e3edd2]"
+                        >
+                            <p class="font-['Archivo'] text-lg font-bold">GitHub</p>
+                            <p class="mt-1 text-xs font-semibold text-neutral-500">Version Control</p>
+                        </li>
+                        <li
+                            data-stack-card="tools"
+                            class="rounded-2xl border border-neutral-200 bg-white p-5 text-center transition-[transform,border-color,background-color] duration-300 hover:-translate-y-1 hover:border-[#7ec22f] hover:bg-[#e3edd2]"
+                        >
+                            <p class="font-['Archivo'] text-lg font-bold">Figma</p>
+                            <p class="mt-1 text-xs font-semibold text-neutral-500">UI/UX Prototyping</p>
+                        </li>
+                        <li
+                            data-stack-card="tools"
+                            class="rounded-2xl border border-neutral-200 bg-white p-5 text-center transition-[transform,border-color,background-color] duration-300 hover:-translate-y-1 hover:border-[#7ec22f] hover:bg-[#e3edd2]"
+                        >
+                            <p class="font-['Archivo'] text-lg font-bold">VS Code &amp; Canva</p>
+                            <p class="mt-1 text-xs font-semibold text-neutral-500">IDE &amp; Visual Design</p>
+                        </li>
+                    </ul>
+                </div>
+            </section>
+
+            <!-- 3. LEARNING ROADMAP (SOFTWARE DEV + CYBERSECURITY) -->
+            <section
+                id="roadmap"
+                class="bg-gradient-to-b from-white via-sky-50 to-emerald-50 px-5 py-16 lg:px-20 lg:py-24"
+            >
+                <div class="mx-auto max-w-5xl">
+                    <h2
+                        class="text-center font-['Archivo'] text-3xl font-bold uppercase lg:text-4xl"
+                    >
+                        Learning Roadmap
+                    </h2>
+                    <p class="mx-auto mt-3 max-w-2xl text-center text-neutral-600">
+                        Growing as a software developer while building a strong foundation in
+                        cybersecurity. Select a stage below to inspect my focus areas.
+                    </p>
+
+                    <!-- Interactive Stage Selector -->
+                    <div
+                        class="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-4"
+                        role="tablist"
+                        aria-label="Learning roadmap stages"
+                    >
+                        <button
+                            type="button"
+                            role="tab"
+                            data-roadmap-btn="0"
+                            aria-selected="true"
+                            class="rounded-2xl border-2 border-neutral-200 bg-white p-5 text-left transition-[transform,border-color,background-color,box-shadow] duration-200 hover:-translate-y-1 hover:border-[#7ec22f] aria-[selected=true]:border-[#262262] aria-[selected=true]:bg-[#262262] aria-[selected=true]:text-white aria-[selected=true]:shadow-lg"
+                        >
+                            <span class="text-xs font-bold uppercase tracking-wider opacity-75">
+                                Phase 01 • Foundation
+                            </span>
+                            <p class="mt-1 font-['Archivo'] text-lg font-bold">
+                                Core Programming &amp; Web
+                            </p>
+                        </button>
+                        <button
+                            type="button"
+                            role="tab"
+                            data-roadmap-btn="1"
+                            aria-selected="false"
+                            class="rounded-2xl border-2 border-neutral-200 bg-white p-5 text-left transition-[transform,border-color,background-color,box-shadow] duration-200 hover:-translate-y-1 hover:border-[#7ec22f] aria-[selected=true]:border-[#262262] aria-[selected=true]:bg-[#262262] aria-[selected=true]:text-white aria-[selected=true]:shadow-lg"
+                        >
+                            <span class="text-xs font-bold uppercase tracking-wider opacity-75">
+                                Phase 02 • Current
+                            </span>
+                            <p class="mt-1 font-['Archivo'] text-lg font-bold">
+                                Software Architecture
+                            </p>
+                        </button>
+                        <button
+                            type="button"
+                            role="tab"
+                            data-roadmap-btn="2"
+                            aria-selected="false"
+                            class="rounded-2xl border-2 border-neutral-200 bg-white p-5 text-left transition-[transform,border-color,background-color,box-shadow] duration-200 hover:-translate-y-1 hover:border-[#7ec22f] aria-[selected=true]:border-[#262262] aria-[selected=true]:bg-[#262262] aria-[selected=true]:text-white aria-[selected=true]:shadow-lg"
+                        >
+                            <span class="text-xs font-bold uppercase tracking-wider opacity-75">
+                                Phase 03 • Exploring
+                            </span>
+                            <p class="mt-1 font-['Archivo'] text-lg font-bold">
+                                Cybersecurity Basics
+                            </p>
+                        </button>
+                        <button
+                            type="button"
+                            role="tab"
+                            data-roadmap-btn="3"
+                            aria-selected="false"
+                            class="rounded-2xl border-2 border-neutral-200 bg-white p-5 text-left transition-[transform,border-color,background-color,box-shadow] duration-200 hover:-translate-y-1 hover:border-[#7ec22f] aria-[selected=true]:border-[#262262] aria-[selected=true]:bg-[#262262] aria-[selected=true]:text-white aria-[selected=true]:shadow-lg"
+                        >
+                            <span class="text-xs font-bold uppercase tracking-wider opacity-75">
+                                Phase 04 • Long-Term
+                            </span>
+                            <p class="mt-1 font-['Archivo'] text-lg font-bold">
+                                Secure Software Dev
+                            </p>
+                        </button>
+                    </div>
+
+                    <!-- Stage Detail Panel -->
+                    <article
+                        id="roadmapPanel"
+                        role="tabpanel"
+                        aria-live="polite"
+                        class="mt-6 rounded-3xl border border-neutral-200 bg-white p-6 shadow-xl sm:p-10"
+                    >
+                        <div class="flex flex-wrap items-center justify-between gap-3">
+                            <span
+                                id="roadmapBadge"
+                                class="rounded-full bg-[#7ec22f] px-4 py-1 text-xs font-bold uppercase text-white"
+                            ></span>
+                            <span
+                                id="roadmapTrack"
+                                class="text-xs font-bold uppercase tracking-wider text-neutral-500"
+                            ></span>
+                        </div>
+                        <h3
+                            id="roadmapTitle"
+                            class="mt-4 font-['Archivo'] text-2xl font-bold sm:text-3xl"
+                        ></h3>
+                        <p
+                            id="roadmapSummary"
+                            class="mt-3 text-base leading-relaxed text-neutral-700"
+                        ></p>
+                        <ul
+                            id="roadmapGoals"
+                            class="mt-6 grid gap-3 sm:grid-cols-2"
+                        ></ul>
+                    </article>
+                </div>
+            </section>
+        </main>
+
+        <!-- PROJECT DETAIL MODAL -->
+        <div
+            id="projectModal"
+            role="dialog"
+            aria-modal="true"
+            aria-labelledby="modalTitle"
+            class="fixed inset-0 z-[60] hidden items-center justify-center bg-black/60 p-4 backdrop-blur-xs"
+        >
+            <div
+                class="relative max-h-[90vh] w-full max-w-2xl overflow-y-auto rounded-3xl bg-white p-6 shadow-2xl sm:p-8"
+            >
+                <button
+                    id="modalClose"
+                    type="button"
+                    aria-label="Close project details"
+                    class="absolute right-5 top-5 grid h-10 w-10 place-items-center rounded-full bg-[#f5f5f5] text-[#262262] transition duration-200 hover:bg-[#262262] hover:text-white active:scale-95"
+                >
+                    ✕
+                </button>
+                <p
+                    id="modalTag"
+                    class="pr-12 text-xs font-bold uppercase tracking-wider text-[#7ec22f]"
+                ></p>
+                <h3
+                    id="modalTitle"
+                    class="mt-2 pr-10 font-['Archivo'] text-2xl font-bold text-[#262262] sm:text-3xl"
+                ></h3>
+                <div id="modalMedia" class="mt-5 hidden overflow-hidden rounded-2xl bg-neutral-100">
+                    <img
+                        id="modalImage"
+                        src=""
+                        alt=""
+                        class="max-h-72 w-full object-contain"
+                    />
+                </div>
+                <p
+                    id="modalDescription"
+                    class="mt-5 text-base leading-relaxed text-neutral-700"
+                ></p>
+                <div class="mt-6 border-t border-neutral-200 pt-5">
+                    <p class="text-xs font-bold uppercase tracking-wider text-neutral-500">
+                        Key Highlights
+                    </p>
+                    <ul
+                        id="modalHighlights"
+                        class="mt-3 list-disc space-y-1.5 pl-5 text-sm font-medium text-neutral-700"
+                    ></ul>
+                </div>
+                <div id="modalStack" class="mt-6 flex flex-wrap gap-2"></div>
+            </div>
+        </div>
+
+        <!-- FOOTER (same layout as homepage) -->
+        <footer class="lg:mr-[100px]">
+            <div
+                class="grid gap-10 bg-[#e3edd2] px-5 py-12 lg:grid-cols-[1.1fr_1fr_1fr] lg:px-20"
+            >
+                <div>
+                    <img
+                        src="images/logo/tripatra-logo 1.png"
+                        alt="Tripatra logo"
+                        loading="lazy"
+                        decoding="async"
+                        class="h-28 w-auto"
+                    />
+                    <p class="mt-3 font-['Archivo'] text-lg font-semibold">
+                        PT Tripatra Engineers and Constructors
+                    </p>
+                    <address class="mt-4 not-italic leading-relaxed">
+                        Indy Bintaro Office Park, Building A.<br />
+                        Jl. Boulevard Bintaro Jaya Blok B7/A6<br />
+                        Sektor VII, CBD Bintaro Jaya<br />
+                        South Tangerang 15224 – Indonesia
+                    </address>
+                </div>
+                <nav aria-label="Footer navigation">
+                    <h2 class="font-['Archivo'] text-lg font-semibold">Pages</h2>
+                    <ul class="mt-4 space-y-3">
+                        <li>
+                            <a
+                                href="index.html"
+                                class="inline-block transition-transform duration-200 hover:translate-x-1 hover:underline"
+                            >
+                                Home
+                            </a>
+                        </li>
+                        <li>
+                            <a
+                                href="biodata.html"
+                                class="inline-block transition-transform duration-200 hover:translate-x-1 hover:underline"
+                            >
+                                Biodata
+                            </a>
+                        </li>
+                        <li>
+                            <a
+                                href="contact_us.html"
+                                class="inline-block transition-transform duration-200 hover:translate-x-1 hover:underline"
+                            >
+                                Contact Us
+                            </a>
+                        </li>
+                        <li>
+                            <a
+                                href="posts.html"
+                                class="inline-block transition-transform duration-200 hover:translate-x-1 hover:underline"
+                            >
+                                Posts
+                            </a>
+                        </li>
+                        <li>
+                            <a
+                                href="freepage.html"
+                                class="inline-block transition-transform duration-200 hover:translate-x-1 hover:underline"
+                            >
+                                Free Page
+                            </a>
+                        </li>
+                        <li>
+                            <a
+                                href="https://fti.unai.edu"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                class="inline-block transition-transform duration-200 hover:translate-x-1 hover:underline"
+                            >
+                                FTI UNAI
+                            </a>
+                        </li>
+                        <li>
+                            <a
+                                href="https://www.unai.edu"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                class="inline-block transition-transform duration-200 hover:translate-x-1 hover:underline"
+                            >
+                                UNAI Website
+                            </a>
+                        </li>
+                    </ul>
+                </nav>
+                <div class="flex flex-wrap items-end gap-4 lg:justify-end">
+                    <img
+                        src="images/certifications/bsi.png"
+                        alt="BSI certified ISO 9001, ISO 14001, ISO 45001, ISO 37001 and PAS 99"
+                        loading="lazy"
+                        decoding="async"
+                        class="h-24 w-auto"
+                    />
+                    <img
+                        src="images/certifications/hrasia.png"
+                        alt="HR Asia Best Companies to Work for in Asia 2025"
+                        loading="lazy"
+                        decoding="async"
+                        class="h-24 w-auto"
+                    />
+                </div>
+            </div>
+            <p class="bg-[#7ec22f] px-5 py-4 text-sm lg:px-20">
+                © Hak Cipta TRIPATRA.com
+            </p>
+        </footer>
+
+        <script>
+            const $ = (s) => document.querySelector(s);
+
+            /* Menu overlay + live page search */
+            const menu = $("#menu");
+            const menuBtn = $("#menuBtn");
+            const searchInput = $("#q");
+            const menuItems = [...document.querySelectorAll("#menuList li")];
+            const menuEmpty = $("#menuEmpty");
+
+            function filterMenu(term) {
+                const q = term.trim().toLowerCase();
+                let visibleCount = 0;
+                menuItems.forEach((item) => {
+                    const match = item.textContent.toLowerCase().includes(q);
+                    item.classList.toggle("hidden", !match);
+                    if (match) visibleCount++;
+                });
+                menuEmpty.classList.toggle("hidden", visibleCount > 0);
+            }
+
+            function setMenu(open) {
+                menu.classList.toggle("translate-x-full", !open);
+                menu.classList.toggle("invisible", !open);
+                menuBtn.setAttribute("aria-expanded", open);
+                if (!open) {
+                    searchInput.value = "";
+                    filterMenu("");
+                }
+                (open ? searchInput : menuBtn).focus();
+            }
+
+            searchInput.addEventListener("input", () => filterMenu(searchInput.value));
+            menuBtn.onclick = () => setMenu(true);
+            $("#menuClose").onclick = () => setMenu(false);
+
+            /* Smart Back To Top button */
+            const backToTop = $("#backToTop");
+            let lastShowTop = null;
+
+            function updateBackToTop() {
+                const showTop = window.scrollY > 300;
+                if (showTop === lastShowTop) return;
+                lastShowTop = showTop;
+                backToTop.classList.toggle("opacity-0", !showTop);
+                backToTop.classList.toggle("pointer-events-none", !showTop);
+                backToTop.classList.toggle("translate-y-2", !showTop);
+                backToTop.classList.toggle("opacity-100", showTop);
+                backToTop.classList.toggle("translate-y-0", showTop);
+            }
+            window.addEventListener("scroll", updateBackToTop, { passive: true });
+            updateBackToTop();
+
+            /* Portfolio Category Filter */
+            const projectBtns = [...document.querySelectorAll("[data-project-filter]")];
+            const projectCards = [...document.querySelectorAll("[data-project-card]")];
+
+            projectBtns.forEach((btn) => {
+                btn.addEventListener("click", () => {
+                    const cat = btn.dataset.projectFilter;
+                    projectBtns.forEach((b) =>
+                        b.setAttribute("aria-pressed", String(b === btn))
+                    );
+                    projectCards.forEach((card) => {
+                        const visible = cat === "all" || card.dataset.category === cat;
+                        card.classList.toggle("hidden", !visible);
+                    });
+                });
+            });
+
+            /* Project Detail Modal */
+            const projectDetails = {
+                iccc: {
+                    tag: "Design • Organization Poster (PSM UNAI)",
+                    title: "ICCC Recap Cover Design — UNAI Student Choir",
+                    image: "images/freepage/iccc-poster.jpg",
+                    desc: "Designed a dynamic social media cover highlighting the UNAI Student Choir's performance at the Indonesia Choral Conductors Club (ICCC) Conference. The layout features an isometric photo collage to showcase multiple stage moments in a single frame, paired with bold italicized typography and a vibrant warm-toned background.",
+                    highlights: [
+                        "Built an isometric multi-photo collage capturing multiple stage moments in one cohesive frame.",
+                        "Paired bold italicized display typography with high-contrast warm tones for social media visibility.",
+                        "Created specifically for Paduan Suara Mahasiswa (PSM) UNAI conference recap publication."
+                    ],
+                    stack: ["Canva", "Figma", "Poster Design", "Isometric Layout"]
+                },
+                pos: {
+                    tag: "Programming • Coursework (Java OOP)",
+                    title: "Bookstore POS Refactoring — SOLID Principles in Java",
+                    image: "",
+                    desc: "Refactored a tightly coupled, monolithic Java bookstore checkout system into a clean, maintainable object-oriented architecture adhering to all five SOLID principles. Eliminated conditional type-checking (switch/if), segregated product capability interfaces, and implemented constructor-based Dependency Injection while preserving 100% behavioral and output parity.",
+                    highlights: [
+                        "Applied Single Responsibility, Open/Closed, Liskov Substitution, Interface Segregation, and Dependency Inversion.",
+                        "Replaced brittle switch/if type checks with polymorphic abstractions and capability interfaces.",
+                        "Implemented constructor-based Dependency Injection with 100% behavioral and output parity."
+                    ],
+                    stack: ["Java", "OOP", "SOLID Principles", "Dependency Injection", "VS Code"]
+                },
+                web: {
+                    tag: "Web Dev • Final Project",
+                    title: "Tripatra Multi-Page Corporate Website Clone",
+                    image: "",
+                    desc: "Recreated the PT Tripatra Engineers and Constructors homepage using a mobile-first Tailwind CSS approach and expanded it into a cohesive 5-page web application featuring interactive components, JavaScript form validation, REST API integration via Fetch API, and this personal portfolio.",
+                    highlights: [
+                        "Responsive mobile-first layout tested for 360–390px smartphones, tablets, and desktops.",
+                        "Interactive hero slider, clickable SVG lifecycle ring, coverflow sector cards, and form validation.",
+                        "Dynamic REST API integration on Posts page and consistent navigation across all five pages."
+                    ],
+                    stack: ["HTML5", "CSS3", "Tailwind CSS", "JavaScript", "GitHub"]
+                }
+            };
+
+            const modal = $("#projectModal");
+            const modalMedia = $("#modalMedia");
+            const modalImage = $("#modalImage");
+            let lastTrigger = null;
+
+            function openProjectModal(key, trigger) {
+                const item = projectDetails[key];
+                if (!item) return;
+                lastTrigger = trigger;
+                $("#modalTag").textContent = item.tag;
+                $("#modalTitle").textContent = item.title;
+                $("#modalDescription").textContent = item.desc;
+                $("#modalHighlights").innerHTML = item.highlights
+                    .map((h) => `<li>${h}</li>`)
+                    .join("");
+                $("#modalStack").innerHTML = item.stack
+                    .map(
+                        (s) =>
+                            `<span class="rounded-full bg-[#e3edd2] px-3 py-1 text-xs font-bold text-[#262262]">${s}</span>`
+                    )
+                    .join("");
+
+                if (item.image) {
+                    modalImage.src = item.image;
+                    modalImage.alt = item.title;
+                    modalMedia.classList.remove("hidden");
+                    modalImage.onerror = () => modalMedia.classList.add("hidden");
+                } else {
+                    modalMedia.classList.add("hidden");
+                    modalImage.removeAttribute("src");
+                }
+
+                modal.classList.remove("hidden");
+                modal.classList.add("flex");
+                $("#modalClose").focus();
+            }
+
+            function closeProjectModal() {
+                modal.classList.add("hidden");
+                modal.classList.remove("flex");
+                if (lastTrigger) lastTrigger.focus();
+            }
+
+            document.querySelectorAll("[data-open-project]").forEach((btn) => {
+                btn.addEventListener("click", () =>
+                    openProjectModal(btn.dataset.openProject, btn)
+                );
+            });
+            $("#modalClose").addEventListener("click", closeProjectModal);
+            modal.addEventListener("click", (e) => {
+                if (e.target === modal) closeProjectModal();
+            });
+
+            document.addEventListener("keydown", (e) => {
+                if (e.key === "Escape") {
+                    if (!modal.classList.contains("hidden")) {
+                        closeProjectModal();
+                    } else if (menuBtn.getAttribute("aria-expanded") === "true") {
+                        setMenu(false);
+                    }
+                }
+            });
+
+            /* Tech Stack Filter */
+            const stackBtns = [...document.querySelectorAll("[data-stack-filter]")];
+            const stackCards = [...document.querySelectorAll("[data-stack-card]")];
+
+            stackBtns.forEach((btn) => {
+                btn.addEventListener("click", () => {
+                    const target = btn.dataset.stackFilter;
+                    stackBtns.forEach((b) =>
+                        b.setAttribute("aria-pressed", String(b === btn))
+                    );
+                    stackCards.forEach((card) => {
+                        const visible =
+                            target === "all" || card.dataset.stackCard === target;
+                        card.classList.toggle("hidden", !visible);
+                    });
+                });
+            });
+
+            /* Interactive Learning Roadmap */
+            const roadmapStages = [
+                {
+                    badge: "Completed Foundation",
+                    track: "FTI UNAI • Year 1–2",
+                    title: "Core Programming & Responsive Web",
+                    summary:
+                        "Built a solid base in programming logic, semantic markup, responsive styling with Tailwind CSS, and visual communication tools.",
+                    goals: [
+                        "Mastered HTML5, CSS3, and mobile-first Tailwind CSS layouts.",
+                        "Practiced foundational algorithms and logic with Python and C++.",
+                        "Built interactive DOM scripts and REST API consumption in JavaScript.",
+                        "Created UI mockups and organization media assets using Figma and Canva."
+                    ]
+                },
+                {
+                    badge: "In Progress",
+                    track: "Software Engineering Focus",
+                    title: "Clean Software Architecture & Collaboration",
+                    summary:
+                        "Deepening software development skills through object-oriented design, clean code refactoring, and modern Git/GitHub workflows.",
+                    goals: [
+                        "Applying SOLID principles and Dependency Injection in Java applications.",
+                        "Maintaining structured Git repositories with clear, atomic commits.",
+                        "Improving debugging habits, error handling, and input validation.",
+                        "Expanding frontend interactivity with clean, modular JavaScript."
+                    ]
+                },
+                {
+                    badge: "Next Exploration",
+                    track: "Cybersecurity Path",
+                    title: "Cybersecurity & Web Security Fundamentals",
+                    summary:
+                        "Starting hands-on exploration into cybersecurity to understand how systems and web applications are attacked and defended.",
+                    goals: [
+                        "Learning computer networking fundamentals (TCP/IP, HTTP, DNS, TLS).",
+                        "Studying the OWASP Top 10 web vulnerabilities (XSS, SQLi, CSRF).",
+                        "Getting comfortable with Linux CLI and basic security tooling.",
+                        "Practicing beginner Capture The Flag (CTF) challenges and labs."
+                    ]
+                },
+                {
+                    badge: "Long-Term Goal",
+                    track: "Developer + Security Synergy",
+                    title: "Security-Minded Software Developer",
+                    summary:
+                        "Combining strong software engineering craftsmanship with security-first thinking to build applications that are both reliable and resilient.",
+                    goals: [
+                        "Writing secure-by-design backend and frontend code.",
+                        "Integrating automated testing, code reviews, and security checks.",
+                        "Building full-stack portfolio projects with proper authentication and validation.",
+                        "Preparing for internships or entry-level roles in software dev or AppSec."
+                    ]
+                }
+            ];
+
+            const roadmapBtns = [...document.querySelectorAll("[data-roadmap-btn]")];
+
+            function renderRoadmap(index) {
+                const data = roadmapStages[index];
+                if (!data) return;
+                roadmapBtns.forEach((b, i) =>
+                    b.setAttribute("aria-selected", String(i === index))
+                );
+                $("#roadmapBadge").textContent = data.badge;
+                $("#roadmapTrack").textContent = data.track;
+                $("#roadmapTitle").textContent = data.title;
+                $("#roadmapSummary").textContent = data.summary;
+                $("#roadmapGoals").innerHTML = data.goals
+                    .map(
+                        (g) =>
+                            `<li class="flex items-start gap-3 rounded-2xl bg-[#f5f5f5] p-4 text-sm font-semibold text-[#262262]"><span class="mt-0.5 grid h-5 w-5 shrink-0 place-items-center rounded-full bg-[#7ec22f] text-xs text-white">✓</span><span>${g}</span></li>`
+                    )
+                    .join("");
+            }
+
+            roadmapBtns.forEach((btn) => {
+                btn.addEventListener("click", () => {
+                    renderRoadmap(Number(btn.dataset.roadmapBtn));
+                });
+            });
+            renderRoadmap(0);
+        </script>
+    </body>
+</html>
