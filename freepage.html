@@ -6,16 +6,40 @@
         <title>Free Page | Mini Portfolio &amp; Learning Roadmap – Wyane Panjaitan</title>
         <meta
             name="description"
-            content="Mini portfolio, tech stack, and software development to cybersecurity learning roadmap of Wyane Christian Edgard Panjaitan."
+            content="Editorial mini portfolio, tech stack, and software development to cybersecurity learning roadmap of Wyane Christian Edgard Panjaitan."
         />
         <link rel="icon" type="image/png" href="images/logo/tripatra-logo.png" />
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
         <link
-            href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700&family=Quicksand:wght@400;500;600;700&display=swap"
+            href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700&family=Instrument+Serif:ital@0;1&family=Quicksand:wght@400;500;600;700&display=swap"
             rel="stylesheet"
         />
         <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+        <style>
+            [data-reveal] {
+                opacity: 0;
+                filter: blur(8px);
+                transform: translateY(18px);
+                transition:
+                    opacity 750ms ease-out,
+                    filter 750ms ease-out,
+                    transform 750ms ease-out;
+            }
+            [data-reveal].is-visible {
+                opacity: 1;
+                filter: blur(0);
+                transform: translateY(0);
+            }
+            @media (prefers-reduced-motion: reduce) {
+                [data-reveal] {
+                    opacity: 1;
+                    filter: none;
+                    transform: none;
+                    transition: none;
+                }
+            }
+        </style>
     </head>
     <body
         class="overflow-x-hidden bg-white font-['Quicksand'] text-[#262262] [&_:focus-visible]:outline-[3px] [&_:focus-visible]:outline-offset-2 [&_:focus-visible]:outline-[#f59e0b]"
@@ -30,7 +54,11 @@
         <!-- HEADER (same as homepage) -->
         <header>
             <div class="fixed inset-x-0 top-0 z-20 h-20 bg-white lg:hidden"></div>
-            <a href="index.html" class="fixed left-4 top-3 z-30 lg:left-20 lg:top-5">
+            <a
+                id="siteLogoLink"
+                href="index.html"
+                class="fixed left-4 top-3 z-30 rounded-2xl transition-colors duration-300 lg:left-20 lg:top-5"
+            >
                 <img
                     src="images/logo/tripatra-logo 1.png"
                     alt="Tripatra – Member of Indika Energy Group"
@@ -204,7 +232,7 @@
         <a
             id="backToTop"
             href="#main"
-            class="pointer-events-none fixed bottom-6 right-4 z-30 flex translate-y-2 flex-col items-center text-xs text-neutral-700 opacity-0 transition-[opacity,transform] duration-300 ease-out lg:right-[112px]"
+            class="pointer-events-none fixed bottom-6 right-4 z-30 flex translate-y-2 flex-col items-center text-xs text-neutral-700 opacity-0 transition-[opacity,transform,color] duration-300 ease-out lg:right-[112px]"
         >
             <span
                 class="grid h-10 w-10 place-items-center rounded-full bg-neutral-500 text-white shadow-md transition-colors duration-300 hover:bg-[#262262] active:scale-95"
@@ -224,13 +252,18 @@
             Back To Top
         </a>
 
-        <main id="main" class="mt-20 lg:mr-[100px] lg:mt-0">
-            <!-- PAGE HERO -->
+        <!-- MAIN EDITORIAL CANVAS (harmonized Tripatra color shifts + adaptive text contrast) -->
+        <main
+            id="main"
+            class="group mt-20 bg-white transition-colors duration-700 ease-out lg:mr-[100px] lg:mt-0"
+        >
+            <!-- 1. OPENING EDITORIAL HERO -->
             <section
-                class="relative overflow-hidden bg-gradient-to-br from-white via-sky-100 to-emerald-100 px-5 pb-14 pt-12 lg:px-20 lg:pb-20 lg:pt-36"
+                data-theme-bg="#ffffff"
+                class="relative overflow-hidden px-5 pb-20 pt-16 lg:px-20 lg:pb-28 lg:pt-40"
             >
                 <svg
-                    class="absolute -right-24 -top-10 h-[380px] w-[380px] text-white/70"
+                    class="absolute -right-24 -top-10 h-[380px] w-[380px] text-[#e3edd2] transition-opacity duration-500 group-[.is-navy]:opacity-10"
                     viewBox="0 0 40 40"
                     fill="none"
                     stroke="currentColor"
@@ -242,38 +275,48 @@
                         d="M20 4v10M20 26v10M4 20h10M26 20h10M9 9l7 7M24 24l7 7M31 9l-7 7M16 24l-7 7"
                     />
                 </svg>
-                <div class="relative mx-auto max-w-5xl text-center">
+                <div class="relative mx-auto max-w-3xl text-center" data-reveal>
                     <p
-                        class="inline-block rounded-full bg-[#7ec22f]/15 px-4 py-1 text-sm font-bold uppercase tracking-wide text-[#262262]"
+                        class="inline-block rounded-full bg-[#e3edd2] px-4 py-1 text-xs font-bold uppercase tracking-[0.22em] text-[#262262]"
                     >
-                        Personal Creative Space
+                        Wyane Panjaitan • FTI UNAI
                     </p>
                     <h1
-                        class="mt-4 font-['Archivo'] text-3xl font-bold uppercase leading-tight sm:text-5xl"
+                        class="mt-6 font-['Instrument_Serif'] text-5xl font-normal leading-[1.05] tracking-tight text-[#262262] transition-colors duration-500 group-[.is-navy]:text-white sm:text-7xl lg:text-[5.25rem]"
                     >
-                        Mini Portfolio &amp; Learning Roadmap
+                        Engineering
+                        <span class="mx-2 text-2xl italic text-[#7ec22f] sm:text-4xl">
+                            demands
+                        </span>
+                        Security
                     </h1>
-                    <p class="mx-auto mt-4 max-w-2xl text-base text-neutral-700 sm:text-lg">
-                        A showcase of selected coursework, creative design, web development,
-                        my technical toolkit, and my path toward software engineering and
-                        cybersecurity.
-                    </p>
-                    <div class="mt-8 flex flex-wrap justify-center gap-3">
+                    <div class="mx-auto mt-10 max-w-xl space-y-5 text-left text-base leading-relaxed text-neutral-600 transition-colors duration-500 group-[.is-navy]:text-[#e3edd2]/85 sm:text-lg">
+                        <p>
+                            I believe great software comes from bringing two contrasting
+                            strengths together: the creative freedom of design and the
+                            disciplined precision of code.
+                        </p>
+                        <p>
+                            As an Information Technology student, I build responsive web
+                            interfaces and clean object-oriented architectures while exploring
+                            how systems stay resilient against modern security threats.
+                        </p>
+                        <p>
+                            That balance shapes how I learn and build—combining visual clarity,
+                            maintainable software engineering, and a growing curiosity for
+                            cybersecurity.
+                        </p>
+                    </div>
+                    <div class="mt-10 flex flex-wrap justify-center gap-3">
                         <a
                             href="#portfolio"
-                            class="rounded-full bg-[#262262] px-6 py-3 font-semibold text-white transition duration-300 ease-out hover:bg-[#7ec22f] active:scale-95"
+                            class="rounded-full bg-[#262262] px-7 py-3 text-sm font-bold text-white transition duration-300 ease-out hover:bg-[#7ec22f] active:scale-95 group-[.is-navy]:bg-[#7ec22f] group-[.is-navy]:text-[#262262]"
                         >
-                            View Projects
-                        </a>
-                        <a
-                            href="#techstack"
-                            class="rounded-full border-2 border-[#262262] px-6 py-3 font-semibold transition duration-300 ease-out hover:bg-white active:scale-95"
-                        >
-                            Tech Stack
+                            Selected Work
                         </a>
                         <a
                             href="#roadmap"
-                            class="rounded-full border-2 border-[#262262] px-6 py-3 font-semibold transition duration-300 ease-out hover:bg-white active:scale-95"
+                            class="rounded-full border-2 border-[#262262] px-7 py-3 text-sm font-semibold text-[#262262] transition duration-300 ease-out hover:bg-[#e3edd2] active:scale-95 group-[.is-navy]:border-white/40 group-[.is-navy]:text-white group-[.is-navy]:hover:bg-white/10"
                         >
                             Learning Roadmap
                         </a>
@@ -281,523 +324,528 @@
                 </div>
             </section>
 
-            <!-- 1. MINI PORTFOLIO -->
-            <section id="portfolio" class="px-5 py-16 lg:px-20 lg:py-24">
-                <div class="mx-auto max-w-6xl">
-                    <h2
-                        class="text-center font-['Archivo'] text-3xl font-bold uppercase lg:text-4xl"
-                    >
-                        Mini Portfolio
-                    </h2>
-                    <p class="mt-3 text-center text-neutral-600">
-                        Filter by category or click any project card to inspect details.
-                    </p>
-
-                    <!-- Filter Buttons -->
+            <!-- 2. SPLIT SECTION A: LEFT VISUAL, RIGHT NARRATIVE (Developer Discipline) -->
+            <section
+                data-theme-bg="#f5f5f5"
+                class="px-5 py-16 lg:px-20 lg:py-24"
+            >
+                <div
+                    class="mx-auto grid max-w-6xl items-center gap-12 lg:grid-cols-[1.05fr_1fr]"
+                    data-reveal
+                >
                     <div
-                        class="mt-8 flex flex-wrap justify-center gap-2"
-                        role="group"
-                        aria-label="Filter projects by category"
+                        class="relative aspect-[16/10] overflow-hidden rounded-3xl border border-white/15 bg-[#262262] p-6 text-white shadow-xl transition-colors duration-500 group-[.is-navy]:bg-[#1b184a]"
                     >
-                        <button
-                            type="button"
-                            data-project-filter="all"
-                            aria-pressed="true"
-                            class="rounded-full border border-[#262262] px-5 py-2 text-sm font-semibold transition-colors duration-200 hover:bg-[#e3edd2] active:scale-95 aria-[pressed=true]:bg-[#262262] aria-[pressed=true]:text-white"
-                        >
-                            All (3)
-                        </button>
-                        <button
-                            type="button"
-                            data-project-filter="design"
-                            aria-pressed="false"
-                            class="rounded-full border border-[#262262] px-5 py-2 text-sm font-semibold transition-colors duration-200 hover:bg-[#e3edd2] active:scale-95 aria-[pressed=true]:bg-[#262262] aria-[pressed=true]:text-white"
-                        >
-                            Design
-                        </button>
-                        <button
-                            type="button"
-                            data-project-filter="programming"
-                            aria-pressed="false"
-                            class="rounded-full border border-[#262262] px-5 py-2 text-sm font-semibold transition-colors duration-200 hover:bg-[#e3edd2] active:scale-95 aria-[pressed=true]:bg-[#262262] aria-[pressed=true]:text-white"
-                        >
-                            Programming
-                        </button>
-                        <button
-                            type="button"
-                            data-project-filter="webdev"
-                            aria-pressed="false"
-                            class="rounded-full border border-[#262262] px-5 py-2 text-sm font-semibold transition-colors duration-200 hover:bg-[#e3edd2] active:scale-95 aria-[pressed=true]:bg-[#262262] aria-[pressed=true]:text-white"
-                        >
-                            Web Dev
-                        </button>
+                        <div class="flex items-center justify-between text-xs text-white/70">
+                            <span class="font-mono">architecture/solid-pos.java</span>
+                            <span class="rounded-full bg-[#7ec22f] px-3 py-0.5 text-[11px] font-bold text-white">
+                                Software Craft
+                            </span>
+                        </div>
+                        <div class="mt-6 space-y-2.5 font-mono text-xs leading-relaxed text-sky-100 sm:text-sm">
+                            <p class="text-white/50">// Eliminating brittle switch-case coupling</p>
+                            <p><span class="text-[#7ec22f]">public interface</span> CheckoutStrategy {</p>
+                            <p class="pl-5">Receipt <span class="text-emerald-300">process</span>(Cart cart);</p>
+                            <p>}</p>
+                            <p class="pt-2"><span class="text-[#7ec22f]">public class</span> BookstorePOS {</p>
+                            <p class="pl-5 text-white/80">private final CheckoutStrategy strategy;</p>
+                            <p class="pl-5">public BookstorePOS(CheckoutStrategy s) { ... }</p>
+                            <p>}</p>
+                        </div>
                     </div>
-
-                    <!-- Portfolio Grid -->
-                    <div class="mt-10 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
-                        <!-- Project 1: Design (with image slot) -->
-                        <article
-                            data-project-card
-                            data-category="design"
-                            class="group flex flex-col overflow-hidden rounded-3xl border border-neutral-200 bg-white shadow-md transition-[transform,box-shadow,border-color] duration-300 ease-out hover:-translate-y-1.5 hover:border-[#7ec22f] hover:shadow-xl"
-                        >
-                            <div
-                                class="relative aspect-[4/3] w-full overflow-hidden bg-gradient-to-br from-amber-500 via-orange-500 to-rose-600"
-                            >
-                                <!-- Fallback illustration when poster image is not yet placed -->
-                                <div
-                                    class="absolute inset-0 flex flex-col items-center justify-center p-6 text-center text-white"
-                                >
-                                    <svg
-                                        class="h-12 w-12 text-white/80"
-                                        viewBox="0 0 24 24"
-                                        fill="none"
-                                        stroke="currentColor"
-                                        stroke-width="1.5"
-                                        stroke-linecap="round"
-                                        stroke-linejoin="round"
-                                        aria-hidden="true"
-                                    >
-                                        <rect x="3" y="4" width="18" height="16" rx="3" />
-                                        <circle cx="8.5" cy="9.5" r="1.5" />
-                                        <path d="M21 15l-5-5L5 20" />
-                                    </svg>
-                                    <p class="mt-3 font-['Archivo'] text-lg font-bold italic uppercase tracking-wide">
-                                        ICCC Recap Cover
-                                    </p>
-                                    <p class="mt-1 text-xs text-white/85">
-                                        Place poster at images/freepage/iccc-poster.jpg
-                                    </p>
-                                </div>
-                                <img
-                                    src="images/freepage/iccc-poster.png"
-                                    alt="ICCC Recap Cover Design for UNAI Student Choir"
-                                    loading="lazy"
-                                    decoding="async"
-                                    class="relative h-full w-full object-cover transition-transform duration-500 ease-out group-hover:scale-105"
-                                    onerror="this.remove()"
-                                />
-                                <span
-                                    class="absolute left-4 top-4 rounded-full bg-white/95 px-3 py-1 text-xs font-bold uppercase text-[#262262] shadow"
-                                >
-                                    Design
-                                </span>
-                            </div>
-                            <div class="flex flex-1 flex-col p-6">
-                                <p class="text-xs font-bold uppercase tracking-wider text-[#7ec22f]">
-                                    Organization Poster • PSM UNAI
-                                </p>
-                                <h3 class="mt-2 font-['Archivo'] text-xl font-bold leading-snug">
-                                    ICCC Recap Cover Design — UNAI Student Choir
-                                </h3>
-                                <p class="mt-3 text-sm leading-relaxed text-neutral-600">
-                                    Dynamic social media cover highlighting UNAI Student Choir's
-                                    performance at the Indonesia Choral Conductors Club (ICCC)
-                                    Conference using an isometric collage and bold typography.
-                                </p>
-                                <div class="mt-5 flex flex-wrap gap-2">
-                                    <span class="rounded-full bg-[#f5f5f5] px-3 py-1 text-xs font-semibold">
-                                        Canva
-                                    </span>
-                                    <span class="rounded-full bg-[#f5f5f5] px-3 py-1 text-xs font-semibold">
-                                        Figma
-                                    </span>
-                                    <span class="rounded-full bg-[#f5f5f5] px-3 py-1 text-xs font-semibold">
-                                        Isometric Collage
-                                    </span>
-                                </div>
-                                <button
-                                    type="button"
-                                    data-open-project="iccc"
-                                    class="mt-6 w-full rounded-full bg-[#262262] px-5 py-2.5 font-['Archivo'] text-sm font-semibold text-white transition duration-300 ease-out hover:bg-[#7ec22f] active:scale-95"
-                                >
-                                    View Project Details
-                                </button>
-                            </div>
-                        </article>
-
-                        <!-- Project 2: Programming (Java SOLID Refactoring) -->
-                        <article
-                            data-project-card
-                            data-category="programming"
-                            class="group flex flex-col overflow-hidden rounded-3xl border border-neutral-200 bg-white shadow-md transition-[transform,box-shadow,border-color] duration-300 ease-out hover:-translate-y-1.5 hover:border-[#7ec22f] hover:shadow-xl"
-                        >
-                            <div
-                                class="relative flex aspect-[4/3] w-full flex-col justify-between overflow-hidden bg-[#1e1b4b] p-5 text-white"
-                            >
-                                <div class="flex items-center justify-between">
-                                    <span
-                                        class="rounded-full bg-white/95 px-3 py-1 text-xs font-bold uppercase text-[#262262]"
-                                    >
-                                        Programming
-                                    </span>
-                                    <span class="font-mono text-xs text-emerald-300">
-                                        Java OOP • SOLID
-                                    </span>
-                                </div>
-                                <div
-                                    class="my-auto rounded-2xl border border-white/15 bg-black/30 p-4 font-mono text-xs leading-relaxed text-sky-100 transition-transform duration-300 group-hover:scale-[1.02]"
-                                >
-                                    <p class="text-[#7ec22f]">// Clean Architecture</p>
-                                    <p>interface Discountable { ... }</p>
-                                    <p>class CheckoutService {</p>
-                                    <p class="pl-4">private final PaymentGateway gw;</p>
-                                    <p class="pl-4">// Constructor DI</p>
-                                    <p>}</p>
-                                </div>
-                                <div class="flex gap-1.5 text-[11px] font-bold">
-                                    <span class="rounded bg-white/15 px-2 py-0.5">S</span>
-                                    <span class="rounded bg-white/15 px-2 py-0.5">O</span>
-                                    <span class="rounded bg-white/15 px-2 py-0.5">L</span>
-                                    <span class="rounded bg-white/15 px-2 py-0.5">I</span>
-                                    <span class="rounded bg-white/15 px-2 py-0.5">D</span>
-                                </div>
-                            </div>
-                            <div class="flex flex-1 flex-col p-6">
-                                <p class="text-xs font-bold uppercase tracking-wider text-[#7ec22f]">
-                                    Coursework • Object-Oriented Design
-                                </p>
-                                <h3 class="mt-2 font-['Archivo'] text-xl font-bold leading-snug">
-                                    Bookstore POS Refactoring — SOLID Principles in Java
-                                </h3>
-                                <p class="mt-3 text-sm leading-relaxed text-neutral-600">
-                                    Refactored a tightly coupled monolithic Java checkout system
-                                    into a clean OOP architecture adhering to all five SOLID
-                                    principles with Dependency Injection and full output parity.
-                                </p>
-                                <div class="mt-5 flex flex-wrap gap-2">
-                                    <span class="rounded-full bg-[#f5f5f5] px-3 py-1 text-xs font-semibold">
-                                        Java
-                                    </span>
-                                    <span class="rounded-full bg-[#f5f5f5] px-3 py-1 text-xs font-semibold">
-                                        SOLID
-                                    </span>
-                                    <span class="rounded-full bg-[#f5f5f5] px-3 py-1 text-xs font-semibold">
-                                        Dependency Injection
-                                    </span>
-                                </div>
-                                <button
-                                    type="button"
-                                    data-open-project="pos"
-                                    class="mt-6 w-full rounded-full bg-[#262262] px-5 py-2.5 font-['Archivo'] text-sm font-semibold text-white transition duration-300 ease-out hover:bg-[#7ec22f] active:scale-95"
-                                >
-                                    View Project Details
-                                </button>
-                            </div>
-                        </article>
-
-                        <!-- Project 3: Web Dev (This Website) -->
-                        <article
-                            data-project-card
-                            data-category="webdev"
-                            class="group flex flex-col overflow-hidden rounded-3xl border border-neutral-200 bg-white shadow-md transition-[transform,box-shadow,border-color] duration-300 ease-out hover:-translate-y-1.5 hover:border-[#7ec22f] hover:shadow-xl"
-                        >
-                            <div
-                                class="relative flex aspect-[4/3] w-full flex-col justify-between overflow-hidden bg-gradient-to-br from-[#262262] via-[#312d7c] to-[#21b3b1] p-5 text-white"
-                            >
-                                <div class="flex items-center justify-between">
-                                    <span
-                                        class="rounded-full bg-white/95 px-3 py-1 text-xs font-bold uppercase text-[#262262]"
-                                    >
-                                        Web Dev
-                                    </span>
-                                    <span class="text-xs font-semibold text-[#e3edd2]">
-                                        5-Page Responsive App
-                                    </span>
-                                </div>
-                                <div
-                                    class="my-auto rounded-2xl border border-white/20 bg-white/10 p-4 backdrop-blur-xs transition-transform duration-300 group-hover:scale-[1.02]"
-                                >
-                                    <div class="mb-3 flex items-center gap-1.5">
-                                        <span class="h-2.5 w-2.5 rounded-full bg-rose-400"></span>
-                                        <span class="h-2.5 w-2.5 rounded-full bg-amber-300"></span>
-                                        <span class="h-2.5 w-2.5 rounded-full bg-emerald-400"></span>
-                                    </div>
-                                    <div class="grid grid-cols-3 gap-2 text-center text-[11px] font-bold">
-                                        <div class="rounded-lg bg-white/20 py-2">Home</div>
-                                        <div class="rounded-lg bg-white/20 py-2">Biodata</div>
-                                        <div class="rounded-lg bg-white/20 py-2">Contact</div>
-                                        <div class="rounded-lg bg-white/20 py-2">Posts API</div>
-                                        <div class="col-span-2 rounded-lg bg-[#7ec22f] py-2">
-                                            Free Page
-                                        </div>
-                                    </div>
-                                </div>
-                                <p class="text-xs text-white/85">
-                                    Mobile-first • 360px to Desktop
-                                </p>
-                            </div>
-                            <div class="flex flex-1 flex-col p-6">
-                                <p class="text-xs font-bold uppercase tracking-wider text-[#7ec22f]">
-                                    Final Project • Web Programming
-                                </p>
-                                <h3 class="mt-2 font-['Archivo'] text-xl font-bold leading-snug">
-                                    Tripatra Multi-Page Corporate Website Clone
-                                </h3>
-                                <p class="mt-3 text-sm leading-relaxed text-neutral-600">
-                                    Built a 5-page responsive web project recreating the Tripatra
-                                    homepage with Tailwind CSS, interactive carousels, JS form
-                                    validation, REST API fetching, and this portfolio page.
-                                </p>
-                                <div class="mt-5 flex flex-wrap gap-2">
-                                    <span class="rounded-full bg-[#f5f5f5] px-3 py-1 text-xs font-semibold">
-                                        HTML5
-                                    </span>
-                                    <span class="rounded-full bg-[#f5f5f5] px-3 py-1 text-xs font-semibold">
-                                        Tailwind CSS
-                                    </span>
-                                    <span class="rounded-full bg-[#f5f5f5] px-3 py-1 text-xs font-semibold">
-                                        JavaScript
-                                    </span>
-                                </div>
-                                <button
-                                    type="button"
-                                    data-open-project="web"
-                                    class="mt-6 w-full rounded-full bg-[#262262] px-5 py-2.5 font-['Archivo'] text-sm font-semibold text-white transition duration-300 ease-out hover:bg-[#7ec22f] active:scale-95"
-                                >
-                                    View Project Details
-                                </button>
-                            </div>
-                        </article>
+                    <div class="max-w-md space-y-5 lg:ml-auto">
+                        <p class="text-xs font-bold uppercase tracking-[0.2em] text-[#7ec22f]">
+                            01 • Software Development
+                        </p>
+                        <p class="text-lg font-medium leading-relaxed text-[#262262] transition-colors duration-500 group-[.is-navy]:text-white sm:text-xl">
+                            The developer side represents the disciplined, structured side of
+                            building. It is methodical, modular, and relentless in pursuit of
+                            clean code.
+                        </p>
+                        <p class="leading-relaxed text-neutral-600 transition-colors duration-500 group-[.is-navy]:text-[#e3edd2]/85">
+                            From refactoring monolithic Java systems using SOLID principles to
+                            crafting responsive interfaces with HTML5, CSS3, Tailwind CSS,
+                            JavaScript, Python, and C++, every line aims for clarity and parity.
+                        </p>
                     </div>
                 </div>
             </section>
 
-            <!-- 2. TECH STACK & TOOLS -->
-            <section id="techstack" class="bg-[#f5f5f5] px-5 py-16 lg:px-20 lg:py-24">
-                <div class="mx-auto max-w-6xl">
-                    <h2
-                        class="text-center font-['Archivo'] text-3xl font-bold uppercase lg:text-4xl"
-                    >
-                        Tech Stack &amp; Tools
-                    </h2>
-                    <p class="mt-3 text-center text-neutral-600">
-                        Technologies, languages, and tools I work with across development and design.
-                    </p>
-
-                    <div
-                        class="mt-8 flex flex-wrap justify-center gap-2"
-                        role="group"
-                        aria-label="Filter tech stack"
-                    >
-                        <button
-                            type="button"
-                            data-stack-filter="all"
-                            aria-pressed="true"
-                            class="rounded-full border border-[#262262] px-5 py-2 text-sm font-semibold transition-colors duration-200 hover:bg-[#e3edd2] active:scale-95 aria-[pressed=true]:bg-[#262262] aria-[pressed=true]:text-white"
+            <!-- 3. SPLIT SECTION B: DEEP TRIPATRA NAVY TRANSITION (Left Copy, Right Tech Stack) -->
+            <section
+                id="techstack"
+                data-theme-bg="#262262"
+                class="px-5 py-20 text-white lg:px-20 lg:py-28"
+            >
+                <div
+                    class="mx-auto grid max-w-6xl items-center gap-12 lg:grid-cols-[1fr_1.15fr]"
+                    data-reveal
+                >
+                    <div class="max-w-md space-y-5">
+                        <p class="text-xs font-bold uppercase tracking-[0.2em] text-[#7ec22f]">
+                            02 • Security &amp; Design Thinking
+                        </p>
+                        <p class="text-lg leading-relaxed text-white transition-colors duration-500 group-[:not(.is-navy)]:text-[#262262] sm:text-xl">
+                            Exploring cybersecurity alongside UI design expands how I think
+                            about every system—not just how it looks, but how it holds up under
+                            pressure.
+                        </p>
+                        <p class="leading-relaxed text-[#e3edd2]/85 transition-colors duration-500 group-[:not(.is-navy)]:text-neutral-600">
+                            Studying networking, validation, and secure-by-design habits pairs
+                            naturally with visual storytelling in Figma and Canva. Filter my
+                            active toolkit on the right.
+                        </p>
+                        <div
+                            class="flex flex-wrap gap-2 pt-2"
+                            role="group"
+                            aria-label="Filter tech stack"
                         >
-                            All
-                        </button>
-                        <button
-                            type="button"
-                            data-stack-filter="web"
-                            aria-pressed="false"
-                            class="rounded-full border border-[#262262] px-5 py-2 text-sm font-semibold transition-colors duration-200 hover:bg-[#e3edd2] active:scale-95 aria-[pressed=true]:bg-[#262262] aria-[pressed=true]:text-white"
-                        >
-                            Web Frontend
-                        </button>
-                        <button
-                            type="button"
-                            data-stack-filter="lang"
-                            aria-pressed="false"
-                            class="rounded-full border border-[#262262] px-5 py-2 text-sm font-semibold transition-colors duration-200 hover:bg-[#e3edd2] active:scale-95 aria-[pressed=true]:bg-[#262262] aria-[pressed=true]:text-white"
-                        >
-                            Languages
-                        </button>
-                        <button
-                            type="button"
-                            data-stack-filter="tools"
-                            aria-pressed="false"
-                            class="rounded-full border border-[#262262] px-5 py-2 text-sm font-semibold transition-colors duration-200 hover:bg-[#e3edd2] active:scale-95 aria-[pressed=true]:bg-[#262262] aria-[pressed=true]:text-white"
-                        >
-                            Design &amp; Workflow
-                        </button>
+                            <button
+                                type="button"
+                                data-stack-filter="all"
+                                aria-pressed="true"
+                                class="rounded-full border border-white/30 px-4 py-1.5 text-xs font-bold text-white transition duration-200 hover:border-white group-[:not(.is-navy)]:border-[#262262]/30 group-[:not(.is-navy)]:text-[#262262] aria-[pressed=true]:border-[#7ec22f] aria-[pressed=true]:bg-[#7ec22f] aria-[pressed=true]:text-[#262262]"
+                            >
+                                All (10)
+                            </button>
+                            <button
+                                type="button"
+                                data-stack-filter="web"
+                                aria-pressed="false"
+                                class="rounded-full border border-white/30 px-4 py-1.5 text-xs font-bold text-white transition duration-200 hover:border-white group-[:not(.is-navy)]:border-[#262262]/30 group-[:not(.is-navy)]:text-[#262262] aria-[pressed=true]:border-[#7ec22f] aria-[pressed=true]:bg-[#7ec22f] aria-[pressed=true]:text-[#262262]"
+                            >
+                                Web Frontend
+                            </button>
+                            <button
+                                type="button"
+                                data-stack-filter="lang"
+                                aria-pressed="false"
+                                class="rounded-full border border-white/30 px-4 py-1.5 text-xs font-bold text-white transition duration-200 hover:border-white group-[:not(.is-navy)]:border-[#262262]/30 group-[:not(.is-navy)]:text-[#262262] aria-[pressed=true]:border-[#7ec22f] aria-[pressed=true]:bg-[#7ec22f] aria-[pressed=true]:text-[#262262]"
+                            >
+                                Languages
+                            </button>
+                            <button
+                                type="button"
+                                data-stack-filter="tools"
+                                aria-pressed="false"
+                                class="rounded-full border border-white/30 px-4 py-1.5 text-xs font-bold text-white transition duration-200 hover:border-white group-[:not(.is-navy)]:border-[#262262]/30 group-[:not(.is-navy)]:text-[#262262] aria-[pressed=true]:border-[#7ec22f] aria-[pressed=true]:bg-[#7ec22f] aria-[pressed=true]:text-[#262262]"
+                            >
+                                Design &amp; Tools
+                            </button>
+                        </div>
                     </div>
 
-                    <ul class="mt-10 grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-5">
+                    <ul class="grid grid-cols-2 gap-3 sm:grid-cols-3">
                         <li
                             data-stack-card="web"
-                            class="rounded-2xl border border-neutral-200 bg-white p-5 text-center transition-[transform,border-color,background-color] duration-300 hover:-translate-y-1 hover:border-[#7ec22f] hover:bg-[#e3edd2]"
+                            class="rounded-2xl border border-white/20 bg-white/10 p-4 transition-[transform,border-color,background-color] duration-200 hover:-translate-y-1 hover:border-[#7ec22f] hover:bg-white/15 group-[:not(.is-navy)]:border-[#262262]/15 group-[:not(.is-navy)]:bg-[#262262]"
                         >
-                            <p class="font-['Archivo'] text-lg font-bold">HTML5</p>
-                            <p class="mt-1 text-xs font-semibold text-neutral-500">Semantic Markup</p>
+                            <p class="font-['Archivo'] text-base font-bold text-white">HTML5</p>
+                            <p class="mt-1 text-xs text-[#e3edd2]/80">Semantic Markup</p>
                         </li>
                         <li
                             data-stack-card="web"
-                            class="rounded-2xl border border-neutral-200 bg-white p-5 text-center transition-[transform,border-color,background-color] duration-300 hover:-translate-y-1 hover:border-[#7ec22f] hover:bg-[#e3edd2]"
+                            class="rounded-2xl border border-white/20 bg-white/10 p-4 transition-[transform,border-color,background-color] duration-200 hover:-translate-y-1 hover:border-[#7ec22f] hover:bg-white/15 group-[:not(.is-navy)]:border-[#262262]/15 group-[:not(.is-navy)]:bg-[#262262]"
                         >
-                            <p class="font-['Archivo'] text-lg font-bold">CSS3</p>
-                            <p class="mt-1 text-xs font-semibold text-neutral-500">Responsive Layout</p>
+                            <p class="font-['Archivo'] text-base font-bold text-white">CSS3</p>
+                            <p class="mt-1 text-xs text-[#e3edd2]/80">Responsive Styling</p>
                         </li>
                         <li
                             data-stack-card="web"
-                            class="rounded-2xl border border-neutral-200 bg-white p-5 text-center transition-[transform,border-color,background-color] duration-300 hover:-translate-y-1 hover:border-[#7ec22f] hover:bg-[#e3edd2]"
+                            class="rounded-2xl border border-white/20 bg-white/10 p-4 transition-[transform,border-color,background-color] duration-200 hover:-translate-y-1 hover:border-[#7ec22f] hover:bg-white/15 group-[:not(.is-navy)]:border-[#262262]/15 group-[:not(.is-navy)]:bg-[#262262]"
                         >
-                            <p class="font-['Archivo'] text-lg font-bold">Tailwind CSS</p>
-                            <p class="mt-1 text-xs font-semibold text-neutral-500">Utility-First UI</p>
+                            <p class="font-['Archivo'] text-base font-bold text-white">Tailwind CSS</p>
+                            <p class="mt-1 text-xs text-[#e3edd2]/80">Utility-First UI</p>
                         </li>
                         <li
                             data-stack-card="web"
-                            class="rounded-2xl border border-neutral-200 bg-white p-5 text-center transition-[transform,border-color,background-color] duration-300 hover:-translate-y-1 hover:border-[#7ec22f] hover:bg-[#e3edd2]"
+                            class="rounded-2xl border border-white/20 bg-white/10 p-4 transition-[transform,border-color,background-color] duration-200 hover:-translate-y-1 hover:border-[#7ec22f] hover:bg-white/15 group-[:not(.is-navy)]:border-[#262262]/15 group-[:not(.is-navy)]:bg-[#262262]"
                         >
-                            <p class="font-['Archivo'] text-lg font-bold">JavaScript</p>
-                            <p class="mt-1 text-xs font-semibold text-neutral-500">DOM &amp; Fetch API</p>
+                            <p class="font-['Archivo'] text-base font-bold text-white">JavaScript</p>
+                            <p class="mt-1 text-xs text-[#e3edd2]/80">DOM &amp; Fetch API</p>
                         </li>
                         <li
                             data-stack-card="lang"
-                            class="rounded-2xl border border-neutral-200 bg-white p-5 text-center transition-[transform,border-color,background-color] duration-300 hover:-translate-y-1 hover:border-[#7ec22f] hover:bg-[#e3edd2]"
+                            class="rounded-2xl border border-white/20 bg-white/10 p-4 transition-[transform,border-color,background-color] duration-200 hover:-translate-y-1 hover:border-[#7ec22f] hover:bg-white/15 group-[:not(.is-navy)]:border-[#262262]/15 group-[:not(.is-navy)]:bg-[#262262]"
                         >
-                            <p class="font-['Archivo'] text-lg font-bold">Java</p>
-                            <p class="mt-1 text-xs font-semibold text-neutral-500">OOP &amp; SOLID</p>
+                            <p class="font-['Archivo'] text-base font-bold text-white">Java</p>
+                            <p class="mt-1 text-xs text-[#e3edd2]/80">OOP &amp; SOLID</p>
                         </li>
                         <li
                             data-stack-card="lang"
-                            class="rounded-2xl border border-neutral-200 bg-white p-5 text-center transition-[transform,border-color,background-color] duration-300 hover:-translate-y-1 hover:border-[#7ec22f] hover:bg-[#e3edd2]"
+                            class="rounded-2xl border border-white/20 bg-white/10 p-4 transition-[transform,border-color,background-color] duration-200 hover:-translate-y-1 hover:border-[#7ec22f] hover:bg-white/15 group-[:not(.is-navy)]:border-[#262262]/15 group-[:not(.is-navy)]:bg-[#262262]"
                         >
-                            <p class="font-['Archivo'] text-lg font-bold">Python</p>
-                            <p class="mt-1 text-xs font-semibold text-neutral-500">Scripting &amp; Logic</p>
+                            <p class="font-['Archivo'] text-base font-bold text-white">Python</p>
+                            <p class="mt-1 text-xs text-[#e3edd2]/80">Scripting &amp; Logic</p>
                         </li>
                         <li
                             data-stack-card="lang"
-                            class="rounded-2xl border border-neutral-200 bg-white p-5 text-center transition-[transform,border-color,background-color] duration-300 hover:-translate-y-1 hover:border-[#7ec22f] hover:bg-[#e3edd2]"
+                            class="rounded-2xl border border-white/20 bg-white/10 p-4 transition-[transform,border-color,background-color] duration-200 hover:-translate-y-1 hover:border-[#7ec22f] hover:bg-white/15 group-[:not(.is-navy)]:border-[#262262]/15 group-[:not(.is-navy)]:bg-[#262262]"
                         >
-                            <p class="font-['Archivo'] text-lg font-bold">C++</p>
-                            <p class="mt-1 text-xs font-semibold text-neutral-500">Core Programming</p>
+                            <p class="font-['Archivo'] text-base font-bold text-white">C++</p>
+                            <p class="mt-1 text-xs text-[#e3edd2]/80">Core Programming</p>
                         </li>
                         <li
                             data-stack-card="tools"
-                            class="rounded-2xl border border-neutral-200 bg-white p-5 text-center transition-[transform,border-color,background-color] duration-300 hover:-translate-y-1 hover:border-[#7ec22f] hover:bg-[#e3edd2]"
+                            class="rounded-2xl border border-white/20 bg-white/10 p-4 transition-[transform,border-color,background-color] duration-200 hover:-translate-y-1 hover:border-[#7ec22f] hover:bg-white/15 group-[:not(.is-navy)]:border-[#262262]/15 group-[:not(.is-navy)]:bg-[#262262]"
                         >
-                            <p class="font-['Archivo'] text-lg font-bold">GitHub</p>
-                            <p class="mt-1 text-xs font-semibold text-neutral-500">Version Control</p>
+                            <p class="font-['Archivo'] text-base font-bold text-white">GitHub</p>
+                            <p class="mt-1 text-xs text-[#e3edd2]/80">Version Control</p>
                         </li>
                         <li
                             data-stack-card="tools"
-                            class="rounded-2xl border border-neutral-200 bg-white p-5 text-center transition-[transform,border-color,background-color] duration-300 hover:-translate-y-1 hover:border-[#7ec22f] hover:bg-[#e3edd2]"
+                            class="rounded-2xl border border-white/20 bg-white/10 p-4 transition-[transform,border-color,background-color] duration-200 hover:-translate-y-1 hover:border-[#7ec22f] hover:bg-white/15 group-[:not(.is-navy)]:border-[#262262]/15 group-[:not(.is-navy)]:bg-[#262262]"
                         >
-                            <p class="font-['Archivo'] text-lg font-bold">Figma</p>
-                            <p class="mt-1 text-xs font-semibold text-neutral-500">UI/UX Prototyping</p>
+                            <p class="font-['Archivo'] text-base font-bold text-white">Figma</p>
+                            <p class="mt-1 text-xs text-[#e3edd2]/80">UI/UX Design</p>
                         </li>
                         <li
                             data-stack-card="tools"
-                            class="rounded-2xl border border-neutral-200 bg-white p-5 text-center transition-[transform,border-color,background-color] duration-300 hover:-translate-y-1 hover:border-[#7ec22f] hover:bg-[#e3edd2]"
+                            class="col-span-2 rounded-2xl border border-white/20 bg-white/10 p-4 transition-[transform,border-color,background-color] duration-200 hover:-translate-y-1 hover:border-[#7ec22f] hover:bg-white/15 group-[:not(.is-navy)]:border-[#262262]/15 group-[:not(.is-navy)]:bg-[#262262] sm:col-span-3"
                         >
-                            <p class="font-['Archivo'] text-lg font-bold">VS Code &amp; Canva</p>
-                            <p class="mt-1 text-xs font-semibold text-neutral-500">IDE &amp; Visual Design</p>
+                            <p class="font-['Archivo'] text-base font-bold text-white">
+                                VS Code &amp; Canva
+                            </p>
+                            <p class="mt-1 text-xs text-[#e3edd2]/80">
+                                Daily Development Environment &amp; Visual Graphics
+                            </p>
                         </li>
                     </ul>
                 </div>
             </section>
 
-            <!-- 3. LEARNING ROADMAP (SOFTWARE DEV + CYBERSECURITY) -->
+            <!-- 4. CENTERED STATEMENT & INTERACTIVE LEARNING ROADMAP (Soft Sage #e3edd2) -->
             <section
                 id="roadmap"
-                class="bg-gradient-to-b from-white via-sky-50 to-emerald-50 px-5 py-16 lg:px-20 lg:py-24"
+                data-theme-bg="#e3edd2"
+                class="px-5 py-20 lg:px-20 lg:py-28"
             >
                 <div class="mx-auto max-w-5xl">
-                    <h2
-                        class="text-center font-['Archivo'] text-3xl font-bold uppercase lg:text-4xl"
-                    >
-                        Learning Roadmap
-                    </h2>
-                    <p class="mx-auto mt-3 max-w-2xl text-center text-neutral-600">
-                        Growing as a software developer while building a strong foundation in
-                        cybersecurity. Select a stage below to inspect my focus areas.
-                    </p>
-
-                    <!-- Interactive Stage Selector -->
-                    <div
-                        class="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-4"
-                        role="tablist"
-                        aria-label="Learning roadmap stages"
-                    >
-                        <button
-                            type="button"
-                            role="tab"
-                            data-roadmap-btn="0"
-                            aria-selected="true"
-                            class="rounded-2xl border-2 border-neutral-200 bg-white p-5 text-left transition-[transform,border-color,background-color,box-shadow] duration-200 hover:-translate-y-1 hover:border-[#7ec22f] aria-[selected=true]:border-[#262262] aria-[selected=true]:bg-[#262262] aria-[selected=true]:text-white aria-[selected=true]:shadow-lg"
+                    <div class="mx-auto max-w-2xl text-center" data-reveal>
+                        <h2
+                            class="font-['Instrument_Serif'] text-4xl font-normal leading-tight text-[#262262] transition-colors duration-500 group-[.is-navy]:text-white sm:text-6xl"
                         >
-                            <span class="text-xs font-bold uppercase tracking-wider opacity-75">
-                                Phase 01 • Foundation
-                            </span>
-                            <p class="mt-1 font-['Archivo'] text-lg font-bold">
-                                Core Programming &amp; Web
-                            </p>
-                        </button>
-                        <button
-                            type="button"
-                            role="tab"
-                            data-roadmap-btn="1"
-                            aria-selected="false"
-                            class="rounded-2xl border-2 border-neutral-200 bg-white p-5 text-left transition-[transform,border-color,background-color,box-shadow] duration-200 hover:-translate-y-1 hover:border-[#7ec22f] aria-[selected=true]:border-[#262262] aria-[selected=true]:bg-[#262262] aria-[selected=true]:text-white aria-[selected=true]:shadow-lg"
-                        >
-                            <span class="text-xs font-bold uppercase tracking-wider opacity-75">
-                                Phase 02 • Current
-                            </span>
-                            <p class="mt-1 font-['Archivo'] text-lg font-bold">
-                                Software Architecture
-                            </p>
-                        </button>
-                        <button
-                            type="button"
-                            role="tab"
-                            data-roadmap-btn="2"
-                            aria-selected="false"
-                            class="rounded-2xl border-2 border-neutral-200 bg-white p-5 text-left transition-[transform,border-color,background-color,box-shadow] duration-200 hover:-translate-y-1 hover:border-[#7ec22f] aria-[selected=true]:border-[#262262] aria-[selected=true]:bg-[#262262] aria-[selected=true]:text-white aria-[selected=true]:shadow-lg"
-                        >
-                            <span class="text-xs font-bold uppercase tracking-wider opacity-75">
-                                Phase 03 • Exploring
-                            </span>
-                            <p class="mt-1 font-['Archivo'] text-lg font-bold">
-                                Cybersecurity Basics
-                            </p>
-                        </button>
-                        <button
-                            type="button"
-                            role="tab"
-                            data-roadmap-btn="3"
-                            aria-selected="false"
-                            class="rounded-2xl border-2 border-neutral-200 bg-white p-5 text-left transition-[transform,border-color,background-color,box-shadow] duration-200 hover:-translate-y-1 hover:border-[#7ec22f] aria-[selected=true]:border-[#262262] aria-[selected=true]:bg-[#262262] aria-[selected=true]:text-white aria-[selected=true]:shadow-lg"
-                        >
-                            <span class="text-xs font-bold uppercase tracking-wider opacity-75">
-                                Phase 04 • Long-Term
-                            </span>
-                            <p class="mt-1 font-['Archivo'] text-lg font-bold">
-                                Secure Software Dev
-                            </p>
-                        </button>
+                            Two distinct disciplines.<br />One builder’s mindset.
+                        </h2>
+                        <p class="mt-6 text-base leading-relaxed text-[#262262]/80 transition-colors duration-500 group-[.is-navy]:text-[#e3edd2]/85">
+                            Software engineering builds the product; cybersecurity protects
+                            it. My roadmap connects both—deepening full-stack development
+                            while stepping into defensive and offensive security basics.
+                        </p>
                     </div>
 
-                    <!-- Stage Detail Panel -->
-                    <article
-                        id="roadmapPanel"
-                        role="tabpanel"
-                        aria-live="polite"
-                        class="mt-6 rounded-3xl border border-neutral-200 bg-white p-6 shadow-xl sm:p-10"
-                    >
-                        <div class="flex flex-wrap items-center justify-between gap-3">
-                            <span
-                                id="roadmapBadge"
-                                class="rounded-full bg-[#7ec22f] px-4 py-1 text-xs font-bold uppercase text-white"
-                            ></span>
-                            <span
-                                id="roadmapTrack"
-                                class="text-xs font-bold uppercase tracking-wider text-neutral-500"
-                            ></span>
+                    <div class="mt-14 border-t border-[#262262]/15 pt-12 group-[.is-navy]:border-white/20" data-reveal>
+                        <div
+                            class="grid gap-3 sm:grid-cols-2 lg:grid-cols-4"
+                            role="tablist"
+                            aria-label="Learning roadmap stages"
+                        >
+                            <button
+                                type="button"
+                                role="tab"
+                                data-roadmap-btn="0"
+                                aria-selected="true"
+                                class="group rounded-2xl border border-[#262262]/15 bg-white p-5 text-left text-[#262262] transition-[transform,border-color,background-color,box-shadow] duration-200 hover:-translate-y-1 hover:border-[#7ec22f] aria-[selected=true]:border-[#7ec22f] aria-[selected=true]:bg-[#262262] aria-[selected=true]:text-white aria-[selected=true]:shadow-lg"
+                            >
+                                <span class="text-[11px] font-bold uppercase tracking-widest opacity-70">
+                                    Phase 01 • Foundation
+                                </span>
+                                <p class="mt-1.5 font-['Archivo'] text-base font-bold">
+                                    Core Code &amp; Web
+                                </p>
+                            </button>
+                            <button
+                                type="button"
+                                role="tab"
+                                data-roadmap-btn="1"
+                                aria-selected="false"
+                                class="group rounded-2xl border border-[#262262]/15 bg-white p-5 text-left text-[#262262] transition-[transform,border-color,background-color,box-shadow] duration-200 hover:-translate-y-1 hover:border-[#7ec22f] aria-[selected=true]:border-[#7ec22f] aria-[selected=true]:bg-[#262262] aria-[selected=true]:text-white aria-[selected=true]:shadow-lg"
+                            >
+                                <span class="text-[11px] font-bold uppercase tracking-widest opacity-70">
+                                    Phase 02 • Current
+                                </span>
+                                <p class="mt-1.5 font-['Archivo'] text-base font-bold">
+                                    Software Architecture
+                                </p>
+                            </button>
+                            <button
+                                type="button"
+                                role="tab"
+                                data-roadmap-btn="2"
+                                aria-selected="false"
+                                class="group rounded-2xl border border-[#262262]/15 bg-white p-5 text-left text-[#262262] transition-[transform,border-color,background-color,box-shadow] duration-200 hover:-translate-y-1 hover:border-[#7ec22f] aria-[selected=true]:border-[#7ec22f] aria-[selected=true]:bg-[#262262] aria-[selected=true]:text-white aria-[selected=true]:shadow-lg"
+                            >
+                                <span class="text-[11px] font-bold uppercase tracking-widest opacity-70">
+                                    Phase 03 • Exploring
+                                </span>
+                                <p class="mt-1.5 font-['Archivo'] text-base font-bold">
+                                    Cybersecurity Basics
+                                </p>
+                            </button>
+                            <button
+                                type="button"
+                                role="tab"
+                                data-roadmap-btn="3"
+                                aria-selected="false"
+                                class="group rounded-2xl border border-[#262262]/15 bg-white p-5 text-left text-[#262262] transition-[transform,border-color,background-color,box-shadow] duration-200 hover:-translate-y-1 hover:border-[#7ec22f] aria-[selected=true]:border-[#7ec22f] aria-[selected=true]:bg-[#262262] aria-[selected=true]:text-white aria-[selected=true]:shadow-lg"
+                            >
+                                <span class="text-[11px] font-bold uppercase tracking-widest opacity-70">
+                                    Phase 04 • Goal
+                                </span>
+                                <p class="mt-1.5 font-['Archivo'] text-base font-bold">
+                                    Secure Software Dev
+                                </p>
+                            </button>
                         </div>
-                        <h3
-                            id="roadmapTitle"
-                            class="mt-4 font-['Archivo'] text-2xl font-bold sm:text-3xl"
-                        ></h3>
-                        <p
-                            id="roadmapSummary"
-                            class="mt-3 text-base leading-relaxed text-neutral-700"
-                        ></p>
-                        <ul
-                            id="roadmapGoals"
-                            class="mt-6 grid gap-3 sm:grid-cols-2"
-                        ></ul>
+
+                        <article
+                            id="roadmapPanel"
+                            role="tabpanel"
+                            aria-live="polite"
+                            class="mt-6 rounded-3xl bg-white p-6 text-[#262262] shadow-xl sm:p-8"
+                        >
+                            <div class="flex flex-wrap items-center justify-between gap-3">
+                                <span
+                                    id="roadmapBadge"
+                                    class="rounded-full bg-[#7ec22f] px-3.5 py-1 text-xs font-bold uppercase text-white"
+                                ></span>
+                                <span
+                                    id="roadmapTrack"
+                                    class="text-xs font-bold uppercase tracking-widest text-neutral-500"
+                                ></span>
+                            </div>
+                            <h3
+                                id="roadmapTitle"
+                                class="mt-4 font-['Instrument_Serif'] text-3xl text-[#262262] sm:text-4xl"
+                            ></h3>
+                            <p
+                                id="roadmapSummary"
+                                class="mt-3 max-w-3xl text-sm leading-relaxed text-neutral-600 sm:text-base"
+                            ></p>
+                            <ul
+                                id="roadmapGoals"
+                                class="mt-6 grid gap-3 sm:grid-cols-2"
+                            ></ul>
+                        </article>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 5. EDITORIAL PORTFOLIO ROWS (Clean White #ffffff with hairline dividers) -->
+            <section
+                id="portfolio"
+                data-theme-bg="#ffffff"
+                class="px-5 py-20 lg:px-20 lg:py-28"
+            >
+                <div class="mx-auto max-w-6xl">
+                    <div
+                        class="flex flex-col gap-4 border-b border-[#262262]/15 pb-8 group-[.is-navy]:border-white/20 sm:flex-row sm:items-end sm:justify-between"
+                        data-reveal
+                    >
+                        <div>
+                            <p class="text-xs font-bold uppercase tracking-[0.2em] text-[#7ec22f]">
+                                Mini Portfolio
+                            </p>
+                            <h2 class="mt-2 font-['Instrument_Serif'] text-4xl text-[#262262] transition-colors duration-500 group-[.is-navy]:text-white sm:text-5xl">
+                                Selected Projects
+                            </h2>
+                        </div>
+                        <div
+                            class="flex flex-wrap gap-2"
+                            role="group"
+                            aria-label="Filter projects by category"
+                        >
+                            <button
+                                type="button"
+                                data-project-filter="all"
+                                aria-pressed="true"
+                                class="rounded-full border border-[#262262]/30 px-4 py-1.5 text-xs font-bold text-[#262262] transition duration-200 hover:bg-[#e3edd2] group-[.is-navy]:border-white/30 group-[.is-navy]:text-white aria-[pressed=true]:border-[#262262] aria-[pressed=true]:bg-[#262262] aria-[pressed=true]:text-white"
+                            >
+                                All (3)
+                            </button>
+                            <button
+                                type="button"
+                                data-project-filter="design"
+                                aria-pressed="false"
+                                class="rounded-full border border-[#262262]/30 px-4 py-1.5 text-xs font-bold text-[#262262] transition duration-200 hover:bg-[#e3edd2] group-[.is-navy]:border-white/30 group-[.is-navy]:text-white aria-[pressed=true]:border-[#262262] aria-[pressed=true]:bg-[#262262] aria-[pressed=true]:text-white"
+                            >
+                                Design
+                            </button>
+                            <button
+                                type="button"
+                                data-project-filter="programming"
+                                aria-pressed="false"
+                                class="rounded-full border border-[#262262]/30 px-4 py-1.5 text-xs font-bold text-[#262262] transition duration-200 hover:bg-[#e3edd2] group-[.is-navy]:border-white/30 group-[.is-navy]:text-white aria-[pressed=true]:border-[#262262] aria-[pressed=true]:bg-[#262262] aria-[pressed=true]:text-white"
+                            >
+                                Programming
+                            </button>
+                            <button
+                                type="button"
+                                data-project-filter="webdev"
+                                aria-pressed="false"
+                                class="rounded-full border border-[#262262]/30 px-4 py-1.5 text-xs font-bold text-[#262262] transition duration-200 hover:bg-[#e3edd2] group-[.is-navy]:border-white/30 group-[.is-navy]:text-white aria-[pressed=true]:border-[#262262] aria-[pressed=true]:bg-[#262262] aria-[pressed=true]:text-white"
+                            >
+                                Web Dev
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Row 1: ICCC Poster Design -->
+                    <article
+                        data-project-card
+                        data-category="design"
+                        data-reveal
+                        class="group grid gap-6 border-b border-[#262262]/15 py-10 group-[.is-navy]:border-white/20 lg:grid-cols-[180px_1fr_340px] lg:items-start lg:gap-10"
+                    >
+                        <div class="text-xs font-semibold text-neutral-500 group-[.is-navy]:text-[#e3edd2]/75">
+                            <p class="uppercase tracking-widest text-[#7ec22f]">Design</p>
+                            <p class="mt-1">PSM UNAI • Poster</p>
+                        </div>
+                        <div class="space-y-4">
+                            <h3 class="font-['Instrument_Serif'] text-3xl leading-snug text-[#262262] transition-colors duration-500 group-[.is-navy]:text-white sm:text-4xl">
+                                ICCC Recap Cover Design — UNAI Student Choir
+                            </h3>
+                            <p class="max-w-xl text-sm leading-relaxed text-neutral-600 transition-colors duration-500 group-[.is-navy]:text-[#e3edd2]/85 sm:text-base">
+                                Designed a dynamic social media cover highlighting the UNAI
+                                Student Choir's performance at the Indonesia Choral Conductors
+                                Club (ICCC) Conference, featuring an isometric photo collage,
+                                bold italicized typography, and a vibrant warm-toned background.
+                            </p>
+                            <button
+                                type="button"
+                                data-open-project="iccc"
+                                class="inline-block border-b border-[#262262]/40 pb-0.5 text-sm font-bold text-[#262262] transition duration-200 hover:border-[#7ec22f] hover:text-[#7ec22f] active:scale-95 group-[.is-navy]:border-white/40 group-[.is-navy]:text-white"
+                            >
+                                View Project Details
+                            </button>
+                        </div>
+                        <div
+                            class="relative aspect-[16/10] w-full overflow-hidden rounded-3xl border border-neutral-200 bg-gradient-to-br from-amber-500 via-orange-500 to-rose-600 shadow-md"
+                        >
+                            <div
+                                class="absolute inset-0 flex flex-col items-center justify-center p-4 text-center text-white"
+                            >
+                                <p class="font-['Archivo'] text-base font-bold italic uppercase">
+                                    ICCC Recap Cover
+                                </p>
+                                <p class="mt-1 text-[11px] text-white/85">
+                                    images/freepage/iccc-poster.jpg
+                                </p>
+                            </div>
+                            <img
+                                src="images/freepage/iccc-poster.jpg"
+                                alt="ICCC Recap Cover Design for UNAI Student Choir"
+                                loading="lazy"
+                                decoding="async"
+                                class="relative h-full w-full object-cover transition-transform duration-500 ease-out group-hover:scale-105"
+                                onerror="this.remove()"
+                            />
+                        </div>
+                    </article>
+
+                    <!-- Row 2: Bookstore POS Refactoring (Java SOLID) -->
+                    <article
+                        data-project-card
+                        data-category="programming"
+                        data-reveal
+                        class="group grid gap-6 border-b border-[#262262]/15 py-10 group-[.is-navy]:border-white/20 lg:grid-cols-[180px_1fr_340px] lg:items-start lg:gap-10"
+                    >
+                        <div class="text-xs font-semibold text-neutral-500 group-[.is-navy]:text-[#e3edd2]/75">
+                            <p class="uppercase tracking-widest text-[#7ec22f]">Programming</p>
+                            <p class="mt-1">Coursework • Java</p>
+                        </div>
+                        <div class="space-y-4">
+                            <h3 class="font-['Instrument_Serif'] text-3xl leading-snug text-[#262262] transition-colors duration-500 group-[.is-navy]:text-white sm:text-4xl">
+                                Bookstore POS Refactoring — SOLID Principles in Java
+                            </h3>
+                            <p class="max-w-xl text-sm leading-relaxed text-neutral-600 transition-colors duration-500 group-[.is-navy]:text-[#e3edd2]/85 sm:text-base">
+                                Refactored a tightly coupled, monolithic Java bookstore checkout
+                                system into a clean object-oriented architecture adhering to all
+                                five SOLID principles—eliminating conditional type-checking and
+                                applying constructor-based Dependency Injection with 100% output
+                                parity.
+                            </p>
+                            <button
+                                type="button"
+                                data-open-project="pos"
+                                class="inline-block border-b border-[#262262]/40 pb-0.5 text-sm font-bold text-[#262262] transition duration-200 hover:border-[#7ec22f] hover:text-[#7ec22f] active:scale-95 group-[.is-navy]:border-white/40 group-[.is-navy]:text-white"
+                            >
+                                View Project Details
+                            </button>
+                        </div>
+                        <div
+                            class="flex aspect-[16/10] w-full flex-col justify-between overflow-hidden rounded-3xl border border-neutral-200 bg-[#f5f5f5] p-5 text-[#262262] shadow-md transition-transform duration-300 group-hover:scale-[1.02]"
+                        >
+                            <div class="flex items-center justify-between text-xs font-bold">
+                                <span>JAVA OOP ARCHITECTURE</span>
+                                <span class="rounded-full bg-[#e3edd2] px-2.5 py-0.5 text-[11px] text-[#262262]">
+                                    100% Parity
+                                </span>
+                            </div>
+                            <div class="grid grid-cols-5 gap-1.5 text-center font-['Archivo'] text-lg font-bold">
+                                <div class="rounded-xl bg-white py-2 shadow-xs">S</div>
+                                <div class="rounded-xl bg-white py-2 shadow-xs">O</div>
+                                <div class="rounded-xl bg-white py-2 shadow-xs">L</div>
+                                <div class="rounded-xl bg-white py-2 shadow-xs">I</div>
+                                <div class="rounded-xl bg-[#262262] py-2 text-white shadow-xs">D</div>
+                            </div>
+                            <p class="font-mono text-[11px] text-neutral-600">
+                                Constructor DI • Segregated Interfaces
+                            </p>
+                        </div>
+                    </article>
+
+                    <!-- Row 3: This 5-Page Responsive Website -->
+                    <article
+                        data-project-card
+                        data-category="webdev"
+                        data-reveal
+                        class="group grid gap-6 border-b border-[#262262]/15 py-10 group-[.is-navy]:border-white/20 lg:grid-cols-[180px_1fr_340px] lg:items-start lg:gap-10"
+                    >
+                        <div class="text-xs font-semibold text-neutral-500 group-[.is-navy]:text-[#e3edd2]/75">
+                            <p class="uppercase tracking-widest text-[#7ec22f]">Web Dev</p>
+                            <p class="mt-1">Final Project • UI</p>
+                        </div>
+                        <div class="space-y-4">
+                            <h3 class="font-['Instrument_Serif'] text-3xl leading-snug text-[#262262] transition-colors duration-500 group-[.is-navy]:text-white sm:text-4xl">
+                                Tripatra Multi-Page Corporate Website Clone
+                            </h3>
+                            <p class="max-w-xl text-sm leading-relaxed text-neutral-600 transition-colors duration-500 group-[.is-navy]:text-[#e3edd2]/85 sm:text-base">
+                                Recreated the PT Tripatra Engineers and Constructors homepage
+                                using a mobile-first Tailwind CSS approach and expanded it into a
+                                cohesive 5-page application featuring interactive widgets, JS form
+                                validation, REST API fetching, and this editorial showcase.
+                            </p>
+                            <button
+                                type="button"
+                                data-open-project="web"
+                                class="inline-block border-b border-[#262262]/40 pb-0.5 text-sm font-bold text-[#262262] transition duration-200 hover:border-[#7ec22f] hover:text-[#7ec22f] active:scale-95 group-[.is-navy]:border-white/40 group-[.is-navy]:text-white"
+                            >
+                                View Project Details
+                            </button>
+                        </div>
+                        <div
+                            class="flex aspect-[16/10] w-full flex-col justify-between overflow-hidden rounded-3xl bg-gradient-to-br from-[#262262] to-[#21b3b1] p-5 text-white shadow-md transition-transform duration-300 group-hover:scale-[1.02]"
+                        >
+                            <div class="flex items-center gap-1.5">
+                                <span class="h-2.5 w-2.5 rounded-full bg-rose-400"></span>
+                                <span class="h-2.5 w-2.5 rounded-full bg-amber-300"></span>
+                                <span class="h-2.5 w-2.5 rounded-full bg-emerald-400"></span>
+                                <span class="ml-auto text-[11px] text-white/80">5 Pages • Mobile-First</span>
+                            </div>
+                            <div class="grid grid-cols-3 gap-2 text-center text-[11px] font-bold">
+                                <div class="rounded-lg bg-white/20 py-2">Home</div>
+                                <div class="rounded-lg bg-white/20 py-2">Biodata</div>
+                                <div class="rounded-lg bg-white/20 py-2">Contact</div>
+                                <div class="rounded-lg bg-white/20 py-2">Posts</div>
+                                <div class="col-span-2 rounded-lg bg-[#7ec22f] py-2 text-white">
+                                    Free Page
+                                </div>
+                            </div>
+                            <p class="font-mono text-[11px] text-[#e3edd2]">
+                                Tailwind CSS • Vanilla JS • Fetch API
+                            </p>
+                        </div>
                     </article>
                 </div>
             </section>
@@ -812,7 +860,7 @@
             class="fixed inset-0 z-[60] hidden items-center justify-center bg-black/60 p-4 backdrop-blur-xs"
         >
             <div
-                class="relative max-h-[90vh] w-full max-w-2xl overflow-y-auto rounded-3xl bg-white p-6 shadow-2xl sm:p-8"
+                class="relative max-h-[90vh] w-full max-w-2xl overflow-y-auto rounded-3xl border border-neutral-200 bg-white p-6 text-[#262262] shadow-2xl sm:p-8"
             >
                 <button
                     id="modalClose"
@@ -828,9 +876,9 @@
                 ></p>
                 <h3
                     id="modalTitle"
-                    class="mt-2 pr-10 font-['Archivo'] text-2xl font-bold text-[#262262] sm:text-3xl"
+                    class="mt-2 pr-10 font-['Instrument_Serif'] text-3xl text-[#262262] sm:text-4xl"
                 ></h3>
-                <div id="modalMedia" class="mt-5 hidden overflow-hidden rounded-2xl bg-neutral-100">
+                <div id="modalMedia" class="mt-5 hidden overflow-hidden rounded-2xl bg-[#f5f5f5]">
                     <img
                         id="modalImage"
                         src=""
@@ -1018,125 +1066,49 @@
             window.addEventListener("scroll", updateBackToTop, { passive: true });
             updateBackToTop();
 
-            /* Portfolio Category Filter */
-            const projectBtns = [...document.querySelectorAll("[data-project-filter]")];
-            const projectCards = [...document.querySelectorAll("[data-project-card]")];
+            /* Editorial blur-to-sharp reveal + harmonized Tripatra background color shift */
+            const mainEl = $("#main");
+            const siteLogoLink = $("#siteLogoLink");
+            const revealEls = [...document.querySelectorAll("[data-reveal]")];
+            const themeSections = [...document.querySelectorAll("[data-theme-bg]")];
 
-            projectBtns.forEach((btn) => {
-                btn.addEventListener("click", () => {
-                    const cat = btn.dataset.projectFilter;
-                    projectBtns.forEach((b) =>
-                        b.setAttribute("aria-pressed", String(b === btn))
-                    );
-                    projectCards.forEach((card) => {
-                        const visible = cat === "all" || card.dataset.category === cat;
-                        card.classList.toggle("hidden", !visible);
-                    });
-                });
-            });
-
-            /* Project Detail Modal */
-            const projectDetails = {
-                iccc: {
-                    tag: "Design • Organization Poster (PSM UNAI)",
-                    title: "ICCC Recap Cover Design — UNAI Student Choir",
-                    image: "images/freepage/iccc-poster.jpg",
-                    desc: "Designed a dynamic social media cover highlighting the UNAI Student Choir's performance at the Indonesia Choral Conductors Club (ICCC) Conference. The layout features an isometric photo collage to showcase multiple stage moments in a single frame, paired with bold italicized typography and a vibrant warm-toned background.",
-                    highlights: [
-                        "Built an isometric multi-photo collage capturing multiple stage moments in one cohesive frame.",
-                        "Paired bold italicized display typography with high-contrast warm tones for social media visibility.",
-                        "Created specifically for Paduan Suara Mahasiswa (PSM) UNAI conference recap publication."
-                    ],
-                    stack: ["Canva", "Figma", "Poster Design", "Isometric Layout"]
-                },
-                pos: {
-                    tag: "Programming • Coursework (Java OOP)",
-                    title: "Bookstore POS Refactoring — SOLID Principles in Java",
-                    image: "",
-                    desc: "Refactored a tightly coupled, monolithic Java bookstore checkout system into a clean, maintainable object-oriented architecture adhering to all five SOLID principles. Eliminated conditional type-checking (switch/if), segregated product capability interfaces, and implemented constructor-based Dependency Injection while preserving 100% behavioral and output parity.",
-                    highlights: [
-                        "Applied Single Responsibility, Open/Closed, Liskov Substitution, Interface Segregation, and Dependency Inversion.",
-                        "Replaced brittle switch/if type checks with polymorphic abstractions and capability interfaces.",
-                        "Implemented constructor-based Dependency Injection with 100% behavioral and output parity."
-                    ],
-                    stack: ["Java", "OOP", "SOLID Principles", "Dependency Injection", "VS Code"]
-                },
-                web: {
-                    tag: "Web Dev • Final Project",
-                    title: "Tripatra Multi-Page Corporate Website Clone",
-                    image: "",
-                    desc: "Recreated the PT Tripatra Engineers and Constructors homepage using a mobile-first Tailwind CSS approach and expanded it into a cohesive 5-page web application featuring interactive components, JavaScript form validation, REST API integration via Fetch API, and this personal portfolio.",
-                    highlights: [
-                        "Responsive mobile-first layout tested for 360–390px smartphones, tablets, and desktops.",
-                        "Interactive hero slider, clickable SVG lifecycle ring, coverflow sector cards, and form validation.",
-                        "Dynamic REST API integration on Posts page and consistent navigation across all five pages."
-                    ],
-                    stack: ["HTML5", "CSS3", "Tailwind CSS", "JavaScript", "GitHub"]
-                }
-            };
-
-            const modal = $("#projectModal");
-            const modalMedia = $("#modalMedia");
-            const modalImage = $("#modalImage");
-            let lastTrigger = null;
-
-            function openProjectModal(key, trigger) {
-                const item = projectDetails[key];
-                if (!item) return;
-                lastTrigger = trigger;
-                $("#modalTag").textContent = item.tag;
-                $("#modalTitle").textContent = item.title;
-                $("#modalDescription").textContent = item.desc;
-                $("#modalHighlights").innerHTML = item.highlights
-                    .map((h) => `<li>${h}</li>`)
-                    .join("");
-                $("#modalStack").innerHTML = item.stack
-                    .map(
-                        (s) =>
-                            `<span class="rounded-full bg-[#e3edd2] px-3 py-1 text-xs font-bold text-[#262262]">${s}</span>`
-                    )
-                    .join("");
-
-                if (item.image) {
-                    modalImage.src = item.image;
-                    modalImage.alt = item.title;
-                    modalMedia.classList.remove("hidden");
-                    modalImage.onerror = () => modalMedia.classList.add("hidden");
-                } else {
-                    modalMedia.classList.add("hidden");
-                    modalImage.removeAttribute("src");
-                }
-
-                modal.classList.remove("hidden");
-                modal.classList.add("flex");
-                $("#modalClose").focus();
-            }
-
-            function closeProjectModal() {
-                modal.classList.add("hidden");
-                modal.classList.remove("flex");
-                if (lastTrigger) lastTrigger.focus();
-            }
-
-            document.querySelectorAll("[data-open-project]").forEach((btn) => {
-                btn.addEventListener("click", () =>
-                    openProjectModal(btn.dataset.openProject, btn)
+            if ("IntersectionObserver" in window) {
+                const revealObs = new IntersectionObserver(
+                    (entries) => {
+                        entries.forEach((entry) => {
+                            if (entry.isIntersecting) {
+                                entry.target.classList.add("is-visible");
+                                revealObs.unobserve(entry.target);
+                            }
+                        });
+                    },
+                    { threshold: 0.12 }
                 );
-            });
-            $("#modalClose").addEventListener("click", closeProjectModal);
-            modal.addEventListener("click", (e) => {
-                if (e.target === modal) closeProjectModal();
-            });
+                revealEls.forEach((el) => revealObs.observe(el));
 
-            document.addEventListener("keydown", (e) => {
-                if (e.key === "Escape") {
-                    if (!modal.classList.contains("hidden")) {
-                        closeProjectModal();
-                    } else if (menuBtn.getAttribute("aria-expanded") === "true") {
-                        setMenu(false);
-                    }
-                }
-            });
+                const bgObs = new IntersectionObserver(
+                    (entries) => {
+                        entries.forEach((entry) => {
+                            if (entry.isIntersecting) {
+                                const bg = entry.target.dataset.themeBg;
+                                const isNavy = bg === "#262262";
+                                mainEl.style.backgroundColor = bg;
+                                mainEl.classList.toggle("is-navy", isNavy);
+                                backToTop.classList.toggle("text-white/80", isNavy);
+                                backToTop.classList.toggle("text-neutral-700", !isNavy);
+                                siteLogoLink.classList.toggle("lg:bg-white/95", isNavy);
+                                siteLogoLink.classList.toggle("lg:px-3", isNavy);
+                                siteLogoLink.classList.toggle("lg:py-1.5", isNavy);
+                                siteLogoLink.classList.toggle("lg:shadow-md", isNavy);
+                            }
+                        });
+                    },
+                    { rootMargin: "-45% 0px -45% 0px", threshold: 0 }
+                );
+                themeSections.forEach((sec) => bgObs.observe(sec));
+            } else {
+                revealEls.forEach((el) => el.classList.add("is-visible"));
+            }
 
             /* Tech Stack Filter */
             const stackBtns = [...document.querySelectorAll("[data-stack-filter]")];
@@ -1227,7 +1199,7 @@
                 $("#roadmapGoals").innerHTML = data.goals
                     .map(
                         (g) =>
-                            `<li class="flex items-start gap-3 rounded-2xl bg-[#f5f5f5] p-4 text-sm font-semibold text-[#262262]"><span class="mt-0.5 grid h-5 w-5 shrink-0 place-items-center rounded-full bg-[#7ec22f] text-xs text-white">✓</span><span>${g}</span></li>`
+                            `<li class="flex items-start gap-3 rounded-2xl bg-[#f5f5f5] p-4 text-sm font-semibold text-[#262262]"><span class="mt-0.5 grid h-5 w-5 shrink-0 place-items-center rounded-full bg-[#7ec22f] text-xs font-bold text-white">✓</span><span>${g}</span></li>`
                     )
                     .join("");
             }
@@ -1238,6 +1210,126 @@
                 });
             });
             renderRoadmap(0);
+
+            /* Portfolio Category Filter */
+            const projectBtns = [...document.querySelectorAll("[data-project-filter]")];
+            const projectCards = [...document.querySelectorAll("[data-project-card]")];
+
+            projectBtns.forEach((btn) => {
+                btn.addEventListener("click", () => {
+                    const cat = btn.dataset.projectFilter;
+                    projectBtns.forEach((b) =>
+                        b.setAttribute("aria-pressed", String(b === btn))
+                    );
+                    projectCards.forEach((card) => {
+                        const visible = cat === "all" || card.dataset.category === cat;
+                        card.classList.toggle("hidden", !visible);
+                    });
+                });
+            });
+
+            /* Project Detail Modal */
+            const projectDetails = {
+                iccc: {
+                    tag: "Design • Organization Poster (PSM UNAI)",
+                    title: "ICCC Recap Cover Design — UNAI Student Choir",
+                    image: "images/freepage/iccc-poster.jpg",
+                    desc: "Designed a dynamic social media cover highlighting the UNAI Student Choir's performance at the Indonesia Choral Conductors Club (ICCC) Conference. The layout features an isometric photo collage to showcase multiple stage moments in a single frame, paired with bold italicized typography and a vibrant warm-toned background.",
+                    highlights: [
+                        "Built an isometric multi-photo collage capturing multiple stage moments in one cohesive frame.",
+                        "Paired bold italicized display typography with high-contrast warm tones for social media visibility.",
+                        "Created specifically for Paduan Suara Mahasiswa (PSM) UNAI conference recap publication."
+                    ],
+                    stack: ["Canva", "Figma", "Poster Design", "Isometric Layout"]
+                },
+                pos: {
+                    tag: "Programming • Coursework (Java OOP)",
+                    title: "Bookstore POS Refactoring — SOLID Principles in Java",
+                    image: "",
+                    desc: "Refactored a tightly coupled, monolithic Java bookstore checkout system into a clean, maintainable object-oriented architecture adhering to all five SOLID principles. Eliminated conditional type-checking (switch/if), segregated product capability interfaces, and implemented constructor-based Dependency Injection while preserving 100% behavioral and output parity.",
+                    highlights: [
+                        "Applied Single Responsibility, Open/Closed, Liskov Substitution, Interface Segregation, and Dependency Inversion.",
+                        "Replaced brittle switch/if type checks with polymorphic abstractions and capability interfaces.",
+                        "Implemented constructor-based Dependency Injection with 100% behavioral and output parity."
+                    ],
+                    stack: ["Java", "OOP", "SOLID Principles", "Dependency Injection", "VS Code"]
+                },
+                web: {
+                    tag: "Web Dev • Final Project",
+                    title: "Tripatra Multi-Page Corporate Website Clone",
+                    image: "",
+                    desc: "Recreated the PT Tripatra Engineers and Constructors homepage using a mobile-first Tailwind CSS approach and expanded it into a cohesive 5-page web application featuring interactive components, JavaScript form validation, REST API integration via Fetch API, and this editorial showcase.",
+                    highlights: [
+                        "Responsive mobile-first layout tested for 360–390px smartphones, tablets, and desktops.",
+                        "Interactive hero slider, clickable SVG lifecycle ring, coverflow sector cards, and form validation.",
+                        "Dynamic REST API integration on Posts page and consistent navigation across all five pages."
+                    ],
+                    stack: ["HTML5", "CSS3", "Tailwind CSS", "JavaScript", "GitHub"]
+                }
+            };
+
+            const modal = $("#projectModal");
+            const modalMedia = $("#modalMedia");
+            const modalImage = $("#modalImage");
+            let lastTrigger = null;
+
+            function openProjectModal(key, trigger) {
+                const item = projectDetails[key];
+                if (!item) return;
+                lastTrigger = trigger;
+                $("#modalTag").textContent = item.tag;
+                $("#modalTitle").textContent = item.title;
+                $("#modalDescription").textContent = item.desc;
+                $("#modalHighlights").innerHTML = item.highlights
+                    .map((h) => `<li>${h}</li>`)
+                    .join("");
+                $("#modalStack").innerHTML = item.stack
+                    .map(
+                        (s) =>
+                            `<span class="rounded-full bg-[#e3edd2] px-3 py-1 text-xs font-bold text-[#262262]">${s}</span>`
+                    )
+                    .join("");
+
+                if (item.image) {
+                    modalImage.src = item.image;
+                    modalImage.alt = item.title;
+                    modalMedia.classList.remove("hidden");
+                    modalImage.onerror = () => modalMedia.classList.add("hidden");
+                } else {
+                    modalMedia.classList.add("hidden");
+                    modalImage.removeAttribute("src");
+                }
+
+                modal.classList.remove("hidden");
+                modal.classList.add("flex");
+                $("#modalClose").focus();
+            }
+
+            function closeProjectModal() {
+                modal.classList.add("hidden");
+                modal.classList.remove("flex");
+                if (lastTrigger) lastTrigger.focus();
+            }
+
+            document.querySelectorAll("[data-open-project]").forEach((btn) => {
+                btn.addEventListener("click", () =>
+                    openProjectModal(btn.dataset.openProject, btn)
+                );
+            });
+            $("#modalClose").addEventListener("click", closeProjectModal);
+            modal.addEventListener("click", (e) => {
+                if (e.target === modal) closeProjectModal();
+            });
+
+            document.addEventListener("keydown", (e) => {
+                if (e.key === "Escape") {
+                    if (!modal.classList.contains("hidden")) {
+                        closeProjectModal();
+                    } else if (menuBtn.getAttribute("aria-expanded") === "true") {
+                        setMenu(false);
+                    }
+                }
+            });
         </script>
     </body>
 </html>
